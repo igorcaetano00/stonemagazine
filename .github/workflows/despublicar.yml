@@ -1,0 +1,30 @@
+name: "Despublicar matéria"
+run-name: "Despublicar: ${{ inputs.materia }}"
+
+on:
+  workflow_dispatch:
+    inputs:
+      materia:
+        description: "Cole o link da matéria no Stone Magazine"
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: conteudo
+  cancel-in-progress: false
+
+jobs:
+  despublicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Remover
+        env:
+          MATERIA: ${{ inputs.materia }}
+        run: node scripts/despublicar.mjs "$MATERIA"
+      - name: Gravar
+        run: .github/actions-commit.sh "Despublica matéria"

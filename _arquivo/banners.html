@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Painel de banners · Stone Magazine</title>
+<meta name="description" content="Painel de gestão dos banners de patrocínio do Stone Magazine.">
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@500;600;700;800;900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<script>
+tailwind.config = { theme: { extend: {
+  colors: { paper:'#F5F7FA', panel:'#FFFFFF', ink:'#122334', inksoft:'#48596B', copper:'#C05A24', copperd:'#96431A', steel:'#175A96', navy:'#0F1E33', line:'#DEE3EA' },
+  fontFamily: { display:['"Libre Franklin"','sans-serif'], serif:['"Source Serif 4"','Georgia','serif'], mono:['"IBM Plex Mono"','monospace'] }
+}}}
+</script>
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body class="font-serif text-ink antialiased">
+
+<header class="bg-navy text-paper border-b border-copper/40 sticky top-0 z-40">
+  <div class="max-w-[980px] mx-auto px-4 lg:px-6 flex items-center justify-between py-3">
+    <a href="index.html" class="flex items-baseline gap-2">
+      <span class="font-display font-black text-xl tracking-tight leading-none">STONE<span class="font-semibold text-copper">MAGAZINE</span></span>
+      <span class="font-mono text-[10px] text-copper uppercase eyebrow border border-white/20 px-1.5 py-0.5 rounded-sm">Banners</span>
+    </a>
+    <nav class="flex items-center gap-4 font-mono text-[12px]">
+      <a href="admin.html" class="text-paper/60 hover:text-paper">Matérias</a>
+      <span class="text-paper border-b border-copper pb-0.5">Banners</span>
+      <a href="index.html" class="text-paper/60 hover:text-paper">← ver o site</a>
+    </nav>
+  </div>
+</header>
+
+<main class="max-w-[980px] mx-auto px-4 lg:px-6 py-10">
+
+  <h1 class="font-display font-black text-2xl lg:text-3xl mb-2">Banners patrocinadores</h1>
+  <p class="text-inksoft mb-2 max-w-2xl">Configure cada posição de mídia do site: envie a peça do patrocinador, cole o link de destino e ative. O banner entra no ar na hora neste navegador; para o site hospedado, baixe o data.js atualizado e substitua o arquivo em assets/.</p>
+  <p class="font-mono text-[12px] text-steel mb-8">Posição sem banner ativo mostra automaticamente o placeholder "Anuncie aqui", que vende o próprio espaço.</p>
+
+  <div class="flex flex-wrap gap-3 mb-8">
+    <button id="btn-baixar" class="font-display font-bold text-[12px] uppercase eyebrow px-5 py-3 rounded-sm bg-ink text-paper hover:bg-navy transition-colors">Baixar data.js atualizado</button>
+    <a href="index.html" target="_blank" class="font-display font-bold text-[12px] uppercase eyebrow px-5 py-3 rounded-sm border border-ink text-ink hover:bg-ink hover:text-paper transition-colors">Ver a capa ↗</a>
+    <button id="btn-limpar" class="font-mono text-[11px] px-3 py-2 rounded-sm border border-line text-inksoft hover:border-red-400 hover:text-red-700">Limpar todos (voltar aos placeholders)</button>
+  </div>
+
+  <div id="slots" class="space-y-6"></div>
+
+</main>
+
+<footer class="bg-navy text-paper/70">
+  <div class="max-w-[980px] mx-auto px-4 lg:px-6 py-5 flex flex-col sm:flex-row justify-between gap-2 font-mono text-[11px] text-paper/40">
+    <span>© 2026 Stone Magazine · stonemagazine.com.br</span>
+    <span>Painel de banners</span>
+  </div>
+</footer>
+
+<script src="assets/data.js"></script>
+<script>
+/* ===================== PAINEL DE BANNERS ===================== */
+const $ = (s, el = document) => el.querySelector(s);
+const KEY_BANNERS = "stone_local_banners";
+const KEY_ARTIGOS = "stone_local_articles";
+
+const SLOTS = [
+  { id: "topo",    pos: "Capa · topo (abaixo do menu)",  size: "970×120", nota: "Posição master. Maior visibilidade do site." },
+  { id: "lateral", pos: "Capa · barra lateral",          size: "300×250", nota: "Retângulo médio, ao lado do conteúdo." },
+  { id: "entre_1", pos: "Capa · entre editorias (1ª)",   size: "970×120", nota: "Após a faixa Mercado." },
+  { id: "entre_2", pos: "Capa · entre editorias (2ª)",   size: "970×120", nota: "Após a faixa Arquitetura & Design." },
+  { id: "entre_3", pos: "Capa · entre editorias (3ª)",   size: "970×120", nota: "Após a faixa Exportação BR→US." },
+  { id: "entre_4", pos: "Capa · entre editorias (4ª)",   size: "970×120", nota: "Após a faixa Tecnologia & Máquinas." },
+  { id: "rodape",  pos: "Capa · pré-rodapé",             size: "970×120", nota: "Última posição antes da newsletter." },
+];
+
+function loadB(){ try { return JSON.parse(localStorage.getItem(KEY_BANNERS)) || {}; } catch(e){ return {}; } }
+function saveB(o){ localStorage.setItem(KEY_BANNERS, JSON.stringify(o)); }
+function merged(id){
+  const base = (typeof BANNERS !== "undefined" && BANNERS[id]) || {};
+  return { nome:"", url:"", img:"", alt:"", ativo:true, ...base, ...(loadB()[id] || {}) };
+}
+
+function previewHTML(b, size){
+  if (b.img && b.ativo !== false) {
+    return `<img src="${b.img}" alt="${b.alt || "Banner"}" class="w-full rounded-md border border-line">`;
+  }
+  const alto = size === "300×250";
+  return `
+  <div class="rounded-md border border-dashed border-copper/60 bg-paper flex flex-col items-center justify-center text-center px-4 ${alto ? "h-[200px]" : "h-[96px]"}" style="background-image:repeating-linear-gradient(115deg,rgba(192,90,36,.07) 0 2px,transparent 2px 22px)">
+    <div class="font-display font-extrabold text-[14px] text-ink">Espaço do patrocinador</div>
+    <div class="font-mono text-[11px] text-steel mt-0.5">${size} · placeholder ativo</div>
+  </div>`;
+}
+
+function statusBadge(b){
+  const ativo = b.img && b.ativo !== false;
+  return ativo
+    ? `<span class="font-mono text-[10px] uppercase eyebrow bg-emerald-600 text-white px-2 py-0.5 rounded-sm">No ar</span>`
+    : `<span class="font-mono text-[10px] uppercase eyebrow bg-line text-inksoft px-2 py-0.5 rounded-sm">Placeholder</span>`;
+}
+
+function render(){
+  $("#slots").innerHTML = SLOTS.map(s => {
+    const b = merged(s.id);
+    return `
+    <section class="bg-panel border border-line rounded-md p-5" data-slot="${s.id}">
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+        <div>
+          <h2 class="font-display font-extrabold text-lg leading-tight">${s.pos}</h2>
+          <div class="font-mono text-[11px] text-inksoft">${s.size} · ${s.nota}</div>
+        </div>
+        ${statusBadge(b)}
+      </div>
+
+      <div class="grid lg:grid-cols-[1fr_360px] gap-6">
+        <div class="grid gap-3">
+          <div class="grid sm:grid-cols-2 gap-3">
+            <div>
+              <label class="block font-mono text-[11px] uppercase eyebrow text-inksoft mb-1">Patrocinador</label>
+              <input data-f="nome" value="${b.nome || ""}" placeholder="ex.: Máquinas XYZ" class="w-full bg-paper rounded-sm px-3 py-2.5 font-mono text-sm border border-line focus:border-steel">
+            </div>
+            <div>
+              <label class="block font-mono text-[11px] uppercase eyebrow text-inksoft mb-1">Link de destino</label>
+              <input data-f="url" value="${b.url || ""}" placeholder="https://..." class="w-full bg-paper rounded-sm px-3 py-2.5 font-mono text-sm border border-line focus:border-steel">
+            </div>
+          </div>
+          <div>
+            <label class="block font-mono text-[11px] uppercase eyebrow text-inksoft mb-1">Imagem do banner</label>
+            <div class="flex flex-wrap items-center gap-2">
+              <label class="cursor-pointer font-display font-bold text-[11px] uppercase eyebrow px-3 py-2 rounded-sm bg-steel text-white hover:bg-ink transition-colors">
+                Enviar arquivo
+                <input type="file" data-f="file" accept="image/*" class="hidden">
+              </label>
+              <span class="font-mono text-[11px] text-inksoft">ou cole o caminho:</span>
+              <input data-f="img" value="${b.img && b.img.startsWith("data:") ? "" : (b.img || "")}" placeholder="assets/banners/peca.png ou https://..." class="flex-1 min-w-[200px] bg-paper rounded-sm px-3 py-2.5 font-mono text-[12px] border border-line focus:border-steel">
+            </div>
+            <p data-f="peso" class="font-mono text-[10px] text-inksoft mt-1">${b.img && b.img.startsWith("data:") ? "Arquivo enviado e embutido (" + Math.round(b.img.length * 3 / 4 / 1024) + " KB)." : "Peça no tamanho " + s.size + " (png/jpg/webp)."}</p>
+          </div>
+          <div class="grid sm:grid-cols-2 gap-3 items-end">
+            <div>
+              <label class="block font-mono text-[11px] uppercase eyebrow text-inksoft mb-1">Texto alternativo (alt)</label>
+              <input data-f="alt" value="${b.alt || ""}" placeholder="ex.: Máquinas XYZ, corte de precisão" class="w-full bg-paper rounded-sm px-3 py-2.5 font-mono text-sm border border-line focus:border-steel">
+            </div>
+            <label class="flex items-center gap-2 pb-2.5 font-mono text-[12px] text-inksoft">
+              <input type="checkbox" data-f="ativo" ${b.ativo !== false ? "checked" : ""} class="w-4 h-4 accent-[#C05A24]"> Banner ativo
+            </label>
+          </div>
+          <div class="flex gap-2 pt-1">
+            <button data-acao="salvar" class="font-display font-bold text-[12px] uppercase eyebrow px-4 py-2.5 rounded-sm bg-copper text-white hover:bg-copperd transition-colors">Salvar posição</button>
+            <button data-acao="remover" class="font-mono text-[11px] px-3 py-2 rounded-sm border border-line text-inksoft hover:border-red-400 hover:text-red-700">Limpar posição</button>
+            <span data-f="ok" class="hidden self-center font-mono text-[12px] text-emerald-700">Salvo ✓</span>
+          </div>
+        </div>
+
+        <div>
+          <div class="font-mono text-[10px] uppercase eyebrow text-inksoft mb-1 text-center">preview</div>
+          <div data-f="preview">${previewHTML(b, s.size)}</div>
+        </div>
+      </div>
+    </section>`;
+  }).join("");
+
+  /* eventos */
+  document.querySelectorAll("[data-slot]").forEach(sec => {
+    const id = sec.dataset.slot;
+    const slot = SLOTS.find(x => x.id === id);
+
+    sec.querySelector('[data-f="file"]').addEventListener("change", (ev) => {
+      const file = ev.target.files[0];
+      if (!file) return;
+      const kb = Math.round(file.size / 1024);
+      const reader = new FileReader();
+      reader.onload = () => {
+        sec.dataset.imgData = reader.result;
+        sec.querySelector('[data-f="img"]').value = "";
+        sec.querySelector('[data-f="peso"]').textContent =
+          "Arquivo carregado (" + kb + " KB)." + (kb > 300 ? " Acima de 300 KB: considere comprimir a peça para o site carregar rápido." : "");
+        sec.querySelector('[data-f="preview"]').innerHTML =
+          `<img src="${reader.result}" alt="preview" class="w-full rounded-md border border-line">`;
+      };
+      reader.readAsDataURL(file);
+    });
+
+    sec.querySelector('[data-acao="salvar"]').addEventListener("click", () => {
+      const dados = loadB();
+      const caminho = sec.querySelector('[data-f="img"]').value.trim();
+      const atual = merged(id);
+      dados[id] = {
+        nome: sec.querySelector('[data-f="nome"]').value.trim(),
+        url: sec.querySelector('[data-f="url"]').value.trim(),
+        alt: sec.querySelector('[data-f="alt"]').value.trim(),
+        ativo: sec.querySelector('[data-f="ativo"]').checked,
+        img: sec.dataset.imgData || caminho || (atual.img && atual.img.startsWith("data:") ? atual.img : caminho)
+      };
+      saveB(dados);
+      const ok = sec.querySelector('[data-f="ok"]');
+      ok.classList.remove("hidden");
+      setTimeout(() => ok.classList.add("hidden"), 2000);
+      render();
+    });
+
+    sec.querySelector('[data-acao="remover"]').addEventListener("click", () => {
+      const dados = loadB();
+      delete dados[id];
+      saveB(dados);
+      render();
+    });
+  });
+}
+render();
+
+$("#btn-limpar").addEventListener("click", () => {
+  if (confirm("Voltar todas as posições para o placeholder 'Anuncie aqui'?")) {
+    localStorage.removeItem(KEY_BANNERS);
+    render();
+  }
+});
+
+/* ---------- Exportar data.js completo (banners + matérias locais) ---------- */
+$("#btn-baixar").addEventListener("click", () => {
+  const lb = loadB();
+  const bannersOut = {};
+  const base = typeof BANNERS !== "undefined" ? BANNERS : {};
+  for (const k of Object.keys(base)) bannersOut[k] = { ...base[k], ...(lb[k] || {}) };
+
+  let locais = [];
+  try { locais = JSON.parse(localStorage.getItem(KEY_ARTIGOS)) || []; } catch (e) {}
+  const temDestaqueLocal = locais.some(a => a.destaque);
+  const fixos = ARTICLES.map(a => temDestaqueLocal ? { ...a, destaque: false } : a);
+  const todos = [...locais.map(({ _local, ...a }) => a), ...fixos];
+
+  const conteudo =
+`/* Stone Magazine · data.js gerado pelo painel de banners em ${new Date().toLocaleString("pt-BR")} */
+
+const SITE = ${JSON.stringify(SITE, null, 2)};
+
+const EDITORIAS = ${JSON.stringify(EDITORIAS, null, 2)};
+
+const TICKER = ${JSON.stringify(TICKER, null, 2)};
+
+const EVENTS = ${JSON.stringify(typeof EVENTS !== "undefined" ? EVENTS : [], null, 2)};
+
+const BANNERS = ${JSON.stringify(bannersOut, null, 2)};
+
+const ARTICLES = ${JSON.stringify(todos, null, 2)};
+`;
+  const blob = new Blob([conteudo], { type: "text/javascript" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "data.js";
+  a.click();
+  URL.revokeObjectURL(a.href);
+});
+</script>
+</body>
+</html>

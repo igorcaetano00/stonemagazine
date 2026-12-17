@@ -1,0 +1,32 @@
+name: "Robô de pauta"
+
+# 7 rodadas por dia, 8h17 a 20h17 em Brasília (horários em UTC). Limite de 5 matérias/dia.
+on:
+  schedule:
+    - cron: "17 11,13,15,17,19,21,23 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: conteudo
+  cancel-in-progress: false
+
+jobs:
+  robo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci --omit=dev
+      - name: Vasculhar fontes e publicar
+        env:
+          STONE_GEMINI_KEY: ${{ secrets.STONE_GEMINI_KEY }}
+          STONE_GEMINI_MODEL: ${{ vars.STONE_GEMINI_MODEL }}
+        run: node scripts/robo.mjs
+      - name: Gravar
+        if: always()
+        run: .github/actions-commit.sh "Robô de pauta"

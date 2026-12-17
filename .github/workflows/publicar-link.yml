@@ -1,0 +1,43 @@
+name: "Publicar link"
+run-name: "Publicar: ${{ inputs.link }}"
+
+on:
+  workflow_dispatch:
+    inputs:
+      link:
+        description: "Cole o link da notícia"
+        required: true
+        type: string
+      editoria:
+        description: "Editoria"
+        required: false
+        default: "automatica"
+        type: choice
+        options: [automatica, mercado, arquitetura, exportacao, tecnologia, feiras]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: conteudo
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci --omit=dev
+      - name: Ler, redigir e publicar
+        env:
+          STONE_GEMINI_KEY: ${{ secrets.STONE_GEMINI_KEY }}
+          STONE_GEMINI_MODEL: ${{ vars.STONE_GEMINI_MODEL }}
+          LINK: ${{ inputs.link }}
+          EDITORIA: ${{ inputs.editoria }}
+        run: node scripts/publicar.mjs "$LINK" "$EDITORIA"
+      - name: Gravar
+        if: always()
+        run: .github/actions-commit.sh "Publica matéria por link"

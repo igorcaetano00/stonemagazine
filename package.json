@@ -1,0 +1,19 @@
+{
+  "name": "stonemagazine",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "css": "tailwindcss -i ./src/input.css -o ./public/assets/app.css --minify",
+    "publicar": "node scripts/publicar.mjs",
+    "robo": "node scripts/robo.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.22.0",
+    "@google/genai": "^3.11.1",
+    "fast-xml-parser": "^5.12.1"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.19"
+  }
+}

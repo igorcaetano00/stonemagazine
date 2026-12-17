@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; }
+.strata { height: 6px; background-image: repeating-linear-gradient(to bottom, #DEE3EA 0 1px, transparent 1px 3px); }
+.ticker-track { animation: ticker 40s linear infinite; width: max-content; }
+@keyframes ticker { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+.card-hover { transition: transform .25s ease, box-shadow .25s ease; }
+.card-hover:hover { transform: translateY(-3px); box-shadow: 0 8px 24px rgb(18 35 52 / .08); }
+.prosa p { margin-bottom: 1.25em; }
+:focus-visible { outline: 2px solid #175A96; outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { .ticker-track { animation: none; } .card-hover, .card-hover:hover { transition: none; transform: none; } html { scroll-behavior: auto; } }
