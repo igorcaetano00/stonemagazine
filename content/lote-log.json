@@ -1,44 +1,608 @@
 [
   {
-    "em": "2026-12-18T04:14:44.012Z",
+    "em": "2026-12-18T04:20:06.241Z",
     "ed": "mercado",
     "titulo": "(busca)",
     "resultado": "91 notícias encontradas nas fontes"
   },
   {
-    "em": "2026-12-18T04:14:44.398Z",
+    "em": "2026-12-18T04:23:44.447Z",
     "ed": "mercado",
-    "titulo": "Stunning waterfront Siesta Key estate hits market for $17.9 million - Sarasota Herald-Tribune",
-    "resultado": "ERRO A página respondeu com erro 402. Ela pode bloquear leitura automática."
+    "titulo": "Virginia Arlotto: the couturière of interior design in Brera - DesignWanted",
+    "resultado": "Fora do tema (nota 4): O artigo foca na abertura do showroom e na linha de mobiliário da designer Virginia Arlotto em Milão, citando o uso de mármore Breccia Capraia apenas brevemente em um projeto residencial passado."
   },
   {
-    "em": "2026-12-18T04:14:48.779Z",
+    "em": "2026-12-18T04:23:48.959Z",
     "ed": "mercado",
-    "titulo": "Stone Mining and Quarrying Market in Italy: Size, Trends and Forecast to 2035 - IndexBox",
+    "titulo": "Why kitchen retailers need to rethink worktop specification - kbbreview",
     "resultado": "ERRO A página respondeu com erro 403. Ela pode bloquear leitura automática."
   },
   {
-    "em": "2026-12-18T04:14:52.994Z",
+    "em": "2026-12-18T04:23:53.645Z",
     "ed": "mercado",
-    "titulo": "Stone Mining and Quarrying Market in South Korea: Size, Trends and Forecast to 2035 - IndexBox",
+    "titulo": "Da pedra, oportunidade: o que a Rochativa ensina ao Espírito Santo - Montanhas Capixabas",
     "resultado": "ERRO A página respondeu com erro 403. Ela pode bloquear leitura automática."
   },
   {
-    "em": "2026-12-18T04:15:46.774Z",
+    "em": "2026-12-18T04:25:51.599Z",
     "ed": "mercado",
-    "titulo": "Inside the $8M Las Vegas Parade of Homes Estate With Disappearing Glass Walls and Direct Golf Course Views - Realtor.com",
-    "resultado": "Fora do tema (nota 3): O texto-fonte é um anúncio de venda de imóvel residencial de luxo em Las Vegas, citando pisos de mármore e detalhes de pedra natural apenas de passagem na descrição dos acabamentos."
+    "titulo": "India's Granite Industry Eyes Global Markets, Andhra Pradesh Seeks Bigger Export Push - Times Now",
+    "resultado": "ERRO Falha na IA: {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n"
   },
   {
-    "em": "2026-12-18T04:15:53.032Z",
+    "em": "2026-12-18T04:26:25.627Z",
     "ed": "mercado",
-    "titulo": "Granito Boneli Advogados analisa Lei 15.577/2026 e renegociação de crédito rural - Brasil Inovador",
+    "titulo": "Mark Wahlberg Tied to $59.5 Million Sale of James Bond-Inspired Megamansion - Realtor.com",
+    "resultado": "Ignorada: relatório pago, anúncio de imóvel ou release"
+  },
+  {
+    "em": "2026-12-18T04:27:59.998Z",
+    "ed": "mercado",
+    "titulo": "All The 2026 Audemars Piguet Watches Released, So Far - Luxury Bazaar",
+    "resultado": "ERRO Falha na IA: {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n"
+  },
+  {
+    "em": "2026-12-18T04:30:08.322Z",
+    "ed": "mercado",
+    "titulo": "2 Wood Stocks Poised to Navigate Industry Challenges in 2027 - TradingView",
+    "resultado": "ERRO Falha na IA: {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n"
+  },
+  {
+    "em": "2026-12-18T04:30:42.923Z",
+    "ed": "mercado",
+    "titulo": "Rochas naturais impulsionam desenvolvimento regional - ES Brasil",
+    "resultado": "ERRO A página respondeu com erro 403. Ela pode bloquear leitura automática."
+  },
+  {
+    "em": "2026-12-18T04:30:47.050Z",
+    "ed": "mercado",
+    "titulo": "Granite vs quartz: Which countertop material is more affordable?",
     "resultado": "ERRO A página não tem texto suficiente para produzir uma matéria (pode exigir login ou assinatura)."
   },
   {
-    "em": "2026-12-18T04:16:34.817Z",
+    "em": "2026-12-18T04:32:25.385Z",
     "ed": "mercado",
-    "titulo": "Pyroxenite Market Size, Share & Forecast 2036 - Fact.MR",
-    "resultado": "PUBLICADA com foto"
+    "titulo": "Beyond Europe: Why Dubai Could Be the Next Growth Market for Portuguese Entrepreneurs - The Portugal News",
+    "resultado": "ERRO Falha na IA: {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n"
+  },
+  {
+    "em": "2026-12-18T04:32:59.464Z",
+    "ed": "mercado",
+    "titulo": "Tile Market Growth, Size, Share, Trends, Forecast 2035 - Market Research Future",
+    "resultado": "Ignorada: relatório pago, anúncio de imóvel ou release"
+  },
+  {
+    "em": "2026-12-18T04:32:59.465Z",
+    "ed": "mercado",
+    "titulo": "Palm Springs estate of late film festival chair Harold Matzner seeks $18M - Orange County Register",
+    "resultado": "Ignorada: relatório pago, anúncio de imóvel ou release"
+  },
+  {
+    "em": "2026-12-18T04:33:00.030Z",
+    "ed": "mercado",
+    "titulo": "A new class of diamonds — manufactured, cheap, and nearly perfect — is upending the internet. Should you buy in? Our Wir",
+    "resultado": "ERRO A página respondeu com erro 400. Ela pode bloquear leitura automática."
+  },
+  {
+    "em": "2026-12-18T04:34:38.387Z",
+    "ed": "mercado",
+    "titulo": "Mais que alugar espaço: como o atendimento de mãe para mãe mudou o mercado de festa infantil em Cachoeiro - Aqui Notícia",
+    "resultado": "ERRO Falha na IA: {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n"
+  },
+  {
+    "em": "2026-12-18T04:35:13.162Z",
+    "ed": "mercado",
+    "titulo": "Floor & Decor Holdings, Inc. (FND) Stock Price and Data - Business Insider",
+    "resultado": "ERRO A página não tem texto suficiente para produzir uma matéria (pode exigir login ou assinatura)."
+  },
+  {
+    "em": "2026-12-18T04:35:17.631Z",
+    "ed": "mercado",
+    "titulo": "'Stunning' Cotswolds property on market for £8.5m - but it doesn't exist yet - Gloucestershire Live",
+    "resultado": "ERRO A página não tem texto suficiente para produzir uma matéria (pode exigir login ou assinatura)."
+  },
+  {
+    "em": "2026-12-18T04:35:21.632Z",
+    "ed": "mercado",
+    "titulo": "Aquarium Gravel Market in France: Size, Trends and Forecast to 2035 - IndexBox",
+    "resultado": "Ignorada: relatório pago, anúncio de imóvel ou release"
+  },
+  {
+    "em": "2026-12-18T04:36:56.134Z",
+    "ed": "mercado",
+    "titulo": "Agências e empresas oferecem 1081 vagas de emprego - Correio Braziliense",
+    "resultado": "ERRO Falha na IA: {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n"
+  },
+  {
+    "em": "2026-12-18T04:39:04.502Z",
+    "ed": "mercado",
+    "titulo": "O dilema capixaba das rochas: entre o protagonismo industrial e a nova geografia do setor",
+    "resultado": "ERRO Falha na IA: {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n"
+  },
+  {
+    "em": "2026-12-18T04:41:13.048Z",
+    "ed": "mercado",
+    "titulo": "Gravador de Inscrições em Mármore e em Pedras: salário 2026 - Portal Salário",
+    "resultado": "ERRO Falha na IA: {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n"
+  },
+  {
+    "em": "2026-12-18T04:43:30.395Z",
+    "ed": "mercado",
+    "titulo": "Diretor administrativo Diohn do Prado dimensiona o custo das chapas no mercado de revestimentos",
+    "resultado": "ERRO Falha na IA: {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n"
+  },
+  {
+    "em": "2026-12-18T04:45:38.882Z",
+    "ed": "mercado",
+    "titulo": "Acabador de Pedras em Cachoeiro de Itapemirim, ES - Portal Salário",
+    "resultado": "ERRO Falha na IA: {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n"
+  },
+  {
+    "em": "2026-12-18T04:47:47.365Z",
+    "ed": "mercado",
+    "titulo": "Material shortages in Nghe An province put pressure on numerous construction projects. - Vietnam.vn",
+    "resultado": "ERRO Falha na IA: {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n"
+  },
+  {
+    "em": "2026-12-18T04:49:56.008Z",
+    "ed": "mercado",
+    "titulo": "CNAE 0810-0/03: Extração de Mármore. Cargos e salários 2026 - Portal Salário",
+    "resultado": "ERRO Falha na IA: {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n"
+  },
+  {
+    "em": "2026-12-18T04:50:30.436Z",
+    "ed": "arquitetura",
+    "titulo": "(busca)",
+    "resultado": "101 notícias encontradas nas fontes"
+  },
+  {
+    "em": "2026-12-18T04:50:31.140Z",
+    "ed": "arquitetura",
+    "titulo": "Luminosidade e texturas naturais renovam casa de praia de 380 m² - Casa Cor",
+    "resultado": "ERRO A página respondeu com erro 403. Ela pode bloquear leitura automática."
+  },
+  {
+    "em": "2026-12-18T04:50:37.963Z",
+    "ed": "arquitetura",
+    "titulo": "Projeto residencial em Goiânia recebe menção honrosa em prêmio internacional de arquitetura - Zelo - Portal de Noticias",
+    "resultado": "ERRO A página não tem texto suficiente para produzir uma matéria (pode exigir login ou assinatura)."
+  },
+  {
+    "em": "2026-12-18T04:50:42.731Z",
+    "ed": "arquitetura",
+    "titulo": "Senado inaugura centro cultural em antigo Clube do Servidor, em Brasília - Revista PROJETO",
+    "resultado": "ERRO A página respondeu com erro 403. Ela pode bloquear leitura automática."
+  },
+  {
+    "em": "2026-12-18T04:52:21.040Z",
+    "ed": "arquitetura",
+    "titulo": "Top 10 Best Interior Design Companies In Delhi NCR In 2027 - Inventiva",
+    "resultado": "ERRO Falha na IA: {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n"
+  },
+  {
+    "em": "2026-12-18T04:54:30.727Z",
+    "ed": "arquitetura",
+    "titulo": "Além da estética: as tendências que estão transformando a arquitetura de interiores",
+    "resultado": "ERRO Falha na IA: {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n"
+  },
+  {
+    "em": "2026-12-18T04:56:42.680Z",
+    "ed": "arquitetura",
+    "titulo": "The India Biennale ’26: StoneX Global Brings French And Indian Sculptors Together At The Red Fort - Outlook Luxe",
+    "resultado": "ERRO Falha na IA: {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n"
+  },
+  {
+    "em": "2026-12-18T04:58:50.939Z",
+    "ed": "arquitetura",
+    "titulo": "Mountain Soil Leaves Shanghai Factory Raw and Precise, Pairing Marble Café Counter With Steel - freeyork",
+    "resultado": "ERRO Falha na IA: {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n"
+  },
+  {
+    "em": "2026-12-18T05:00:59.128Z",
+    "ed": "arquitetura",
+    "titulo": "“I've Never Liked a House That Feels Like a Museum” — She Tore Down Her Own Los Angeles Home to Build One With Mediterra",
+    "resultado": "ERRO Falha na IA: {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n"
+  },
+  {
+    "em": "2026-12-18T05:01:33.714Z",
+    "ed": "arquitetura",
+    "titulo": "Design Details: Rolling with Rock at Peacock in Hail, Saudi Arabia - Daily Coffee News by Roast Magazine",
+    "resultado": "ERRO A página respondeu com erro 403. Ela pode bloquear leitura automática."
+  },
+  {
+    "em": "2026-12-18T05:03:12.085Z",
+    "ed": "arquitetura",
+    "titulo": "Rulon International Builds Its Wood Ceiling and Wall Systems for the Long Term - Interior Design Magazine",
+    "resultado": "ERRO Falha na IA: {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n"
+  },
+  {
+    "em": "2026-12-18T05:03:46.861Z",
+    "ed": "arquitetura",
+    "titulo": "Sesc Parque Dom Pedro II: projeto conecta história, natureza e cidade - Casa Cor",
+    "resultado": "ERRO A página respondeu com erro 403. Ela pode bloquear leitura automática."
+  },
+  {
+    "em": "2026-12-18T05:05:25.645Z",
+    "ed": "arquitetura",
+    "titulo": "Arima, a Mallorcan villa inspired by the forests of Japan - Forbes España",
+    "resultado": "ERRO Falha na IA: {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n"
+  },
+  {
+    "em": "2026-12-18T05:07:34.364Z",
+    "ed": "arquitetura",
+    "titulo": "Philing Milano: Materials, Light, and Scenography",
+    "resultado": "ERRO Falha na IA: {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n"
+  },
+  {
+    "em": "2026-12-18T05:09:44.508Z",
+    "ed": "arquitetura",
+    "titulo": "Fundador da academia mais cara do Brasil vai faturar R$ 300 milhões com uma única clínica de saúde - Exame",
+    "resultado": "ERRO Falha na IA: {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n"
+  },
+  {
+    "em": "2026-12-18T05:10:19.067Z",
+    "ed": "arquitetura",
+    "titulo": "Raffles Residences Coconut Grove picks London’s Banda Studio for its 35 homes - Haute Living",
+    "resultado": "ERRO A página respondeu com erro 403. Ela pode bloquear leitura automática."
+  },
+  {
+    "em": "2026-12-18T05:10:23.645Z",
+    "ed": "arquitetura",
+    "titulo": "A casa dos avós que se tornou num atelier premiado em Vila do Conde - Idealista",
+    "resultado": "ERRO A página respondeu com erro 403. Ela pode bloquear leitura automática."
+  },
+  {
+    "em": "2026-12-18T05:12:01.960Z",
+    "ed": "arquitetura",
+    "titulo": "Why natural stone is becoming a favourite in luxury home interiors",
+    "resultado": "ERRO Falha na IA: {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n"
+  },
+  {
+    "em": "2026-12-18T05:14:10.733Z",
+    "ed": "arquitetura",
+    "titulo": "Concord House Case Study | Eco Outdoor Natural Stone Bricks - Architecture & Design",
+    "resultado": "ERRO Falha na IA: {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n"
+  },
+  {
+    "em": "2026-12-18T05:16:19.017Z",
+    "ed": "arquitetura",
+    "titulo": "BoY Awards: Ghislaine Viñas and Young Projects - Interior Design Magazine",
+    "resultado": "ERRO Falha na IA: {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n"
+  },
+  {
+    "em": "2026-12-18T05:18:27.292Z",
+    "ed": "arquitetura",
+    "titulo": "BoY Awards: Studio Patricia Urquiola and Mörschel Arquitectos - Interior Design Magazine",
+    "resultado": "ERRO Falha na IA: {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n"
+  },
+  {
+    "em": "2026-12-18T05:19:01.709Z",
+    "ed": "exportacao",
+    "titulo": "(busca)",
+    "resultado": "20 notícias encontradas nas fontes"
+  },
+  {
+    "em": "2026-12-18T05:19:02.349Z",
+    "ed": "exportacao",
+    "titulo": "Rochas do ES exportam US$ 96,7 mi em novembro, alta de 11% - ES Brasil",
+    "resultado": "ERRO A página respondeu com erro 403. Ela pode bloquear leitura automática."
+  },
+  {
+    "em": "2026-12-18T05:19:07.273Z",
+    "ed": "exportacao",
+    "titulo": "Vitória amplia exportações em 20,8% e atrai novos negócios - Comex do Brasil",
+    "resultado": "ERRO A página não tem texto suficiente para produzir uma matéria (pode exigir login ou assinatura)."
+  },
+  {
+    "em": "2026-12-18T05:19:11.833Z",
+    "ed": "exportacao",
+    "titulo": "Reforma Tributária acende alerta na indústria do Espírito Santo - ES Hoje",
+    "resultado": "ERRO A página respondeu com erro 403. Ela pode bloquear leitura automática."
+  },
+  {
+    "em": "2026-12-18T05:19:16.488Z",
+    "ed": "exportacao",
+    "titulo": "Quartzite, crude or roughly trimmed (HS: 250621) Product Trade, Exporters and Importers - The Observatory of Economic Co",
+    "resultado": "ERRO A página não tem texto suficiente para produzir uma matéria (pode exigir login ou assinatura)."
+  },
+  {
+    "em": "2026-12-18T05:20:47.097Z",
+    "ed": "exportacao",
+    "titulo": "Setor de rochas naturais amplia estratégia para conquistar mercados além dos Estados Unidos - Aqui Notícias",
+    "resultado": "ERRO Falha na IA: {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n"
+  },
+  {
+    "em": "2026-12-18T05:21:21.786Z",
+    "ed": "exportacao",
+    "titulo": "Mármore de Mato Grosso poderá ganhar processamento industrial na ZPE de Cáceres - Expressão Notícias",
+    "resultado": "ERRO A página respondeu com erro 403. Ela pode bloquear leitura automática."
+  },
+  {
+    "em": "2026-12-18T05:21:26.442Z",
+    "ed": "exportacao",
+    "titulo": "Feira de rochas naturais terá 53 compradores internacionais em rodada de negócios - Folha Vitória",
+    "resultado": "ERRO A página respondeu com erro 403. Ela pode bloquear leitura automática."
+  },
+  {
+    "em": "2026-12-18T05:21:30.973Z",
+    "ed": "exportacao",
+    "titulo": "Carmel Stone Imports to Open San Francisco Showroom for Architects, Designers and Trade Professionals - The Desert Sun",
+    "resultado": "ERRO A página respondeu com erro 402. Ela pode bloquear leitura automática."
+  },
+  {
+    "em": "2026-12-18T05:21:35.472Z",
+    "ed": "exportacao",
+    "titulo": "Rochas naturais vendem US$ 2,6 mi em missão à Austrália - ES Brasil",
+    "resultado": "ERRO A página respondeu com erro 403. Ela pode bloquear leitura automática."
+  },
+  {
+    "em": "2026-12-18T05:21:39.576Z",
+    "ed": "exportacao",
+    "titulo": "Trump tariffs latest: New US levies 'will make UK more competitive market'",
+    "resultado": "ERRO A página respondeu com erro 403. Ela pode bloquear leitura automática."
+  },
+  {
+    "em": "2026-12-18T05:23:21.304Z",
+    "ed": "exportacao",
+    "titulo": "Namibe vai contar com polo industrial de rochas ornamentais com capacidade para 36 fábricas - RNA - Unimos o País",
+    "resultado": "ERRO Falha na IA: {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n"
+  },
+  {
+    "em": "2026-12-18T05:25:33.435Z",
+    "ed": "exportacao",
+    "titulo": "Angola começa a exportar em breve produtos acabados resultante da transformação de rochas ornamentais - RNA - Unimos o P",
+    "resultado": "ERRO Falha na IA: {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n"
+  },
+  {
+    "em": "2026-12-18T05:26:08.253Z",
+    "ed": "exportacao",
+    "titulo": "Rochas naturais: missão no Egito vê novo mercado - ES Brasil",
+    "resultado": "ERRO A página respondeu com erro 403. Ela pode bloquear leitura automática."
+  },
+  {
+    "em": "2026-12-18T05:27:47.093Z",
+    "ed": "exportacao",
+    "titulo": "Mercosul-UE: como tratado mexe com o setor de rochas no Ceará - O POVO+",
+    "resultado": "ERRO Falha na IA: {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n"
+  },
+  {
+    "em": "2026-12-18T05:28:21.573Z",
+    "ed": "tecnologia",
+    "titulo": "(busca)",
+    "resultado": "52 notícias encontradas nas fontes"
+  },
+  {
+    "em": "2026-12-18T05:28:21.930Z",
+    "ed": "tecnologia",
+    "titulo": "California Adopts Nation’s First Ban on Quartz Countertops Linked to Worker Deaths - Capital & Main",
+    "resultado": "ERRO A página respondeu com erro 403. Ela pode bloquear leitura automática."
+  },
+  {
+    "em": "2026-12-18T05:28:26.417Z",
+    "ed": "tecnologia",
+    "titulo": "California passes historic ban on some artificial stone products amid lung disease crisis - The Guardian",
+    "resultado": "ERRO A página respondeu com erro 403. Ela pode bloquear leitura automática."
+  },
+  {
+    "em": "2026-12-18T05:30:05.669Z",
+    "ed": "tecnologia",
+    "titulo": "California Safety Board Adopts Engineered Stone Fabrication Ban - Bloomberg Law News",
+    "resultado": "ERRO Falha na IA: {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n"
+  },
+  {
+    "em": "2026-12-18T05:30:40.258Z",
+    "ed": "tecnologia",
+    "titulo": "ATS Experts Available: California to Vote on Proposed Ban on High-Silica Engineered Stone to Prevent Silicosis and Prote",
+    "resultado": "ERRO A página respondeu com erro 403. Ela pode bloquear leitura automática."
+  },
+  {
+    "em": "2026-12-18T05:30:44.776Z",
+    "ed": "tecnologia",
+    "titulo": "Case Summary: Caesarstone Chapter 11 - Bondoro",
+    "resultado": "ERRO A página respondeu com erro 403. Ela pode bloquear leitura automática."
+  },
+  {
+    "em": "2026-12-18T05:32:23.092Z",
+    "ed": "tecnologia",
+    "titulo": "Top 5 Waterjet Cutting Machine Manufacturers Worth Knowing: Industrial CNC Abrasive Waterjet Brands - openPR.com",
+    "resultado": "ERRO Falha na IA: {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n"
+  },
+  {
+    "em": "2026-12-18T05:34:31.386Z",
+    "ed": "tecnologia",
+    "titulo": "As California Moves to Ban Artificial Quartz Countertops — Will Other States Follow? - The Texas Tribune",
+    "resultado": "ERRO Falha na IA: {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n"
+  },
+  {
+    "em": "2026-12-18T05:36:39.941Z",
+    "ed": "tecnologia",
+    "titulo": "Unimech to invest Rs 320 crore in semiconductor manufacturing centre in Bengaluru - The Economic Times",
+    "resultado": "ERRO Falha na IA: {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n"
+  },
+  {
+    "em": "2026-12-18T05:38:48.430Z",
+    "ed": "tecnologia",
+    "titulo": "Paver Block Manufacturing Plant Setup in India - IMARC Group",
+    "resultado": "ERRO Falha na IA: {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n"
+  },
+  {
+    "em": "2026-12-18T05:40:56.980Z",
+    "ed": "tecnologia",
+    "titulo": "Plastic Granules Manufacturing Plant Setup Cost in India - IMARC Group",
+    "resultado": "ERRO Falha na IA: {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n"
+  },
+  {
+    "em": "2026-12-18T05:43:07.507Z",
+    "ed": "tecnologia",
+    "titulo": "California Silicosis Lawyer | Engineered Stone Lawsuits - Beverly Law",
+    "resultado": "ERRO Falha na IA: {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n"
+  },
+  {
+    "em": "2026-12-18T05:45:16.070Z",
+    "ed": "tecnologia",
+    "titulo": "PUF Panel Manufacturing Plant Setup in India - IMARC Group",
+    "resultado": "ERRO Falha na IA: {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n"
+  },
+  {
+    "em": "2026-12-18T05:47:24.839Z",
+    "ed": "tecnologia",
+    "titulo": "Black Sulphur Manufacturing Plant Setup in India - IMARC Group",
+    "resultado": "ERRO Falha na IA: {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n"
+  },
+  {
+    "em": "2026-12-18T05:47:59.712Z",
+    "ed": "tecnologia",
+    "titulo": "California considers ban on engineered stone over worker health concerns - ABC10",
+    "resultado": "ERRO A página respondeu com erro 403. Ela pode bloquear leitura automática."
+  },
+  {
+    "em": "2026-12-18T05:49:38.115Z",
+    "ed": "tecnologia",
+    "titulo": "Silica Dust Exposure Class Action Lawsuit Seeks Lifetime Medical Monitoring for Engineered Stone Workers - AboutLawsuits",
+    "resultado": "ERRO Falha na IA: {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n"
+  },
+  {
+    "em": "2026-12-18T05:50:12.147Z",
+    "ed": "tecnologia",
+    "titulo": "Abrasive Waterjet Cutting Systems Market in Russia: Size, Trends and Forecast to 2035 - IndexBox",
+    "resultado": "Ignorada: relatório pago, anúncio de imóvel ou release"
+  },
+  {
+    "em": "2026-12-18T05:51:46.384Z",
+    "ed": "tecnologia",
+    "titulo": "He cut stone to make dream kitchens. Then an incurable disease left him gasping for air - Los Angeles Times",
+    "resultado": "ERRO Falha na IA: {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n"
+  },
+  {
+    "em": "2026-12-18T05:53:54.675Z",
+    "ed": "tecnologia",
+    "titulo": "Natural Gas Manufacturing Plant Setup in India - IMARC Group",
+    "resultado": "ERRO Falha na IA: {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n"
+  },
+  {
+    "em": "2026-12-18T05:56:02.871Z",
+    "ed": "tecnologia",
+    "titulo": "Rochas ornamentais no Espírito Santo: cidades produtoras, exportações e empregos",
+    "resultado": "ERRO Falha na IA: {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n"
+  },
+  {
+    "em": "2026-12-18T05:58:11.391Z",
+    "ed": "tecnologia",
+    "titulo": "Graphite Manufacturing Plant Setup in India - IMARC Group",
+    "resultado": "ERRO Falha na IA: {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n"
+  },
+  {
+    "em": "2026-12-18T06:00:19.840Z",
+    "ed": "tecnologia",
+    "titulo": "Silicon Wafer Manufacturing Plant Setup in India - IMARC Group",
+    "resultado": "ERRO Falha na IA: {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n"
+  },
+  {
+    "em": "2026-12-18T06:00:54.316Z",
+    "ed": "feiras",
+    "titulo": "(busca)",
+    "resultado": "89 notícias encontradas nas fontes"
+  },
+  {
+    "em": "2026-12-18T06:02:28.605Z",
+    "ed": "feiras",
+    "titulo": "tise 2027 Spotlights the Trends Redefining Flooring, Stone, and Tile - The Manila Times",
+    "resultado": "ERRO Falha na IA: {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n"
+  },
+  {
+    "em": "2026-12-18T06:03:03.272Z",
+    "ed": "feiras",
+    "titulo": "Coverings 2027 Opens Attendee Registration - Kitchen & Bath Design News",
+    "resultado": "ERRO A página respondeu com erro 520. Ela pode bloquear leitura automática."
+  },
+  {
+    "em": "2026-12-18T06:03:07.812Z",
+    "ed": "feiras",
+    "titulo": "UK EV charging costs set to rise 24% in 2027 as Ofgem increases energy price cap - Beinsure",
+    "resultado": "ERRO A página respondeu com erro 403. Ela pode bloquear leitura automática."
+  },
+  {
+    "em": "2026-12-18T06:03:12.911Z",
+    "ed": "feiras",
+    "titulo": "Housing Market in Deep Freeze as 2027 Approaches - Floor Covering Weekly",
+    "resultado": "ERRO A página não tem texto suficiente para produzir uma matéria (pode exigir login ou assinatura)."
+  },
+  {
+    "em": "2026-12-18T06:03:17.003Z",
+    "ed": "feiras",
+    "titulo": "10 prescriptions Medicare Part D won’t cover in 2027",
+    "resultado": "ERRO A página não tem texto suficiente para produzir uma matéria (pode exigir login ou assinatura)."
+  },
+  {
+    "em": "2026-12-18T06:04:55.189Z",
+    "ed": "feiras",
+    "titulo": "UK Pension Data Error Raises Questions Over 2027 Increase - EasternEye",
+    "resultado": "ERRO Falha na IA: {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n"
+  },
+  {
+    "em": "2026-12-18T06:05:29.851Z",
+    "ed": "feiras",
+    "titulo": "EU household gas prices could rise further in 2027 - Institute for Energy Economics and Financial Analysis (IEEFA)",
+    "resultado": "ERRO A página respondeu com erro 403. Ela pode bloquear leitura automática."
+  },
+  {
+    "em": "2026-12-18T06:07:08.316Z",
+    "ed": "feiras",
+    "titulo": "Randolph Water, Sewer Rates To Rise In 2027: What Residents Should Know - Patch",
+    "resultado": "ERRO Falha na IA: {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n"
+  },
+  {
+    "em": "2026-12-18T06:09:17.934Z",
+    "ed": "feiras",
+    "titulo": "Manipur: Senapati to host ‘Footgal Rise 2027’ Women’s Football Tournament from January 19 - India Today NE",
+    "resultado": "ERRO Falha na IA: {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n"
+  },
+  {
+    "em": "2026-12-18T06:11:27.520Z",
+    "ed": "feiras",
+    "titulo": "ONS: British workers see wages rise by 3.5% as employment figures offer hope for 2027 - The Workers Union",
+    "resultado": "ERRO Falha na IA: {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n"
+  },
+  {
+    "em": "2026-12-18T06:12:13.849Z",
+    "ed": "feiras",
+    "titulo": "Medicare Cataract Surgery Coverage in 2027 - Health US News",
+    "resultado": "ERRO The operation was aborted due to timeout"
+  },
+  {
+    "em": "2026-12-18T06:12:18.376Z",
+    "ed": "feiras",
+    "titulo": "What Will Health and Wellness Editors Cover in 2027? KALET Identifies Five Emerging Trends",
+    "resultado": "ERRO fetch failed"
+  },
+  {
+    "em": "2026-12-18T06:13:57.367Z",
+    "ed": "feiras",
+    "titulo": "UK food inflation forecast to rise again as fresh produce prices climb - The Scottish Farmer",
+    "resultado": "ERRO Falha na IA: {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n"
+  },
+  {
+    "em": "2026-12-18T06:14:31.899Z",
+    "ed": "feiras",
+    "titulo": "Alabama WR Lotzeir Brooks re-signs with Crimson Tide for 2027 season - On3",
+    "resultado": "ERRO A página respondeu com erro 403. Ela pode bloquear leitura automática."
+  },
+  {
+    "em": "2026-12-18T06:14:36.441Z",
+    "ed": "feiras",
+    "titulo": "The Best Face Coverings for Skiing & Snowboarding of 2026/2027 - GearJunkie",
+    "resultado": "ERRO A página respondeu com erro 403. Ela pode bloquear leitura automática."
+  },
+  {
+    "em": "2026-12-18T06:16:15.026Z",
+    "ed": "feiras",
+    "titulo": "Alabama Quarterback Re-Signs With Crimson Tide for 2027 Season - Sports Illustrated",
+    "resultado": "ERRO Falha na IA: {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n"
+  },
+  {
+    "em": "2026-12-18T06:18:23.287Z",
+    "ed": "feiras",
+    "titulo": "Rideback Rise Unveils 2027 Fellows (EXCLUSIVE) - Variety",
+    "resultado": "ERRO Falha na IA: {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n"
   }
 ]
