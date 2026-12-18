@@ -3,6 +3,7 @@
 import { XMLParser } from "fast-xml-parser";
 import { publicarDeLink, hashUrl, pautaRuim } from "../lib/pipeline.mjs";
 import { KEYWORDS } from "../lib/config.mjs";
+import { descreverCena } from "../lib/ia.mjs";
 import { todas, salvar, jaVisto, marcarVisto } from "../lib/store.mjs";
 import { obterImagem } from "../lib/imagens.mjs";
 import { resolverBing, decodificar } from "../lib/extrair.mjs";
@@ -32,6 +33,8 @@ const PAUTAS = {
     g("rochas ornamentais mercado", "pt"), g("\"natural stone\" market OR demand", "en"), g("granito OR quartzito OR mármore setor", "pt")],
   arquitetura: [b("pedra natural arquitetura", "pt-BR"), b("natural stone architecture", "en-US"), b("marble interior design", "en-US"),
     g("mármore OR quartzito arquitetura projeto", "pt"), g("\"natural stone\" architecture OR facade", "en"), g("marble OR travertine interior design project", "en")],
+  construcao: [b("rochas naturais construção civil", "pt-BR"), b("stone cladding facade project", "en-US"), b("natural stone construction", "en-US"),
+    g("granito OR mármore OR quartzito fachada OR revestimento obra", "pt"), g("\"natural stone\" cladding OR facade OR flooring construction", "en"), g("dimension stone construction project", "en")],
   exportacao: [b("exportação rochas ornamentais", "pt-BR"), b("exportação granito Espírito Santo", "pt-BR"), b("stone imports United States tariff", "en-US"),
     g("exportação rochas ornamentais", "pt"), g("granite OR quartzite imports Brazil", "en"), g("Centrorochas OR Abirochas exportação", "pt")],
   tecnologia: [b("máquinas beneficiamento rochas", "pt-BR"), b("stone fabrication technology", "en-US"), b("bridge saw waterjet stone", "en-US"),
@@ -60,7 +63,9 @@ const espera = (ms) => new Promise((r) => setTimeout(r, ms));
 /* 1) foto para matérias antigas sem imagem */
 let retro = 0;
 for (const a of todas().filter((x) => !x.img)) {
-  const f = await obterImagem({ id: a.id, editoria: a.editoria, busca: null, descricao: a.title_en });
+  let cena = {};
+  try { cena = await descreverCena({ titulo: a.title_en, resumo: a.excerpt_en, corpo: (a.body_en || []).join("\n") }); } catch {}
+  const f = await obterImagem({ id: a.id, editoria: a.editoria, busca: cena.busca || null, descricao: cena.cena || a.title_en, titulo: a.title_en });
   if (f) { Object.assign(a, { img: f.img, img_credito: f.credito, img_licenca: f.licenca || "", img_origem: f.origem || "", img_tipo: f.tipo }); await salvar(a); retro++; }
 }
 

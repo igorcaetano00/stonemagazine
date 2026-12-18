@@ -1,4 +1,4 @@
-name: "Refazer fotos (Pexels)"
+name: "Refazer imagens a partir do texto"
 on:
   workflow_dispatch:
     inputs:
@@ -17,7 +17,7 @@ concurrency:
 jobs:
   fotos:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
         with: { fetch-depth: 2 }
@@ -27,9 +27,11 @@ jobs:
       - name: Trocar fotos
         env:
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          STONE_GEMINI_KEY: ${{ secrets.STONE_GEMINI_KEY }}
           ALVO: ${{ inputs.alvo }}
         run: |
           if [ -z "$ALVO" ]; then ALVO="$(head -n1 .github/gatilho-fotos.txt)"; fi
           node scripts/refazer-fotos.mjs $ALVO
       - name: Gravar
-        run: .github/actions-commit.sh "Fotos refeitas com Pexels"
+        if: always()
+        run: .github/actions-commit.sh "Imagens refeitas a partir do texto"

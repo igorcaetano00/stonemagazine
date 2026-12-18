@@ -75,21 +75,21 @@
   {
    "chave": "commons:File:Marble contractor Winston Salem NC - panoramio.jpg",
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Marble_contractor_Winston_Salem_NC_-_panoramio.jpg/1280px-Marble_contractor_Winston_Salem_NC_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "credito": "Foto: Emerald Pearl Kitche… / Wikimedia Commons",
+   "credito": "Foto: Emerald Pearl Kitche\u2026 / Wikimedia Commons",
    "licenca": "CC BY 3.0",
    "origem": "https://commons.wikimedia.org/wiki/File:Marble_contractor_Winston_Salem_NC_-_panoramio.jpg"
   },
   {
    "chave": "commons:File:Marble countertops Winston Salem NC - panoramio.jpg",
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Marble_countertops_Winston_Salem_NC_-_panoramio.jpg/1280px-Marble_countertops_Winston_Salem_NC_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "credito": "Foto: Emerald Pearl Kitche… / Wikimedia Commons",
+   "credito": "Foto: Emerald Pearl Kitche\u2026 / Wikimedia Commons",
    "licenca": "CC BY 3.0",
    "origem": "https://commons.wikimedia.org/wiki/File:Marble_countertops_Winston_Salem_NC_-_panoramio.jpg"
   },
   {
    "chave": "commons:File:Granite countertops Winston Salem NC - panoramio.jpg",
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Granite_countertops_Winston_Salem_NC_-_panoramio.jpg/1280px-Granite_countertops_Winston_Salem_NC_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "credito": "Foto: Emerald Pearl Kitche… / Wikimedia Commons",
+   "credito": "Foto: Emerald Pearl Kitche\u2026 / Wikimedia Commons",
    "licenca": "CC BY 3.0",
    "origem": "https://commons.wikimedia.org/wiki/File:Granite_countertops_Winston_Salem_NC_-_panoramio.jpg"
   },
@@ -133,14 +133,14 @@
   {
    "chave": "commons:File:MAERSK HANOI Container Ship (Port Koper SIKOP, 2023).jpg",
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/MAERSK_HANOI_Container_Ship_%28Port_Koper_SIKOP%2C_2023%29.jpg/1280px-MAERSK_HANOI_Container_Ship_%28Port_Koper_SIKOP%2C_2023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "credito": "Foto: Petar Milošević / Wikimedia Commons",
+   "credito": "Foto: Petar Milo\u0161evi\u0107 / Wikimedia Commons",
    "licenca": "CC BY-SA 4.0",
    "origem": "https://commons.wikimedia.org/wiki/File:MAERSK_HANOI_Container_Ship_(Port_Koper_SIKOP,_2023).jpg"
   },
   {
    "chave": "commons:File:MSC HARMONY III (container ship, 2006) in Port Koper (SIKOP, 2024).jpg",
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/MSC_HARMONY_III_%28container_ship%2C_2006%29_in_Port_Koper_%28SIKOP%2C_2024%29.jpg/1280px-MSC_HARMONY_III_%28container_ship%2C_2006%29_in_Port_Koper_%28SIKOP%2C_2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "credito": "Foto: Petar Milošević / Wikimedia Commons",
+   "credito": "Foto: Petar Milo\u0161evi\u0107 / Wikimedia Commons",
    "licenca": "CC BY-SA 4.0",
    "origem": "https://commons.wikimedia.org/wiki/File:MSC_HARMONY_III_(container_ship,_2006)_in_Port_Koper_(SIKOP,_2024).jpg"
   },
@@ -319,9 +319,53 @@
   {
    "chave": "commons:File:Marble contractor Winston Salem NC - panoramio.jpg",
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Marble_contractor_Winston_Salem_NC_-_panoramio.jpg/1280px-Marble_contractor_Winston_Salem_NC_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "credito": "Foto: Emerald Pearl Kitche… / Wikimedia Commons",
+   "credito": "Foto: Emerald Pearl Kitche\u2026 / Wikimedia Commons",
    "licenca": "CC BY 3.0",
    "origem": "https://commons.wikimedia.org/wiki/File:Marble_contractor_Winston_Salem_NC_-_panoramio.jpg"
+  }
+ ],
+ "construcao": [
+  {
+   "chave": "commons:File:Kitchen Countertop Installation & Custom Stone Fitting.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Kitchen_Countertop_Installation_%26_Custom_Stone_Fitting.jpg/1280px-Kitchen_Countertop_Installation_%26_Custom_Stone_Fitting.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credito": "Foto: Donovan Nimmo / Wikimedia Commons",
+   "licenca": "CC0",
+   "origem": "https://commons.wikimedia.org/wiki/File:Kitchen_Countertop_Installation_%26_Custom_Stone_Fitting.jpg"
+  },
+  {
+   "chave": "commons:File:Travertine facade sample 2014 03.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Travertine_facade_sample_2014_03.jpg/1280px-Travertine_facade_sample_2014_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credito": "Foto: Julian Herzog ( Website ) / Wikimedia Commons",
+   "licenca": "CC BY 4.0",
+   "origem": "https://commons.wikimedia.org/wiki/File:Travertine_facade_sample_2014_03.jpg"
+  },
+  {
+   "chave": "commons:File:Travertine facade sample 2014 04.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Travertine_facade_sample_2014_04.jpg/1280px-Travertine_facade_sample_2014_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credito": "Foto: Julian Herzog ( Website ) / Wikimedia Commons",
+   "licenca": "CC BY 4.0",
+   "origem": "https://commons.wikimedia.org/wiki/File:Travertine_facade_sample_2014_04.jpg"
+  },
+  {
+   "chave": "commons:File:Granite slabs for tombstones.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Granite_slabs_for_tombstones.jpg/1280px-Granite_slabs_for_tombstones.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credito": "Foto: Fumikas Sagisavas / Wikimedia Commons",
+   "licenca": "CC0",
+   "origem": "https://commons.wikimedia.org/wiki/File:Granite_slabs_for_tombstones.jpg"
+  },
+  {
+   "chave": "commons:File:Granite Slabs (5571758891).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Granite_Slabs_%285571758891%29.jpg/1280px-Granite_Slabs_%285571758891%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credito": "Foto: U.S. Fish and Wildlife Service Southeast Region / Wikimedia Commons",
+   "licenca": "Public domain",
+   "origem": "https://commons.wikimedia.org/wiki/File:Granite_Slabs_(5571758891).jpg"
+  },
+  {
+   "chave": "commons:File:Dropstone.JPG",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Dropstone.JPG/1280px-Dropstone.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credito": "Foto: Eurico Zimbres / Wikimedia Commons",
+   "licenca": "CC BY-SA 2.5",
+   "origem": "https://commons.wikimedia.org/wiki/File:Dropstone.JPG"
   }
  ]
 }
