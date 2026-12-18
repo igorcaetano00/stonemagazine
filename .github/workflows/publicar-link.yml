@@ -1,5 +1,5 @@
 name: "Publicar link"
-run-name: "Publicar: ${{ inputs.link }}"
+run-name: "Publicar: ${{ inputs.link || 'link do gatilho' }}"
 
 on:
   workflow_dispatch:
@@ -14,6 +14,9 @@ on:
         default: "automatica"
         type: choice
         options: [automatica, mercado, arquitetura, exportacao, tecnologia, feiras]
+  push:
+    branches: [main]
+    paths: [".github/gatilho-link.txt"]
 
 permissions:
   contents: write
@@ -37,7 +40,9 @@ jobs:
           STONE_GEMINI_MODEL: ${{ vars.STONE_GEMINI_MODEL }}
           LINK: ${{ inputs.link }}
           EDITORIA: ${{ inputs.editoria }}
-        run: node scripts/publicar.mjs "$LINK" "$EDITORIA"
+        run: |
+          if [ -z "$LINK" ]; then LINK="$(head -n1 .github/gatilho-link.txt | tr -d '[:space:]')"; EDITORIA="automatica"; fi
+          node scripts/publicar.mjs "$LINK" "$EDITORIA"
       - name: Gravar
         if: always()
         run: .github/actions-commit.sh "Publica matéria por link"
