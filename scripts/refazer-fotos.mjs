@@ -5,6 +5,7 @@
 import { todas, salvar } from "../lib/store.mjs";
 import { obterImagem } from "../lib/imagens.mjs";
 import { descreverCena } from "../lib/ia.mjs";
+import { lerPagina } from "../lib/extrair.mjs";
 import { resumoActions, SITE_PUBLICO } from "./resumo.mjs";
 const alvo = process.argv.slice(2);
 const linhas = [];
@@ -14,7 +15,9 @@ for (const a of todas()) {
   try { cena = await descreverCena({ titulo: a.title_en, resumo: a.excerpt_en, corpo: (a.body_en || []).join("\n") }); }
   catch (e) { console.log(a.id, "sem descrição de cena:", e.message); if (e.esgotado) break; continue; }
   console.log(`\n${a.id}\n  cena: ${cena.cena}`);
-  const f = await obterImagem({ id: a.id, editoria: a.editoria, busca: cena.busca, descricao: cena.cena, titulo: a.title_en });
+  let fonte = null;
+  if (a.fonte?.url) { try { const p = await lerPagina(a.fonte.url); fonte = { url: p.url, nome: a.fonte.nome || p.siteNome, imagem: p.imagem }; } catch { fonte = null; } }
+  const f = await obterImagem({ id: a.id, editoria: a.editoria, busca: cena.busca, descricao: cena.cena, titulo: a.title_en, fonte });
   if (f) {
     Object.assign(a, { img: f.img, img_credito: f.credito, img_licenca: f.licenca || "", img_origem: f.origem || "", img_tipo: f.tipo, img_busca: cena.busca, img_cena: cena.cena });
     await salvar(a);
