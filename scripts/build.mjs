@@ -5,7 +5,7 @@ import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { todas, resumo } from "../lib/store.mjs";
 import { EDITORIAS, SITE, siteUrl } from "../lib/config.mjs";
-import { paginaHome, paginaMateria, paginaEditoria, pagina404, paginaSobre, esc, urlMateria, urlEditoria, urlHome } from "../lib/render.mjs";
+import { paginaHome, paginaMateria, paginaEditoria, pagina404, paginaSobre, paginaContato, esc, urlMateria, urlEditoria, urlHome } from "../lib/render.mjs";
 
 const RAIZ = join(dirname(fileURLToPath(import.meta.url)), "..");
 const OUT = join(RAIZ, "dist");
@@ -48,6 +48,8 @@ for (const lang of ["pt", "en"]) {
 escrever("404.html", pagina404("pt"));
 escrever("sobre.html", paginaSobre("pt", completas.length));
 escrever("en/sobre.html", paginaSobre("en", completas.length));
+escrever("contato.html", paginaContato("pt"));
+escrever("en/contato.html", paginaContato("en"));
 
 /* robots.txt */
 /* robots.txt: buscadores e robôs de IA são bem-vindos (descoberta orgânica) */

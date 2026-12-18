@@ -1,0 +1,37 @@
+/* Formulário de contato: guarda cópia no KV e envia para o e-mail do editor (FormSubmit, gratuito) */
+const DESTINO = "igorantcaetano@gmail.com";
+const ASSUNTOS = ["Sugestão de pauta", "Correção de matéria", "Parceria ou anúncio", "Imprensa", "Outro"];
+
+export async function onRequestPost({ request, env }) {
+  const f = await request.formData();
+  const lang = f.get("idioma") === "en" ? "en" : "pt";
+  const volta = (q) => Response.redirect(new URL((lang === "en" ? "/en/contato" : "/contato") + q, request.url).toString(), 303);
+  if (f.get("empresa_site")) return volta("?ok=1"); // robô de spam (honeypot)
+
+  const v = (k, max) => String(f.get(k) || "").trim().slice(0, max);
+  const dados = {
+    nome: v("nome", 120), empresa: v("empresa", 120), email: v("email", 190).toLowerCase(),
+    telefone: v("telefone", 40), assunto: ASSUNTOS.includes(v("assunto", 60)) ? v("assunto", 60) : "Outro",
+    mensagem: v("mensagem", 5000), idioma: lang,
+  };
+  if (!dados.nome || !/^[^\s@]{1,64}@[^\s@]{1,190}\.[a-z]{2,}$/.test(dados.email) || dados.mensagem.length < 10 || f.get("lgpd") !== "on") {
+    return volta("?erro=campos");
+  }
+
+  const em = new Date().toISOString();
+  if (env.NEWSLETTER) await env.NEWSLETTER.put(`contato:${em}:${dados.email}`, JSON.stringify({ ...dados, em, pais: request.cf?.country || null }));
+
+  try {
+    await fetch(`https://formsubmit.co/ajax/${DESTINO}`, {
+      method: "POST",
+      headers: { "content-type": "application/json", accept: "application/json", referer: "https://stonemagazine.com.br/contato", origin: "https://stonemagazine.com.br" },
+      body: JSON.stringify({
+        _subject: `[Stone Magazine] ${dados.assunto}: ${dados.nome}`,
+        _template: "table", _captcha: "false", _replyto: dados.email,
+        Nome: dados.nome, Empresa: dados.empresa || "-", "E-mail": dados.email, "WhatsApp/Telefone": dados.telefone || "-",
+        Assunto: dados.assunto, Mensagem: dados.mensagem, Idioma: lang.toUpperCase(),
+      }),
+    });
+  } catch { /* a cópia no KV garante que a mensagem não se perde */ }
+  return volta("?ok=1");
+}
