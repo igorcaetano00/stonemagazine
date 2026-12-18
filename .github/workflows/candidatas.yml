@@ -1,0 +1,27 @@
+name: "Fotos candidatas (curadoria)"
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/gatilho-candidatas.txt"]
+permissions:
+  contents: write
+concurrency:
+  group: conteudo
+  cancel-in-progress: false
+jobs:
+  candidatas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci --omit=dev
+      - run: node scripts/candidatas.mjs
+      - name: Gravar
+        run: |
+          git config user.name "Stone Magazine Robô"; git config user.email "robo@stonemagazine.com.br"
+          git add _arquivo/candidatas && git commit -m "Fotos candidatas para curadoria" || exit 0
+          for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done
