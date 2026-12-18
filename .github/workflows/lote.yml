@@ -43,7 +43,7 @@ jobs:
           QTD: ${{ inputs.quantidade }}
           EDS: ${{ inputs.editorias }}
         run: |
-          if [ -z "$QTD" ]; then QTD="$(head -n1 .github/gatilho-lote.txt | tr -dc '0-9')"; QTD="${QTD:-5}"; fi
+          if [ -z "$QTD" ]; then QTD="$(head -n1 .github/gatilho-lote.txt | tr -dc '0-9')"; QTD="${QTD:-5}"; EDS="$(sed -n 2p .github/gatilho-lote.txt | tr -d '[:space:]')"; fi
           node scripts/lote.mjs "$QTD" "$EDS"
       - name: Gravar
         if: always()

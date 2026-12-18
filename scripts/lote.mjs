@@ -6,6 +6,15 @@ import { todas, salvar, jaVisto, marcarVisto } from "../lib/store.mjs";
 import { obterImagem } from "../lib/imagens.mjs";
 import { resolverBing, decodificar } from "../lib/extrair.mjs";
 import { resumoActions, SITE_PUBLICO } from "./resumo.mjs";
+import { writeFileSync } from "node:fs";
+
+/* diagnóstico: cada tentativa vai para content/lote-log.json (gravado mesmo se a execução for cancelada) */
+const LOG = [];
+const registrar = (ed, titulo, resultado) => {
+  const linha = { em: new Date().toISOString(), ed, titulo: titulo.slice(0, 120), resultado: String(resultado).slice(0, 300) };
+  LOG.push(linha); console.log(`[${ed}] ${linha.titulo} => ${linha.resultado}`);
+  writeFileSync("content/lote-log.json", JSON.stringify(LOG, null, 2) + "\n");
+};
 
 const POR_ED = Math.max(1, Math.min(10, parseInt(process.argv[2] || "5", 10) || 5));
 const SO = (process.argv[3] || "").split(",").map((x) => x.trim()).filter(Boolean);
@@ -57,6 +66,7 @@ const relatorio = [];
 for (const [ed, fontes] of Object.entries(PAUTAS)) {
   if (SO.length && !SO.includes(ed)) continue;
   const itens = (await Promise.all(fontes.map(lerFeed))).flat().sort((x, y) => y.data - x.data);
+  registrar(ed, "(busca)", `${itens.length} notícias encontradas nas fontes`);
   const vistosAqui = new Set();
   const publicadas = [], descartes = [];
   let tentativas = 0;
@@ -69,11 +79,13 @@ for (const [ed, fontes] of Object.entries(PAUTAS)) {
     try {
       const r = await publicarDeLink(it.link, { editoria: ed, origem: "lote", modoLink: false, notaMin: 6 });
       await marcarVisto(ht);
+      registrar(ed, it.titulo, r.publicado ? "PUBLICADA " + (r.artigo.img ? "com foto" : "SEM FOTO") : r.motivo);
       if (r.publicado) {
         if (!r.artigo.img) descartes.push(`${it.titulo.slice(0, 70)}: publicada, mas sem foto disponível`);
         publicadas.push(r.artigo);
       } else descartes.push(`${it.titulo.slice(0, 70)}: ${r.motivo.slice(0, 90)}`);
     } catch (e) {
+      registrar(ed, it.titulo, "ERRO " + e.message);
       if (!e.ia) await marcarVisto(ht);
       descartes.push(`${it.titulo.slice(0, 70)}: ${String(e.message).slice(0, 90)}`);
       if (e.ia) await espera(30000);
