@@ -1,5 +1,5 @@
-/* Formulário de contato: guarda cópia no KV e envia para o e-mail do editor (FormSubmit, gratuito) */
-const DESTINO = "igorantcaetano@gmail.com";
+/* Formulário de contato: guarda cópia no KV e envia para o e-mail do editor (FormSubmit, gratuito).
+   O e-mail de destino fica no segredo CONTATO_EMAIL da Cloudflare (nunca no código). */
 const ASSUNTOS = ["Sugestão de pauta", "Correção de matéria", "Parceria ou anúncio", "Imprensa", "Outro"];
 
 export async function onRequestPost({ request, env }) {
@@ -21,8 +21,9 @@ export async function onRequestPost({ request, env }) {
   const em = new Date().toISOString();
   if (env.NEWSLETTER) await env.NEWSLETTER.put(`contato:${em}:${dados.email}`, JSON.stringify({ ...dados, em, pais: request.cf?.country || null }));
 
-  try {
-    await fetch(`https://formsubmit.co/ajax/${DESTINO}`, {
+  const destino = env.CONTATO_EMAIL;
+  if (destino) try {
+    await fetch(`https://formsubmit.co/ajax/${destino}`, {
       method: "POST",
       headers: { "content-type": "application/json", accept: "application/json", referer: "https://stonemagazine.com.br/contato", origin: "https://stonemagazine.com.br" },
       body: JSON.stringify({
