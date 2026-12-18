@@ -11,6 +11,7 @@ const alvo = process.argv.slice(2);
 const linhas = [];
 for (const a of todas()) {
   if (!(alvo.includes("todas") || alvo.some((x) => a.id.startsWith(x)))) continue;
+  if (alvo.includes("todas") && ["fonte", "divulgacao"].includes(a.img_tipo)) continue; // já está com a foto original
   let cena = {};
   try { cena = await descreverCena({ titulo: a.title_en, resumo: a.excerpt_en, corpo: (a.body_en || []).join("\n") }); }
   catch (e) { console.log(a.id, "sem descrição de cena:", e.message); if (e.esgotado) break; continue; }
