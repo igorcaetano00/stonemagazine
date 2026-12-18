@@ -27,6 +27,7 @@ jobs:
       - name: Trocar fotos
         env:
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY || vars.PEXELS_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY || vars.PIXABAY_API_KEY }}
           STONE_GEMINI_KEY: ${{ secrets.STONE_GEMINI_KEY }}
           ALVO: ${{ inputs.alvo }}
           STONE_IMG_REVISAO: "1"

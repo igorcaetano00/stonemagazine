@@ -40,6 +40,7 @@ jobs:
           STONE_GEMINI_KEY: ${{ secrets.STONE_GEMINI_KEY }}
           STONE_GEMINI_MODEL: ${{ vars.STONE_GEMINI_MODEL }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY || vars.PEXELS_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY || vars.PIXABAY_API_KEY }}
           LINK: ${{ inputs.link }}
           EDITORIA: ${{ inputs.editoria }}
         run: |
