@@ -1,0 +1,49 @@
+name: "Lote por editoria"
+run-name: "Lote: ${{ inputs.quantidade || '5' }} por editoria"
+
+on:
+  workflow_dispatch:
+    inputs:
+      quantidade:
+        description: "Matérias por editoria"
+        required: true
+        default: "5"
+        type: string
+      editorias:
+        description: "Editorias (vazio = todas; ex.: mercado,feiras)"
+        required: false
+        default: ""
+        type: string
+  push:
+    branches: [main]
+    paths: [".github/gatilho-lote.txt"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: conteudo
+  cancel-in-progress: false
+
+jobs:
+  lote:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci --omit=dev
+      - name: Buscar, redigir e publicar
+        env:
+          STONE_GEMINI_KEY: ${{ secrets.STONE_GEMINI_KEY }}
+          STONE_GEMINI_MODEL: ${{ vars.STONE_GEMINI_MODEL }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          QTD: ${{ inputs.quantidade }}
+          EDS: ${{ inputs.editorias }}
+        run: |
+          if [ -z "$QTD" ]; then QTD="$(head -n1 .github/gatilho-lote.txt | tr -dc '0-9')"; QTD="${QTD:-5}"; fi
+          node scripts/lote.mjs "$QTD" "$EDS"
+      - name: Gravar
+        if: always()
+        run: .github/actions-commit.sh "Lote de matérias por editoria"

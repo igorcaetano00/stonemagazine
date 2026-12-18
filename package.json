@@ -11,7 +11,8 @@
   "dependencies": {
     "@anthropic-ai/sdk": "^1.22.0",
     "@google/genai": "^3.11.1",
-    "fast-xml-parser": "^5.12.1"
+    "fast-xml-parser": "^5.12.1",
+    "sharp": "^0.35.6"
   },
   "devDependencies": {
     "tailwindcss": "^3.4.19"

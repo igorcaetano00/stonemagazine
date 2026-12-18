@@ -29,6 +29,7 @@ jobs:
         env:
           STONE_GEMINI_KEY: ${{ secrets.STONE_GEMINI_KEY }}
           STONE_GEMINI_MODEL: ${{ vars.STONE_GEMINI_MODEL }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
         run: node scripts/robo.mjs
       - name: Gravar
         if: always()

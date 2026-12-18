@@ -3,7 +3,7 @@
 set -e
 git config user.name "Stone Magazine Robô"
 git config user.email "robo@stonemagazine.com.br"
-git add content
+git add content public/assets/fotos 2>/dev/null || git add content
 if git diff --cached --quiet; then echo "Nada para gravar."; exit 0; fi
 git commit -m "$1"
 for i in 1 2 3; do
