@@ -1,20 +1,20 @@
 {
- "em": "2026-12-18T19:36:16.980Z",
- "materias": 25,
+ "em": "2026-12-18T19:40:16.850Z",
+ "materias": 26,
  "achados": [
   {
    "id": "california-proibe-fabricacao-de-pedra-artificial-com-silica",
    "titulo": "Pedra artificial: Califórnia proíbe fabricação com sílica acima de 1%",
    "tipo": "foto sem relação",
-   "detalhe": "nota 2",
+   "detalhe": "nota 0",
    "acao": ""
   },
   {
    "id": "california-proibe-fabricacao-de-pedra-artificial-com-silica",
    "titulo": "Pedra artificial: Califórnia proíbe fabricação com sílica acima de 1%",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 2",
-   "acao": "Foto: USCapitol / Wikimedia Commons"
+   "detalhe": "foto com nota 0",
+   "acao": "Foto: simonreza09 / Pixabay"
   },
   {
    "id": "california-avanca-para-proibir-superficies-de-quartzo-artificial",
@@ -28,7 +28,7 @@
    "titulo": "Quartzo artificial enfrenta avanço de proibições nos Estados Unidos",
    "tipo": "imagem refeita",
    "detalhe": "foto com nota 2",
-   "acao": "Foto: Ralphs_Fotos / Pixabay"
+   "acao": "Foto: USCapitol / Wikimedia Commons"
   },
   {
    "id": "silicose-pedra-artificial-acao-coletiva-monitoramento-medico",
