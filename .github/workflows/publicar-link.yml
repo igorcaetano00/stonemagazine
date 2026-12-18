@@ -28,7 +28,7 @@ concurrency:
 jobs:
   publicar:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
         with: { fetch-depth: 2 }
@@ -44,8 +44,15 @@ jobs:
           LINK: ${{ inputs.link }}
           EDITORIA: ${{ inputs.editoria }}
         run: |
-          if [ -z "$LINK" ]; then LINK="$(head -n1 .github/gatilho-link.txt | tr -d '[:space:]')"; EDITORIA="automatica"; fi
-          node scripts/publicar.mjs "$LINK" "$EDITORIA"
+          if [ -n "$LINK" ]; then node scripts/publicar.mjs "$LINK" "$EDITORIA"; exit $?; fi
+          # gatilho por arquivo: um link por linha; publica todos, um de cada vez
+          ok=0
+          for L in $(grep -Eo 'https?://[^[:space:]]+' .github/gatilho-link.txt); do
+            node scripts/publicar.mjs "$L" automatica && ok=$((ok+1)) || true
+            sleep 5
+          done
+          echo "publicadas: $ok"
+          [ "$ok" -gt 0 ]
       - name: Gravar
         if: always()
         run: .github/actions-commit.sh "Publica matéria por link"
