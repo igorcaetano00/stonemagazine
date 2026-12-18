@@ -47,10 +47,14 @@ jobs:
           if [ -n "$LINK" ]; then node scripts/publicar.mjs "$LINK" "$EDITORIA"; exit $?; fi
           # gatilho por arquivo: um link por linha; publica todos, um de cada vez
           ok=0
-          for L in $(grep -Eo 'https?://[^[:space:]]+' .github/gatilho-link.txt); do
-            node scripts/publicar.mjs "$L" automatica && ok=$((ok+1)) || true
+          # cada linha: <link> [editoria] [imagem=<url da foto>]
+          while read -r L ED IMG; do
+            case "$L" in http*) ;; *) continue ;; esac
+            [ -z "$ED" ] && ED=automatica
+            case "$ED" in imagem=*) IMG="$ED"; ED=automatica ;; esac
+            STONE_IMAGEM="${IMG#imagem=}" node scripts/publicar.mjs "$L" "$ED" && ok=$((ok+1)) || true
             sleep 5
-          done
+          done < .github/gatilho-link.txt
           echo "publicadas: $ok"
           [ "$ok" -gt 0 ]
       - name: Gravar
