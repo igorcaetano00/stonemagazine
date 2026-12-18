@@ -1,3 +1,3 @@
 5
 
-# meta por editoria (linha 1) e editorias (linha 2, vazio = todas). Rodada manual 18/12 manhã
+# meta por editoria (linha 1) e editorias (linha 2, vazio = todas). Rodada 18/12 9h
