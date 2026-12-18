@@ -1,7 +1,7 @@
 /* Lote de abastecimento: N matérias por editoria, recentes e relevantes, todas com imagem.
    Uso: node scripts/lote.mjs [quantidade_por_editoria=5] [editorias=todas] */
 import { XMLParser } from "fast-xml-parser";
-import { publicarDeLink, hashUrl } from "../lib/pipeline.mjs";
+import { publicarDeLink, hashUrl, pautaRuim } from "../lib/pipeline.mjs";
 import { todas, salvar, jaVisto, marcarVisto } from "../lib/store.mjs";
 import { obterImagem } from "../lib/imagens.mjs";
 import { resolverBing, decodificar } from "../lib/extrair.mjs";
@@ -18,7 +18,7 @@ const registrar = (ed, titulo, resultado) => {
 
 const POR_ED = Math.max(1, Math.min(10, parseInt(process.argv[2] || "5", 10) || 5));
 const SO = (process.argv[3] || "").split(",").map((x) => x.trim()).filter(Boolean);
-const MAX_TENTATIVAS = 14;
+const MAX_TENTATIVAS = 20;
 const DIAS = 30;
 
 const g = (q, l) => l === "pt"
@@ -75,6 +75,7 @@ for (const [ed, fontes] of Object.entries(PAUTAS)) {
     const ht = chaveTitulo(it.titulo);
     if (vistosAqui.has(ht) || await jaVisto(ht) || await jaVisto(hashUrl(it.link))) continue;
     vistosAqui.add(ht);
+    if (pautaRuim(it.titulo, it.link)) { registrar(ed, it.titulo, "Ignorada: relatório pago, anúncio de imóvel ou release"); continue; }
     tentativas++;
     try {
       const r = await publicarDeLink(it.link, { editoria: ed, origem: "lote", modoLink: false, notaMin: 6 });
