@@ -1,0 +1,324 @@
+{
+ "verificado_em": "2026-12-18",
+ "nota": "Datas conferidas nos sites oficiais dos organizadores. Rochas: referência na agenda da Centrorochas (centrorochas.org.br/eventos).",
+ "eventos": [
+  {
+   "id": "bau-2027",
+   "data": "2027-01-11",
+   "fim": "2027-01-15",
+   "nome": "BAU 2027",
+   "setor": [
+    "construcao",
+    "arquitetura"
+   ],
+   "regiao": "europa",
+   "local_pt": "Munique, Alemanha",
+   "local_en": "Munich, Germany",
+   "local": "Messe München",
+   "organizador": "Messe München",
+   "desc_pt": "Maior feira mundial de arquitetura, materiais e sistemas construtivos. Bienal.",
+   "desc_en": "World's leading trade fair for architecture, materials and systems. Biennial.",
+   "url": "https://bau-muenchen.com/en/"
+  },
+  {
+   "id": "world-of-concrete-2027",
+   "data": "2027-01-19",
+   "fim": "2027-01-21",
+   "nome": "World of Concrete 2027",
+   "setor": [
+    "construcao"
+   ],
+   "regiao": "eua",
+   "local_pt": "Las Vegas, EUA",
+   "local_en": "Las Vegas, USA",
+   "local": "Las Vegas Convention Center",
+   "organizador": "Informa Markets",
+   "desc_pt": "Principal feira de construção em concreto e alvenaria dos EUA. Seminários a partir de 18 de janeiro.",
+   "desc_en": "Leading US show for concrete and masonry construction. Education starts January 18.",
+   "url": "https://www.worldofconcrete.com"
+  },
+  {
+   "id": "tise-2027",
+   "data": "2027-02-02",
+   "fim": "2027-02-04",
+   "nome": "TISE / StonExpo 2027",
+   "setor": [
+    "rochas",
+    "revestimentos"
+   ],
+   "regiao": "eua",
+   "local_pt": "Las Vegas, EUA",
+   "local_en": "Las Vegas, USA",
+   "local": "Las Vegas",
+   "organizador": "Informa Markets",
+   "desc_pt": "Feira de pisos, revestimentos e pedra natural (StonExpo) dos EUA.",
+   "desc_en": "US show for flooring, surfaces and natural stone (StonExpo).",
+   "url": "https://www.intlsurfaceevent.com"
+  },
+  {
+   "id": "kbis-ibs-2027",
+   "data": "2027-02-02",
+   "fim": "2027-02-04",
+   "nome": "KBIS + IBS 2027 (Design & Construction Week)",
+   "setor": [
+    "cozinha-banho",
+    "construcao"
+   ],
+   "regiao": "eua",
+   "local_pt": "Las Vegas, EUA",
+   "local_en": "Las Vegas, USA",
+   "local": "Las Vegas Convention Center",
+   "organizador": "NKBA e NAHB",
+   "desc_pt": "Feira de cozinhas e banheiros (KBIS) junto com a feira dos construtores de casas dos EUA (IBS). Vitrine de bancadas.",
+   "desc_en": "Kitchen & bath show (KBIS) co-located with the US home builders' show (IBS). Showcase for countertops.",
+   "url": "https://kbis.com"
+  },
+  {
+   "id": "expo-revestir-2027",
+   "data": "2027-02-22",
+   "fim": "2027-02-26",
+   "nome": "Expo Revestir 2027",
+   "setor": [
+    "revestimentos",
+    "rochas",
+    "arquitetura"
+   ],
+   "regiao": "brasil",
+   "local_pt": "São Paulo, SP",
+   "local_en": "São Paulo, Brazil",
+   "local": "São Paulo Expo",
+   "organizador": "Anfacer",
+   "desc_pt": "Maior feira de revestimentos e acabamentos da América Latina, com setor de rochas ornamentais. 25ª edição.",
+   "desc_en": "Latin America's largest coatings and finishes fair, with an ornamental stone sector. 25th edition.",
+   "url": "https://www.exporevestir.com.br"
+  },
+  {
+   "id": "marmomac-brazil-2027",
+   "data": "2027-03-02",
+   "fim": "2027-03-04",
+   "nome": "Marmomac Brazil 2027",
+   "setor": [
+    "rochas"
+   ],
+   "regiao": "brasil",
+   "local_pt": "São Paulo, SP",
+   "local_en": "São Paulo, Brazil",
+   "local": "São Paulo",
+   "organizador": "Milanez & Milaneze e Veronafiere",
+   "desc_pt": "Feira internacional de rochas naturais, sucessora da Vitória Stone Fair.",
+   "desc_en": "International natural stone fair, successor to Vitória Stone Fair.",
+   "url": "https://marmomacbrazil.com.br"
+  },
+  {
+   "id": "xiamen-stone-fair-2027",
+   "data": "2027-03-16",
+   "fim": "2027-03-19",
+   "nome": "Xiamen Stone Fair 2027",
+   "setor": [
+    "rochas"
+   ],
+   "regiao": "china",
+   "local_pt": "Xiamen, China",
+   "local_en": "Xiamen, China",
+   "local": "Xiamen",
+   "organizador": "Xiamen Stone Fair",
+   "desc_pt": "Maior feira de pedras da Ásia e principal porta de entrada do mercado chinês.",
+   "desc_en": "Asia's largest stone fair and the main gateway to the Chinese market.",
+   "url": "https://www.stonefair.org.cn"
+  },
+  {
+   "id": "feicon-2027",
+   "data": "2027-04-06",
+   "fim": "2027-04-09",
+   "nome": "FEICON 2027",
+   "setor": [
+    "construcao",
+    "arquitetura"
+   ],
+   "regiao": "brasil",
+   "local_pt": "São Paulo, SP",
+   "local_en": "São Paulo, Brazil",
+   "local": "São Paulo Expo",
+   "organizador": "RX Brasil",
+   "desc_pt": "Feira Internacional da Construção Civil, a maior do setor na América Latina.",
+   "desc_en": "International Construction Fair, the largest in Latin America.",
+   "url": "https://www.feicon.com.br"
+  },
+  {
+   "id": "coverings-2027",
+   "data": "2027-04-06",
+   "fim": "2027-04-09",
+   "nome": "Coverings 2027",
+   "setor": [
+    "revestimentos",
+    "rochas"
+   ],
+   "regiao": "eua",
+   "local_pt": "Orlando, EUA",
+   "local_en": "Orlando, USA",
+   "local": "Orlando",
+   "organizador": "Coverings",
+   "desc_pt": "Maior feira de cerâmica e pedra natural da América do Norte.",
+   "desc_en": "North America's largest ceramic tile and natural stone show.",
+   "url": "https://www.coverings.com"
+  },
+  {
+   "id": "salone-del-mobile-2027",
+   "data": "2027-04-13",
+   "fim": "2027-04-18",
+   "nome": "Salone del Mobile.Milano 2027",
+   "setor": [
+    "arquitetura",
+    "cozinha-banho"
+   ],
+   "regiao": "europa",
+   "local_pt": "Milão, Itália",
+   "local_en": "Milan, Italy",
+   "local": "Rho Fiera Milano",
+   "organizador": "Federlegno Arredo Eventi",
+   "desc_pt": "Principal feira mundial de design e mobiliário, com EuroCucina. Referência de tendências de pedra em interiores.",
+   "desc_en": "World's leading design and furniture fair, with EuroCucina. Trend reference for stone in interiors.",
+   "url": "https://www.salonemilano.it/en"
+  },
+  {
+   "id": "canton-fair-2027-fase-2",
+   "data": "2027-04-23",
+   "fim": "2027-04-27",
+   "nome": "Canton Fair 2027, fase 2",
+   "nome_en": "Canton Fair 2027, Phase 2",
+   "setor": [
+    "construcao",
+    "cozinha-banho"
+   ],
+   "regiao": "china",
+   "local_pt": "Cantão (Guangzhou), China",
+   "local_en": "Guangzhou, China",
+   "local": "China Import and Export Fair Complex",
+   "organizador": "China Foreign Trade Centre",
+   "desc_pt": "Fase de casa e materiais de construção da maior feira de exportação da China (141ª sessão).",
+   "desc_en": "Home and building materials phase of China's largest export fair (141st session).",
+   "url": "https://www.cantonfair.org.cn/en-US"
+  },
+  {
+   "id": "aia-2027",
+   "data": "2027-05-19",
+   "fim": "2027-05-22",
+   "nome": "AIA Conference on Architecture & Design 2027",
+   "setor": [
+    "arquitetura"
+   ],
+   "regiao": "eua",
+   "local_pt": "Filadélfia, EUA",
+   "local_en": "Philadelphia, USA",
+   "local": "Philadelphia Convention Center",
+   "organizador": "American Institute of Architects",
+   "desc_pt": "Congresso anual do Instituto Americano de Arquitetos, com feira de 20 a 21 de maio. Ponto de contato com especificadores.",
+   "desc_en": "Annual AIA conference, expo on May 20-21. Key contact point with specifiers.",
+   "url": "https://conferenceonarchitecture.com"
+  },
+  {
+   "id": "concrete-show-2027",
+   "data": "2027-08-17",
+   "fim": "2027-08-19",
+   "nome": "Concrete Show South America 2027",
+   "setor": [
+    "construcao"
+   ],
+   "regiao": "brasil",
+   "local_pt": "São Paulo, SP",
+   "local_en": "São Paulo, Brazil",
+   "local": "São Paulo Expo",
+   "organizador": "Informa Markets",
+   "desc_pt": "Principal evento da cadeia de construção e infraestrutura da América Latina.",
+   "desc_en": "Latin America's main construction and infrastructure event.",
+   "url": "https://www.concreteshow.com.br"
+  },
+  {
+   "id": "cachoeiro-stone-fair-2027",
+   "data": "2027-08-24",
+   "fim": "2027-08-26",
+   "nome": "Cachoeiro Stone Fair 2027",
+   "setor": [
+    "rochas"
+   ],
+   "regiao": "brasil",
+   "local_pt": "Cachoeiro de Itapemirim, ES",
+   "local_en": "Cachoeiro de Itapemirim, Brazil",
+   "local": "Cachoeiro de Itapemirim",
+   "organizador": "Cachoeiro Stone Fair",
+   "desc_pt": "Feira de rochas, máquinas e insumos no maior polo produtor de rochas do Brasil.",
+   "desc_en": "Stone, machinery and supplies fair in Brazil's largest stone-producing hub.",
+   "url": "https://cachoeirostonefair.com.br"
+  },
+  {
+   "id": "cersaie-2027",
+   "data": "2027-09-27",
+   "fim": "2027-10-01",
+   "nome": "Cersaie 2027",
+   "setor": [
+    "revestimentos",
+    "cozinha-banho"
+   ],
+   "regiao": "europa",
+   "local_pt": "Bolonha, Itália",
+   "local_en": "Bologna, Italy",
+   "local": "BolognaFiere",
+   "organizador": "Edi.Cer.",
+   "desc_pt": "Feira internacional de cerâmica para arquitetura e mobiliário de banho.",
+   "desc_en": "International exhibition of ceramic tile and bathroom furnishings.",
+   "url": "https://www.cersaie.it/en/"
+  },
+  {
+   "id": "marmomac-2027",
+   "data": "2027-09-28",
+   "fim": "2027-10-01",
+   "nome": "Marmomac 2027",
+   "setor": [
+    "rochas"
+   ],
+   "regiao": "europa",
+   "local_pt": "Verona, Itália",
+   "local_en": "Verona, Italy",
+   "local": "Veronafiere",
+   "organizador": "Veronafiere",
+   "desc_pt": "Maior feira mundial de pedra natural, design e tecnologia. 61ª edição.",
+   "desc_en": "World's leading natural stone, design and technology fair. 61st edition.",
+   "url": "https://www.marmomac.com/en/"
+  },
+  {
+   "id": "bau-china-2027",
+   "data": "2027-11-03",
+   "fim": "2027-11-05",
+   "nome": "BAU China 2027",
+   "setor": [
+    "construcao",
+    "arquitetura"
+   ],
+   "regiao": "china",
+   "local_pt": "Xangai, China",
+   "local_en": "Shanghai, China",
+   "local": "Shanghai",
+   "organizador": "Messe München",
+   "desc_pt": "Edição chinesa da BAU, para arquitetura, materiais e sistemas construtivos.",
+   "desc_en": "Chinese edition of BAU, for architecture, materials and systems.",
+   "url": "https://bau-muenchen.com/en/"
+  },
+  {
+   "id": "big5-global-2027",
+   "data": "2027-11-22",
+   "fim": "2027-11-25",
+   "nome": "Big 5 Global 2027",
+   "setor": [
+    "construcao"
+   ],
+   "regiao": "oriente-medio",
+   "local_pt": "Dubai, Emirados Árabes",
+   "local_en": "Dubai, UAE",
+   "local": "Dubai Exhibition Centre, Expo City",
+   "organizador": "dmg events",
+   "desc_pt": "Maior evento de construção do Oriente Médio, África e Sul da Ásia.",
+   "desc_en": "Largest construction event in the Middle East, Africa and South Asia.",
+   "url": "https://www.big5global.com"
+  }
+ ]
+}
