@@ -1,0 +1,35 @@
+name: "Revisor de matérias"
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["Robô de pauta", "Publicar link", "Lote por editoria", "Refazer imagens a partir do texto"]
+    types: [completed]
+  schedule:
+    - cron: "23 10 * * *"
+  push:
+    branches: [main]
+    paths: [".github/gatilho-revisor.txt"]
+permissions:
+  contents: write
+concurrency:
+  group: conteudo
+  cancel-in-progress: false
+jobs:
+  revisar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci --omit=dev
+      - name: Revisar
+        env:
+          STONE_GEMINI_KEY: ${{ secrets.STONE_GEMINI_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY || vars.PEXELS_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY || vars.PIXABAY_API_KEY }}
+        run: node scripts/revisor.mjs
+      - name: Gravar
+        if: always()
+        run: .github/actions-commit.sh "Revisor - correções automáticas"
