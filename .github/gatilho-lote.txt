@@ -1,2 +1,3 @@
 5
 
+# meta por editoria (linha 1) e editorias (linha 2, vazio = todas)

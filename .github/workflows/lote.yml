@@ -1,5 +1,5 @@
 name: "Lote por editoria"
-run-name: "Lote: ${{ inputs.quantidade || '5' }} por editoria"
+run-name: "Lote: meta de ${{ inputs.quantidade || '5' }} por editoria"
 
 on:
   workflow_dispatch:
@@ -17,6 +17,10 @@ on:
   push:
     branches: [main]
     paths: [".github/gatilho-lote.txt"]
+  schedule:
+    # todo dia às 05:40 (Brasília), logo depois da renovação da cota gratuita da IA;
+    # completa as editorias até a meta do arquivo .github/gatilho-lote.txt e não faz nada quando já estão completas
+    - cron: "40 8 * * *"
 
 permissions:
   contents: write

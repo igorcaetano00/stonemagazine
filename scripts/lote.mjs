@@ -2,6 +2,7 @@
    Uso: node scripts/lote.mjs [quantidade_por_editoria=5] [editorias=todas] */
 import { XMLParser } from "fast-xml-parser";
 import { publicarDeLink, hashUrl, pautaRuim } from "../lib/pipeline.mjs";
+import { KEYWORDS } from "../lib/config.mjs";
 import { todas, salvar, jaVisto, marcarVisto } from "../lib/store.mjs";
 import { obterImagem } from "../lib/imagens.mjs";
 import { resolverBing, decodificar } from "../lib/extrair.mjs";
@@ -52,6 +53,8 @@ async function lerFeed(url) {
   } catch { return []; }
 }
 const chaveTitulo = (t) => hashUrl(t.toLowerCase().replace(/\s+[-|–]\s+[^-|–]{2,60}$/, "").replace(/[^a-z0-9à-ú ]/g, "").trim());
+const TEMA = new RegExp("(^|[^a-zà-ú])(" + KEYWORDS.map((k) => k.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|") + ")(e?s)?([^a-zà-ú]|$)", "i");
+let cotaEsgotada = false;
 const espera = (ms) => new Promise((r) => setTimeout(r, ms));
 
 /* 1) foto para matérias antigas sem imagem */
@@ -64,6 +67,11 @@ for (const a of todas().filter((x) => !x.img)) {
 /* 2) lote por editoria */
 const relatorio = [];
 for (const [ed, fontes] of Object.entries(PAUTAS)) {
+  if (cotaEsgotada) break;
+  // a meta é o total da editoria no site: rodadas seguintes só completam o que falta
+  const ja = todas().filter((a) => a.editoria === ed).length;
+  const meta = Math.max(0, POR_ED - ja);
+  if (!meta) { registrar(ed, "(meta)", `já tem ${ja} matérias; nada a fazer`); continue; }
   if (SO.length && !SO.includes(ed)) continue;
   const itens = (await Promise.all(fontes.map(lerFeed))).flat().sort((x, y) => y.data - x.data);
   registrar(ed, "(busca)", `${itens.length} notícias encontradas nas fontes`);
@@ -71,10 +79,11 @@ for (const [ed, fontes] of Object.entries(PAUTAS)) {
   const publicadas = [], descartes = [];
   let tentativas = 0;
   for (const it of itens) {
-    if (publicadas.length >= POR_ED || tentativas >= MAX_TENTATIVAS) break;
+    if (publicadas.length >= meta || tentativas >= MAX_TENTATIVAS) break;
     const ht = chaveTitulo(it.titulo);
     if (vistosAqui.has(ht) || await jaVisto(ht) || await jaVisto(hashUrl(it.link))) continue;
     vistosAqui.add(ht);
+    if (!TEMA.test(it.titulo)) continue; // título sem relação com o setor: nem gasta IA
     if (pautaRuim(it.titulo, it.link)) { registrar(ed, it.titulo, "Ignorada: relatório pago, anúncio de imóvel ou release"); continue; }
     tentativas++;
     try {
@@ -89,6 +98,7 @@ for (const [ed, fontes] of Object.entries(PAUTAS)) {
       registrar(ed, it.titulo, "ERRO " + e.message);
       if (!e.ia) await marcarVisto(ht);
       descartes.push(`${it.titulo.slice(0, 70)}: ${String(e.message).slice(0, 90)}`);
+      if (e.esgotado) { cotaEsgotada = true; break; }
       if (e.ia) await espera(30000);
     }
     await espera(4000); // respeita o limite de requisições do nível gratuito
@@ -97,9 +107,9 @@ for (const [ed, fontes] of Object.entries(PAUTAS)) {
   console.log(`${ed}: ${publicadas.length}/${POR_ED} publicadas (${tentativas} tentativas)`);
 }
 
-let md = `### Lote de matérias\n\nFotos adicionadas em matérias antigas: ${retro}\n`;
+let md = `### Lote de matérias\n\nFotos adicionadas em matérias antigas: ${retro}\n${cotaEsgotada ? "\n> A cota diária gratuita da IA acabou. O restante sai na próxima rodada.\n" : ""}`;
 for (const r of relatorio) {
-  md += `\n**${r.ed}**: ${r.publicadas.length} de ${POR_ED} publicadas (${r.candidatos} notícias encontradas)\n`;
+  md += `\n**${r.ed}**: ${r.publicadas.length} novas nesta rodada (meta ${POR_ED} por editoria) (${r.candidatos} notícias encontradas)\n`;
   md += r.publicadas.map((a) => `- [${a.title_pt}](${SITE_PUBLICO}/materia/${a.id})${a.img ? "" : " (sem foto)"}`).join("\n") + "\n";
   if (r.descartes.length) md += `<details><summary>${r.descartes.length} descartadas</summary>\n\n${r.descartes.map((d) => "- " + d).join("\n")}\n</details>\n`;
 }
