@@ -1,111 +1,76 @@
 {
- "em": "2026-12-18T18:31:35.206Z",
- "materias": 18,
+ "em": "2026-12-18T19:06:31.950Z",
+ "materias": 24,
  "achados": [
   {
-   "id": "rochas-naturais-interiores-luxo-stone-fest-india",
-   "titulo": "Rochas naturais ampliam destaque no setor de interiores de luxo",
-   "tipo": "matéria repetida",
-   "detalhe": "mesmo fato de \"Granito indiano busca ampliar presença e exportações no mercado global\"",
-   "acao": "despublicada"
-  },
-  {
-   "id": "exportacao-rochas-brasil-diversifica-mercados-marmomac-2027",
-   "titulo": "Exportação de rochas: Brasil mira diversificação na Marmomac 2027",
-   "tipo": "matéria repetida",
-   "detalhe": "mesmo fato de \"Setor de rochas do ES enfrenta nova geografia da extração e tarifas\"",
-   "acao": "despublicada"
-  },
-  {
-   "id": "california-avanca-para-proibir-superficies-de-quartzo-artificial",
-   "titulo": "Quartzo artificial enfrenta avanço de proibições nos Estados Unidos",
-   "tipo": "matéria repetida",
-   "detalhe": "mesmo fato de \"Pedra artificial: Califórnia proíbe fabricação com sílica acima de 1%\"",
-   "acao": "despublicada"
-  },
-  {
-   "id": "silicose-pedra-artificial-acao-coletiva-monitoramento-medico",
-   "titulo": "Silicose em pedra artificial: ação coletiva pede exames nos EUA",
-   "tipo": "matéria repetida",
-   "detalhe": "mesmo fato de \"Pedra artificial: Califórnia proíbe fabricação com sílica acima de 1%\"",
-   "acao": "despublicada"
-  },
-  {
-   "id": "coverings-2027-abre-inscricoes-antecipadas-e-reserva-de-hoteis",
-   "titulo": "Coverings 2027 abre inscrições antecipadas gratuitas em Orlando",
-   "tipo": "matéria repetida",
-   "detalhe": "mesmo fato de \"Coverings 2027 antecipa programa de palestras técnicas em Orlando\"",
-   "acao": "despublicada"
-  },
-  {
-   "id": "andhra-pradesh-sedia-festival-internacional-de-pedras-naturais",
-   "titulo": "Andhra Pradesh sediará o International Stone Fest 2026 em dezembro",
-   "tipo": "matéria repetida",
-   "detalhe": "mesmo fato de \"Granito indiano busca ampliar presença e exportações no mercado global\"",
-   "acao": "despublicada"
-  },
-  {
-   "id": "exportacoes-rochas-brasil-agosto-tarifas-eua",
-   "titulo": "Exportações de rochas brasileiras somam US$ 964 mi até agosto",
-   "tipo": "possível repetição",
-   "detalhe": "parece o mesmo fato de \"Setor de rochas do ES enfrenta nova geografia da extração e tarifas\" (publicada por link: mantida)",
-   "acao": ""
-  },
-  {
-   "id": "cosentino-elimina-silica-silestone-proibicao-california",
-   "titulo": "Sílica cristalina: Cosentino tornará Silestone zero sílica até 2027",
-   "tipo": "possível repetição",
-   "detalhe": "parece o mesmo fato de \"Pedra artificial: Califórnia proíbe fabricação com sílica acima de 1%\" (publicada por link: mantida)",
-   "acao": ""
-  },
-  {
-   "id": "quartzitos-espirito-santo-mercado-luxo-europa",
-   "titulo": "Quartzitos do Espírito Santo conquistam mercado de luxo na Europa",
-   "tipo": "possível repetição",
-   "detalhe": "parece o mesmo fato de \"Exportação de rochas do Ceará avalia impactos do acordo Mercosul-UE\" (publicada por link: mantida)",
-   "acao": ""
-  },
-  {
    "id": "marmore-branco-relevancia-atemporal-design-interiores",
    "titulo": "Mármore branco mantém relevância atemporal no design de interiores",
-   "tipo": "foto sem relação",
-   "detalhe": "nota 2",
-   "acao": ""
-  },
-  {
-   "id": "marmore-branco-relevancia-atemporal-design-interiores",
-   "titulo": "Mármore branco mantém relevância atemporal no design de interiores",
-   "tipo": "imagem refeita",
-   "detalhe": "foto com nota 2",
-   "acao": "Foto: Reprodução / note（ノート）"
-  },
-  {
-   "id": "california-proibe-fabricacao-de-pedra-artificial-com-silica",
-   "titulo": "Pedra artificial: Califórnia proíbe fabricação com sílica acima de 1%",
-   "tipo": "foto sem relação",
-   "detalhe": "nota 0",
-   "acao": ""
-  },
-  {
-   "id": "california-proibe-fabricacao-de-pedra-artificial-com-silica",
-   "titulo": "Pedra artificial: Califórnia proíbe fabricação com sílica acima de 1%",
-   "tipo": "imagem refeita",
-   "detalhe": "foto com nota 0",
-   "acao": "Foto: Hans / Pixabay"
-  },
-  {
-   "id": "residuos-de-rochas-es-investe-r-998-mil-em-agrominerais",
-   "titulo": "Resíduos de rochas: ES investe R$ 998 mil em agrominerais",
    "tipo": "foto sem relação",
    "detalhe": "nota 3",
    "acao": ""
   },
   {
+   "id": "marmore-branco-relevancia-atemporal-design-interiores",
+   "titulo": "Mármore branco mantém relevância atemporal no design de interiores",
+   "tipo": "imagem refeita",
+   "detalhe": "foto com nota 3",
+   "acao": "Foto: DokaRyan / Pixabay"
+  },
+  {
+   "id": "california-proibe-fabricacao-de-pedra-artificial-com-silica",
+   "titulo": "Pedra artificial: Califórnia proíbe fabricação com sílica acima de 1%",
+   "tipo": "foto sem relação",
+   "detalhe": "nota 2",
+   "acao": ""
+  },
+  {
+   "id": "california-proibe-fabricacao-de-pedra-artificial-com-silica",
+   "titulo": "Pedra artificial: Califórnia proíbe fabricação com sílica acima de 1%",
+   "tipo": "imagem refeita",
+   "detalhe": "foto com nota 2",
+   "acao": "Foto: jannonivergall / Pixabay"
+  },
+  {
+   "id": "california-avanca-para-proibir-superficies-de-quartzo-artificial",
+   "titulo": "Quartzo artificial enfrenta avanço de proibições nos Estados Unidos",
+   "tipo": "foto sem relação",
+   "detalhe": "nota 2",
+   "acao": ""
+  },
+  {
+   "id": "california-avanca-para-proibir-superficies-de-quartzo-artificial",
+   "titulo": "Quartzo artificial enfrenta avanço de proibições nos Estados Unidos",
+   "tipo": "imagem refeita",
+   "detalhe": "foto com nota 2",
+   "acao": "Foto: lampegiarre / Pixabay"
+  },
+  {
+   "id": "silicose-pedra-artificial-acao-coletiva-monitoramento-medico",
+   "titulo": "Silicose em pedra artificial: ação coletiva pede exames nos EUA",
+   "tipo": "foto sem relação",
+   "detalhe": "nota 2",
+   "acao": ""
+  },
+  {
+   "id": "silicose-pedra-artificial-acao-coletiva-monitoramento-medico",
+   "titulo": "Silicose em pedra artificial: ação coletiva pede exames nos EUA",
+   "tipo": "imagem refeita",
+   "detalhe": "foto com nota 2",
+   "acao": "Foto: ThMilherou / Pixabay"
+  },
+  {
+   "id": "residuos-de-rochas-es-investe-r-998-mil-em-agrominerais",
+   "titulo": "Resíduos de rochas: ES investe R$ 998 mil em agrominerais",
+   "tipo": "foto sem relação",
+   "detalhe": "nota 2",
+   "acao": ""
+  },
+  {
    "id": "residuos-de-rochas-es-investe-r-998-mil-em-agrominerais",
    "titulo": "Resíduos de rochas: ES investe R$ 998 mil em agrominerais",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 3",
-   "acao": "Foto: khoinguyenfoto / Pixabay"
+   "detalhe": "foto com nota 2",
+   "acao": "Foto: jarmoluk / Pixabay"
   }
  ]
 }
