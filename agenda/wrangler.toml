@@ -1,0 +1,9 @@
+# Despertador do robô: aciona os fluxos do GitHub no horário (o agendador do GitHub atrasa e pula horários)
+name = "stonemagazine-agenda"
+main = "index.js"
+compatibility_date = "2026-12-01"
+workers_dev = false
+
+[triggers]
+# horários em UTC: robô às 8h17, 10h17, 12h17, 14h17, 16h17, 18h17 e 20h17 de Brasília; lote e revisão às 5h40
+crons = ["17 11-23/2 * * *", "40 8 * * *"]
