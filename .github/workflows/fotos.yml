@@ -29,6 +29,7 @@ jobs:
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           STONE_GEMINI_KEY: ${{ secrets.STONE_GEMINI_KEY }}
           ALVO: ${{ inputs.alvo }}
+          STONE_IMG_REVISAO: "1"
         run: |
           if [ -z "$ALVO" ]; then ALVO="$(head -n1 .github/gatilho-fotos.txt)"; fi
           node scripts/refazer-fotos.mjs $ALVO
