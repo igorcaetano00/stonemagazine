@@ -1,6 +1,6 @@
 {
- "em": "2026-12-18T19:40:16.850Z",
- "materias": 26,
+ "em": "2026-12-18T21:19:13.087Z",
+ "materias": 27,
  "achados": [
   {
    "id": "california-proibe-fabricacao-de-pedra-artificial-com-silica",
@@ -14,7 +14,7 @@
    "titulo": "Pedra artificial: Califórnia proíbe fabricação com sílica acima de 1%",
    "tipo": "imagem refeita",
    "detalhe": "foto com nota 0",
-   "acao": "Foto: simonreza09 / Pixabay"
+   "acao": "Foto: ottawagraphics / Pixabay"
   },
   {
    "id": "california-avanca-para-proibir-superficies-de-quartzo-artificial",
@@ -33,16 +33,44 @@
   {
    "id": "silicose-pedra-artificial-acao-coletiva-monitoramento-medico",
    "titulo": "Silicose em pedra artificial: ação coletiva pede exames nos EUA",
-   "tipo": "foto sem relação",
-   "detalhe": "nota 2",
+   "tipo": "foto repetida",
+   "detalhe": "mesma foto de \"Quartzo artificial enfrenta avanço de proibições nos Estados Unidos\"",
    "acao": ""
   },
   {
    "id": "silicose-pedra-artificial-acao-coletiva-monitoramento-medico",
    "titulo": "Silicose em pedra artificial: ação coletiva pede exames nos EUA",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 2",
+   "detalhe": "foto repetida",
    "acao": "Foto: USCapitol / Wikimedia Commons"
+  },
+  {
+   "id": "silicose-pedra-artificial-acao-coletiva-monitoramento-medico",
+   "titulo": "Silicose em pedra artificial: ação coletiva pede exames nos EUA",
+   "tipo": "foto sem relação",
+   "detalhe": "nota 0",
+   "acao": ""
+  },
+  {
+   "id": "silicose-pedra-artificial-acao-coletiva-monitoramento-medico",
+   "titulo": "Silicose em pedra artificial: ação coletiva pede exames nos EUA",
+   "tipo": "imagem refeita",
+   "detalhe": "foto com nota 0",
+   "acao": "Foto: ByZibo / Wikimedia Commons"
+  },
+  {
+   "id": "perfect-stones-lanca-guia-sobre-bancadas-de-quartzo",
+   "titulo": "Perfect Stones lança guia online para escolha de bancadas de quartzo",
+   "tipo": "foto sem relação",
+   "detalhe": "nota 3",
+   "acao": ""
+  },
+  {
+   "id": "perfect-stones-lanca-guia-sobre-bancadas-de-quartzo",
+   "titulo": "Perfect Stones lança guia online para escolha de bancadas de quartzo",
+   "tipo": "imagem refeita",
+   "detalhe": "foto com nota 3",
+   "acao": "Foto: martynaszulist / Pixabay"
   }
  ]
 }
