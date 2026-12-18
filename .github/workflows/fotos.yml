@@ -1,0 +1,35 @@
+name: "Refazer fotos (Pexels)"
+on:
+  workflow_dispatch:
+    inputs:
+      alvo:
+        description: "todas, ou ids das matérias separados por espaço"
+        required: true
+        default: "todas"
+  push:
+    branches: [main]
+    paths: [".github/gatilho-fotos.txt"]
+permissions:
+  contents: write
+concurrency:
+  group: conteudo
+  cancel-in-progress: false
+jobs:
+  fotos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci --omit=dev
+      - name: Trocar fotos
+        env:
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          ALVO: ${{ inputs.alvo }}
+        run: |
+          if [ -z "$ALVO" ]; then ALVO="$(head -n1 .github/gatilho-fotos.txt)"; fi
+          node scripts/refazer-fotos.mjs $ALVO
+      - name: Gravar
+        run: .github/actions-commit.sh "Fotos refeitas com Pexels"
