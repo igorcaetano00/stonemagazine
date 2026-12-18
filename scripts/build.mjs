@@ -5,7 +5,7 @@ import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { todas, resumo } from "../lib/store.mjs";
 import { EDITORIAS, SITE, siteUrl } from "../lib/config.mjs";
-import { paginaHome, paginaMateria, paginaEditoria, pagina404, esc, urlMateria, urlEditoria, urlHome } from "../lib/render.mjs";
+import { paginaHome, paginaMateria, paginaEditoria, pagina404, paginaSobre, esc, urlMateria, urlEditoria, urlHome } from "../lib/render.mjs";
 
 const RAIZ = join(dirname(fileURLToPath(import.meta.url)), "..");
 const OUT = join(RAIZ, "dist");
@@ -46,14 +46,27 @@ for (const lang of ["pt", "en"]) {
   }
 }
 escrever("404.html", pagina404("pt"));
+escrever("sobre.html", paginaSobre("pt", completas.length));
+escrever("en/sobre.html", paginaSobre("en", completas.length));
 
 /* robots.txt */
-escrever("robots.txt", `User-agent: *\nAllow: /\nDisallow: /api/\n\nSitemap: ${u}/sitemap.xml\nSitemap: ${u}/news-sitemap.xml\n`);
+/* robots.txt: buscadores e robôs de IA são bem-vindos (descoberta orgânica) */
+const robosIA = ["Googlebot", "Googlebot-News", "Google-Extended", "Bingbot", "GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "Claude-User", "PerplexityBot", "Perplexity-User", "Applebot", "Applebot-Extended", "DuckDuckBot", "meta-externalagent", "CCBot"];
+escrever("robots.txt", `${robosIA.map((b) => `User-agent: ${b}\nAllow: /\n`).join("\n")}\nUser-agent: *\nAllow: /\nDisallow: /api/\n\nSitemap: ${u}/sitemap.xml\nSitemap: ${u}/news-sitemap.xml\n# Resumo para IAs: ${u}/llms.txt\n`);
+
+/* llms.txt: resumo do portal para assistentes de IA */
+const llms = [`# ${SITE.nome}`, "", `> ${SITE.descricao_pt} / ${SITE.descricao_en}`, "",
+  "Portal bilíngue (PT-BR e EN) de notícias do setor de rochas naturais (granito, quartzito, mármore), arquitetura e construção, com foco no eixo Brasil e Estados Unidos. Toda matéria credita e linka a fonte original. Política editorial: " + u + "/sobre", "",
+  "## Editorias", ...EDITORIAS.map((e) => `- [${e.pt} / ${e.en}](${u}${urlEditoria("pt", e.id)}): ${e.desc_pt}`), "",
+  "## Matérias recentes", ...lista.slice(0, 60).map((a) => `- [${a.title_pt}](${u}${urlMateria("pt", a.id)}) ([EN](${u}${urlMateria("en", a.id)})): ${a.excerpt_pt}`), "",
+  "## Feeds", `- RSS PT: ${u}/feed.xml`, `- RSS EN: ${u}/en/feed.xml`, `- Sitemap: ${u}/sitemap.xml`, ""].join("\n");
+escrever("llms.txt", llms);
 
 /* sitemap geral com PT/EN e hreflang */
 const par = (pt, en, mod) => ["pt", "en"].map((l) => `<url><loc>${u}${l === "en" ? en : pt}</loc>${mod ? `<lastmod>${mod}</lastmod>` : ""}<xhtml:link rel="alternate" hreflang="pt-BR" href="${u}${pt}"/><xhtml:link rel="alternate" hreflang="en" href="${u}${en}"/><xhtml:link rel="alternate" hreflang="x-default" href="${u}${pt}"/></url>`).join("\n");
 const urls = [
   par(urlHome("pt"), urlHome("en"), lista[0]?.criado_em),
+  par("/sobre", "/en/sobre", null),
   ...EDITORIAS.filter((e) => lista.some((a) => a.editoria === e.id)).map((e) => par(urlEditoria("pt", e.id), urlEditoria("en", e.id), lista.find((a) => a.editoria === e.id)?.criado_em)),
   ...lista.map((a) => par(urlMateria("pt", a.id), urlMateria("en", a.id), a.atualizado_em || a.criado_em)),
 ];

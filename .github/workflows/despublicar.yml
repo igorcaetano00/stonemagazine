@@ -22,9 +22,14 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
       - name: Remover
         env:
           MATERIA: ${{ inputs.materia }}
         run: node scripts/despublicar.mjs "$MATERIA"
       - name: Gravar
         run: .github/actions-commit.sh "Despublica matéria"
+      - name: Avisar buscadores (IndexNow)
+        if: success()
+        continue-on-error: true
+        run: sleep 150 && node scripts/indexnow.mjs

@@ -22,6 +22,7 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
       - uses: actions/setup-node@v4
         with: { node-version: 22, cache: npm }
       - run: npm ci --omit=dev
@@ -34,3 +35,7 @@ jobs:
       - name: Gravar
         if: always()
         run: .github/actions-commit.sh "Robô de pauta"
+      - name: Avisar buscadores (IndexNow)
+        if: success()
+        continue-on-error: true
+        run: sleep 150 && node scripts/indexnow.mjs
