@@ -1,0 +1,48 @@
+{
+  "id": "setor-rochas-espirito-santo-logistica-tarifas-eua",
+  "editoria": "mercado",
+  "data": "2026-12-18",
+  "img": "/assets/fotos/setor-rochas-espirito-santo-logistica-tarifas-eua.jpg",
+  "img_credito": "Foto: W.carter / Wikimedia Commons",
+  "img_licenca": "CC BY-SA 4.0",
+  "img_origem": "https://commons.wikimedia.org/w/index.php?curid=132885481",
+  "img_tipo": "banco",
+  "criado_em": "2026-12-18T06:31:48.746Z",
+  "atualizado_em": "2026-12-18T06:31:48.746Z",
+  "origem": "lote",
+  "tipo": "curadoria",
+  "ia": true,
+  "fonte": {
+    "nome": "agazeta.com.br",
+    "url": "https://www.agazeta.com.br/colunas/savio-bertochi-cacador/o-dilema-capixaba-das-rochas-entre-o-protagonismo-industrial-e-a-nova-geografia-do-setor-1226",
+    "titulo": "O dilema capixaba das rochas: entre o protagonismo industrial e a nova geografia do setor",
+    "publicado": "2026-12-05T06:00:00Z"
+  },
+  "palavras_chave": [
+    "rochas ornamentais",
+    "Espírito Santo",
+    "Abirochas",
+    "quartzito",
+    "tarifas dos EUA",
+    "beneficiamento de rochas",
+    "exportação de pedras"
+  ],
+  "title_pt": "Setor de rochas do ES enfrenta nova geografia da extração e tarifas",
+  "title_en": "Stone Sector in Brazil Adapts to Shifting Quarries and US Tariffs",
+  "excerpt_pt": "Estudo da Abirochas analisa a migração da extração para o Nordeste, o impacto do transporte rodoviário e as tarifas dos EUA sobre a indústria capixaba.",
+  "excerpt_en": "An Abirochas study shows how Brazilian stone processing faces logistical hurdles from distant quarries and shifting United States import tariff policies.",
+  "body_pt": [
+    "O setor de rochas ornamentais do Espírito Santo passa por uma reestruturação produtiva e logística provocada pela mudança geográfica nos polos de extração no Brasil. Um estudo de Cid Chiodi Filho, consultor técnico da Associação Brasileira da Indústria de Rochas Ornamentais (Abirochas), divulgado na Revista Econômica do Nordeste, demonstra que a extração migrou fortemente para os estados nordestinos. O território capixaba ainda retém mais de 90% da capacidade nacional de beneficiamento de chapas, mas precisa responder a esse distanciamento das fontes de matéria-prima.",
+    "Os dados apresentados apontam que o Nordeste concentrou 49% da produção brasileira em 2025, reunindo as principais jazidas de materiais exóticos e quartzitos maciços. Como o Espírito Santo não detém reservas exploráveis de quartzito maciço, as serrarias locais tornaram-se dependentes do transporte rodoviário para trazer blocos brutos das pedreiras nordestinas. Após o processamento industrial, grande parcela das chapas acabadas segue para portos no Rio de Janeiro e em São Paulo para exportação.",
+    "Esse formato operacional acarreta despesas elevadas de frete e eleva a pegada de carbono dos materiais beneficiados. O contexto comercial traz complexidade adicional em virtude das oscilações nos mercados parceiros. O ano de 2026 registra uma retração nas compras efetuadas pelos Estados Unidos, maior comprador das chapas brasileiras, ao mesmo tempo em que a China intensifica a aquisição de blocos em estado bruto, gerando risco de reprimarização da pauta exportadora.",
+    "As regras tributárias nos Estados Unidos introduziram novas dificuldades aos exportadores. O governo norte-americano concedeu isenção da sobretaxa de 25% para os quartzitos, mas conservou pesadas tarifas sobre granitos e mármores, que alcançam alíquotas combinadas de até 37,5%. O resultado é um ambiente regulatório desigual entre as diferentes categorias de rochas processadas nas plantas capixabas.",
+    "Para a indústria nacional e os importadores internacionais, a superação desses gargalos depende da eficiência produtiva e do alinhamento comercial. Apesar da distância das lavras e dos entraves tarifários externos, o polo capixaba preserva diferenciais cruciais, apoiado em avançado conhecimento técnico fabril, inteligência de mercado e forte liderança comercial."
+  ],
+  "body_en": [
+    "The ornamental stone sector in Espírito Santo is undergoing a structural and logistical transformation driven by shifting quarrying regions across Brazil. A study by Cid Chiodi Filho, technical consultant for the Brazilian Natural Stone Industry Association (Abirochas), published in Revista Econômica do Nordeste, shows that quarrying has migrated heavily to the Northeast. Even though Espírito Santo retains over 90% of Brazil slab processing capacity, local plants must now manage operations far removed from extraction sites.",
+    "The research highlights that the Northeast accounted for 49% of national output in 2025, holding the primary reserves of exotic materials and massive quartzites. Because Espírito Santo lacks viable massive quartzite deposits, manufacturing facilities depend on long distance trucking to bring raw blocks from northeastern quarries. After processing, a considerable volume of finished slabs travels to seaports in Rio de Janeiro and São Paulo for international shipment.",
+    "This logistics network generates operational cost increases and enlarges the carbon footprint of the finished slabs. Global commercial dynamics add further pressure to this framework. The year 2026 marks a pullback in purchasing from the United States, the primary destination for processed slabs, while China expands raw block procurement, threatening to shift exports toward lower added value goods.",
+    "Trade restrictions in the United States have created additional market hurdles for exporters. American authorities granted an exemption from an additional 25% tariff to quartzites, yet kept heavy duties on granites and marbles, which can reach combined rates of up to 37.5%. This tariff disparity creates uneven commercial conditions across different natural stone varieties processed in Brazil.",
+    "For processors, fabricators, and stone buyers, navigating this reality requires strategic supply chain management and trade flexibility. Despite freight challenges and overseas tariffs, the industrial cluster in Espírito Santo continues to build on key strengths, including extensive technical processing knowledge, business intelligence, and established commercial leadership."
+  ]
+}
