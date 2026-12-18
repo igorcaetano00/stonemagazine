@@ -5,7 +5,7 @@
    3. foto sem relação com a matéria (nota da IA): refaz a imagem
    4. crédito coerente com a origem da foto
    5. texto: acentos, travessão, tamanho de título e resumo, editoria válida
-   6. matéria repetida (mesmo fato): despublica a mais nova
+   6. matéria repetida (mesmo fato): aponta no relatório (não despublica sozinho)
    O resultado vai para content/revisao.json e para o resumo do GitHub. */
 import sharp from "sharp";
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
@@ -56,13 +56,8 @@ if (ia) {
     const antes = artigos.slice(0, i).filter((x) => t - new Date(x.criado_em).getTime() < 21 * 864e5);
     let igual = null;
     try { igual = await ia.mesmoFato(a, antes.slice(-40)); } catch (e) { console.log("checagem de repetição indisponível:", e.message.slice(0, 80)); break; }
-    if (igual && a.origem !== "link") {
-      await remover(a.id);
-      anotar(a, "matéria repetida", `mesmo fato de "${igual.title_pt}"`, "despublicada");
-      artigos.splice(i, 1); i--;
-      continue;
-    }
-    if (igual) anotar(a, "possível repetição", `parece o mesmo fato de "${igual.title_pt}" (publicada por link: mantida)`);
+    // o revisor nunca despublica sozinho: só aponta para a decisão do editor
+    if (igual) anotar(a, "possível repetição", `parece o mesmo fato de "${igual.title_pt}". Para remover, use Despublicar matéria`);
     a.revisao_dup = true; await salvar(a);
   }
 }
@@ -117,7 +112,7 @@ for (const a of artigos) {
       const b = await sharp(join(PUB, a.img)).resize(512, 288, { fit: "cover" }).jpeg({ quality: 70 }).toBuffer();
       const daFonte = ["fonte", "divulgacao"].includes(a.img_tipo);
       const [nota] = await avaliarImagens({ titulo: a.title_en, cena: a.img_cena || a.excerpt_en }, [b], { fonte: daFonte });
-      const minimo = daFonte ? 2 : 5;
+      const minimo = daFonte ? 4 : 5;
       if (nota < minimo) { anotar(a, "foto sem relação", `nota ${nota}`); await refazerImagem(a, `foto com nota ${nota}`); }
       else { a.img_revisada = a.img + ":" + (a.img_credito || ""); await salvar(a); }
     } catch (e) { console.log("checagem da foto indisponível:", e.message.slice(0, 80)); }
