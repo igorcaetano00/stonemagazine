@@ -3,12 +3,12 @@
   "editoria": "mercado",
   "data": "2026-12-18",
   "img": "/assets/fotos/stakeholder-gold-avanca-producao-quartzito-brasil.jpg",
-  "img_credito": "Foto: dexmac / Pixabay",
+  "img_credito": "Foto: ELG21 / Pixabay",
   "img_licenca": "Licença Pixabay",
-  "img_origem": "https://pixabay.com/photos/tuscany-quarry-marble-apuan-4240688/",
+  "img_origem": "https://pixabay.com/photos/marble-quarries-rocks-stone-7748771/",
   "img_tipo": "banco",
-  "img_busca": "quartzite blocks quarry yard",
-  "img_cena": "A ground-level photograph of a structured industrial quarry yard in Brazil featuring large stacked blocks of exotic beige and white quartzite stone under daylight, with heavy mining machinery and workers wearing safety helmets and high-visibility vests operating in the background.",
+  "img_busca": "quartzite quarry extraction site",
+  "img_cena": "A wide-angle, eye-level shot of a bustling quartzite quarry in Brazil. Large, raw blocks of white and exotic quartzite sit on the dusty ground. In the background, heavy industrial machinery and excavators are visible, with workers in high-visibility safety vests operating at a distance. The scene captures the scale of natural stone extraction.",
   "criado_em": "2026-12-18T21:20:00.308Z",
   "atualizado_em": "2026-12-18T21:20:00.308Z",
   "origem": "robo",
@@ -44,5 +44,7 @@
     "The company's blue quartzite division maintained steady performance, projecting annual revenue of approximately one point seven million Canadian dollars. The average selling price for blocks of this variety increased by nine point one percent, reaching eighteen hundred dollars per cubic meter.",
     "According to Marcus Chase, quarry manager, the technical insights gained during the cutting and drilling of white quartzite helped accelerate operations at the Taj Mahal quarry. Management relies on robust demand and favorable exchange rates to support the profitability of its Brazilian operations.",
     "The expanded supply of exotic quartzites from Brazil reinforces the availability of premium natural stones sought after by architects, fabricators, and builders in the United States. Increased quarry production capacity ensures reliable material flow for the international high-end surface market."
-  ]
+  ],
+  "revisao_dup": true,
+  "img_revisada": null
 }

@@ -1,19 +1,19 @@
 {
- "em": "2026-12-18T21:19:13.087Z",
- "materias": 27,
+ "em": "2026-12-18T21:27:08.592Z",
+ "materias": 28,
  "achados": [
   {
    "id": "california-proibe-fabricacao-de-pedra-artificial-com-silica",
    "titulo": "Pedra artificial: Califórnia proíbe fabricação com sílica acima de 1%",
    "tipo": "foto sem relação",
-   "detalhe": "nota 0",
+   "detalhe": "nota 2",
    "acao": ""
   },
   {
    "id": "california-proibe-fabricacao-de-pedra-artificial-com-silica",
    "titulo": "Pedra artificial: Califórnia proíbe fabricação com sílica acima de 1%",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 0",
+   "detalhe": "foto com nota 2",
    "acao": "Foto: ottawagraphics / Pixabay"
   },
   {
@@ -28,49 +28,49 @@
    "titulo": "Quartzo artificial enfrenta avanço de proibições nos Estados Unidos",
    "tipo": "imagem refeita",
    "detalhe": "foto com nota 2",
-   "acao": "Foto: USCapitol / Wikimedia Commons"
-  },
-  {
-   "id": "silicose-pedra-artificial-acao-coletiva-monitoramento-medico",
-   "titulo": "Silicose em pedra artificial: ação coletiva pede exames nos EUA",
-   "tipo": "foto repetida",
-   "detalhe": "mesma foto de \"Quartzo artificial enfrenta avanço de proibições nos Estados Unidos\"",
-   "acao": ""
-  },
-  {
-   "id": "silicose-pedra-artificial-acao-coletiva-monitoramento-medico",
-   "titulo": "Silicose em pedra artificial: ação coletiva pede exames nos EUA",
-   "tipo": "imagem refeita",
-   "detalhe": "foto repetida",
-   "acao": "Foto: USCapitol / Wikimedia Commons"
+   "acao": "Foto: Flimfix / Wikimedia Commons"
   },
   {
    "id": "silicose-pedra-artificial-acao-coletiva-monitoramento-medico",
    "titulo": "Silicose em pedra artificial: ação coletiva pede exames nos EUA",
    "tipo": "foto sem relação",
-   "detalhe": "nota 0",
+   "detalhe": "nota 4",
    "acao": ""
   },
   {
    "id": "silicose-pedra-artificial-acao-coletiva-monitoramento-medico",
    "titulo": "Silicose em pedra artificial: ação coletiva pede exames nos EUA",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 0",
-   "acao": "Foto: ByZibo / Wikimedia Commons"
+   "detalhe": "foto com nota 4",
+   "acao": "Foto: USCapitol / Wikimedia Commons"
   },
   {
    "id": "perfect-stones-lanca-guia-sobre-bancadas-de-quartzo",
    "titulo": "Perfect Stones lança guia online para escolha de bancadas de quartzo",
    "tipo": "foto sem relação",
-   "detalhe": "nota 3",
+   "detalhe": "nota 4",
    "acao": ""
   },
   {
    "id": "perfect-stones-lanca-guia-sobre-bancadas-de-quartzo",
    "titulo": "Perfect Stones lança guia online para escolha de bancadas de quartzo",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 3",
-   "acao": "Foto: martynaszulist / Pixabay"
+   "detalhe": "foto com nota 4",
+   "acao": "Foto: ClickerHappy / Pixabay"
+  },
+  {
+   "id": "stakeholder-gold-avanca-producao-quartzito-brasil",
+   "titulo": "Stakeholder Gold acelera produção e vendas de quartzito no Brasil",
+   "tipo": "foto sem relação",
+   "detalhe": "nota 4",
+   "acao": ""
+  },
+  {
+   "id": "stakeholder-gold-avanca-producao-quartzito-brasil",
+   "titulo": "Stakeholder Gold acelera produção e vendas de quartzito no Brasil",
+   "tipo": "imagem refeita",
+   "detalhe": "foto com nota 4",
+   "acao": "Foto: ELG21 / Pixabay"
   }
  ]
 }
