@@ -3,12 +3,12 @@
   "editoria": "tecnologia",
   "data": "2026-12-19",
   "img": "/assets/fotos/residuos-de-marmore-geram-alerta-ambiental-em-manghopir.jpg",
-  "img_credito": "Foto: Pexels / Pixabay",
+  "img_credito": "Foto: Karuvadgraphy / Pixabay",
   "img_licenca": "Licença Pixabay",
-  "img_origem": "https://pixabay.com/photos/disposal-dump-garbage-junk-1846033/",
+  "img_origem": "https://pixabay.com/photos/trash-trash-land-trash-dump-4897847/",
   "img_tipo": "banco",
-  "img_busca": "industrial marble waste slurry pile",
-  "img_cena": "A large pile of white marble powder and industrial slurry deposited on an open field surrounded by hills, under a clear sky, representing stone processing waste in an industrial zone.",
+  "img_busca": "marble waste landscape",
+  "img_cena": "An aerial wide shot of a barren landscape covered in thick white piles of fine marble powder and industrial slurry, showing environmental degradation in a desolate valley surrounded by distant hills, with no people or readable text visible.",
   "criado_em": "2026-12-19T21:18:21.407Z",
   "atualizado_em": "2026-12-19T21:18:21.407Z",
   "origem": "robo",
@@ -44,5 +44,7 @@
     "Nearby residents reported that fine white dust enters their homes and worsens respiratory ailments within the community. Emissions from boilers at local stone processing units are also contributing to deteriorating air quality in the surrounding settlements.",
     "Provincial environmental authorities in Sindh have faced scrutiny over their lack of visible enforcement following the disclosures. Environmentalists are currently seeking legal action to hold responsible parties accountable and halt the ongoing ecological damage.",
     "Industry experts emphasize that marble slurry and powder can be properly processed for use in construction materials and industrial fillers. Utilizing these by-products through recycling prevents severe environmental harm and promotes sustainability within the stone sector."
-  ]
+  ],
+  "revisao_dup": true,
+  "img_revisada": null
 }
