@@ -34,7 +34,11 @@ const PAUTAS = {
   arquitetura: [b("pedra natural arquitetura", "pt-BR"), b("natural stone architecture", "en-US"), b("marble interior design", "en-US"),
     g("mármore OR quartzito arquitetura projeto", "pt"), g("\"natural stone\" architecture OR facade", "en"), g("marble OR travertine interior design project", "en")],
   construcao: [b("rochas naturais construção civil", "pt-BR"), b("stone cladding facade project", "en-US"), b("natural stone construction", "en-US"),
-    g("granito OR mármore OR quartzito fachada OR revestimento obra", "pt"), g("\"natural stone\" cladding OR facade OR flooring construction", "en"), g("dimension stone construction project", "en")],
+    g("granito OR mármore OR quartzito fachada OR revestimento obra", "pt"), g("\"natural stone\" cladding OR facade OR flooring construction", "en"), g("dimension stone construction project", "en"),
+    "https://www.constructiondive.com/feeds/news/", "https://www.qualifiedremodeler.com/rss",
+    g("site:enr.com construction market OR tariffs OR materials", "en"), g("site:bdcnetwork.com stone OR countertop OR facade OR cladding", "en"),
+    g("housing starts OR remodeling spending OR homebuilder", "en"), g("\"construção civil\" Espírito Santo OR Sinduscon", "pt"),
+    g("stone facade OR limestone building OR sandstone housing architecture", "en")],
   exportacao: [b("exportação rochas ornamentais", "pt-BR"), b("exportação granito Espírito Santo", "pt-BR"), b("stone imports United States tariff", "en-US"),
     g("exportação rochas ornamentais", "pt"), g("granite OR quartzite imports Brazil", "en"), g("Centrorochas OR Abirochas exportação", "pt")],
   tecnologia: [b("máquinas beneficiamento rochas", "pt-BR"), b("stone fabrication technology", "en-US"), b("bridge saw waterjet stone", "en-US"),
@@ -57,6 +61,8 @@ async function lerFeed(url) {
 }
 const chaveTitulo = (t) => hashUrl(t.toLowerCase().replace(/\s+[-|–]\s+[^-|–]{2,60}$/, "").replace(/[^a-z0-9à-ú ]/g, "").trim());
 const TEMA = new RegExp("(^|[^a-zà-ú])(" + KEYWORDS.map((k) => k.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|") + ")(e?s)?([^a-zà-ú]|$)", "i");
+/* construção: aceita também obra, reforma e mercado imobiliário dos EUA (afeta exportação); a IA decide a relevância */
+const TEMA_OBRA = /(construction|construção|construcao|remodel|renovation|reforma|housing starts|homebuilder|builder|building materials|cladding|facade|fachada|revestimento|countertop|kitchen|bath|tile|flooring|obra|incorporadora|construtora|sinduscon|tariff|tarifa)/i;
 let cotaEsgotada = false;
 const espera = (ms) => new Promise((r) => setTimeout(r, ms));
 
@@ -88,7 +94,7 @@ for (const [ed, fontes] of Object.entries(PAUTAS)) {
     const ht = chaveTitulo(it.titulo);
     if (vistosAqui.has(ht) || await jaVisto(ht) || await jaVisto(hashUrl(it.link))) continue;
     vistosAqui.add(ht);
-    if (!TEMA.test(it.titulo)) continue; // título sem relação com o setor: nem gasta IA
+    if (!TEMA.test(it.titulo) && !(ed === "construcao" && TEMA_OBRA.test(it.titulo))) continue; // título sem relação com o setor: nem gasta IA
     if (pautaRuim(it.titulo, it.link)) { registrar(ed, it.titulo, "Ignorada: relatório pago, anúncio de imóvel ou release"); continue; }
     tentativas++;
     try {
