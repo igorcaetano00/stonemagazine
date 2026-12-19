@@ -1,20 +1,20 @@
 {
- "em": "2026-12-19T16:09:49.937Z",
+ "em": "2026-12-19T17:22:37.052Z",
  "materias": 38,
  "achados": [
   {
    "id": "california-proibe-fabricacao-de-pedra-artificial-com-silica",
    "titulo": "Pedra artificial: Califórnia proíbe fabricação com sílica acima de 1%",
    "tipo": "foto sem relação",
-   "detalhe": "nota 1",
+   "detalhe": "nota 0",
    "acao": ""
   },
   {
    "id": "california-proibe-fabricacao-de-pedra-artificial-com-silica",
    "titulo": "Pedra artificial: Califórnia proíbe fabricação com sílica acima de 1%",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 1",
-   "acao": "Foto: FUHMariaM / Pixabay"
+   "detalhe": "foto com nota 0",
+   "acao": "Foto: Pezibear / Pixabay"
   },
   {
    "id": "silicose-pedra-artificial-acao-coletiva-monitoramento-medico",
@@ -42,7 +42,7 @@
    "titulo": "Perfect Stones lança guia online para escolha de bancadas de quartzo",
    "tipo": "imagem refeita",
    "detalhe": "foto com nota 2",
-   "acao": "Foto: Shagil Muzhappilangad / Wikimedia Commons"
+   "acao": "Foto: Fumikas Sagisavas / Wikimedia Commons"
   },
   {
    "id": "residuos-de-rochas-naturais-ganham-espaco-na-arte-e-no-design",
@@ -54,20 +54,6 @@
   {
    "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
    "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
-   "tipo": "foto repetida",
-   "detalhe": "mesma foto de \"Perfect Stones lança guia online para escolha de bancadas de quartzo\"",
-   "acao": ""
-  },
-  {
-   "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
-   "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
-   "tipo": "imagem refeita",
-   "detalhe": "foto repetida",
-   "acao": "Foto: Shagil Muzhappilangad / Wikimedia Commons"
-  },
-  {
-   "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
-   "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
    "tipo": "foto sem relação",
    "detalhe": "nota 2",
    "acao": ""
@@ -77,7 +63,7 @@
    "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
    "tipo": "imagem refeita",
    "detalhe": "foto com nota 2",
-   "acao": "Foto: Brian Stansberry / Wikimedia Commons"
+   "acao": "Foto: Yummymoon / Pixabay"
   }
  ]
 }
