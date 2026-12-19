@@ -3,12 +3,12 @@
   "editoria": "mercado",
   "data": "2026-12-19",
   "img": "/assets/fotos/caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial.jpg",
-  "img_credito": "Foto: North_Studio / Pixabay",
-  "img_licenca": "Licença Pixabay",
-  "img_origem": "https://pixabay.com/photos/marble-texture-white-pattern-art-2362262/",
+  "img_credito": "Foto: Brian Stansberry / Wikimedia Commons",
+  "img_licenca": "CC BY 4.0",
+  "img_origem": "https://commons.wikimedia.org/wiki/File:Crab-Orchard-stone-yard-tn1.jpg",
   "img_tipo": "banco",
-  "img_busca": "engineered stone slab warehouse",
-  "img_cena": "Large rows of stacked engineered quartz and composite stone slabs stored inside a modern industrial distribution warehouse. Overhead industrial lights reflect on the smooth polished surfaces of white and gray slabs. A worker in high-visibility safety clothing is visible from behind in the background inspecting stock.",
+  "img_busca": "engineered quartz slab warehouse",
+  "img_cena": "A close-up shot of workers in a modern stone fabrication shop inspecting large slabs of engineered quartz countertops on a heavy-duty metal A-frame rack. The setting is a well-lit industrial warehouse with automated polishing machinery in the background, viewed from behind to ensure anonymity.",
   "criado_em": "2026-12-19T11:20:39.542Z",
   "atualizado_em": "2026-12-19T11:20:39.542Z",
   "origem": "robo",
@@ -42,5 +42,7 @@
     "The ruling directly involves Caesarstone Technologies USA Inc., whose bankruptcy case was filed in the District of Delaware. The approved financing structure is designed to sustain operations while the enterprise attempts to stabilize and navigate through court-supervised reorganization.",
     "The formal bankruptcy petition for the company's American operation was lodged in Delaware in mid-December. Securing this immediate financing package allows the manufacturer to maintain core activities as it works toward establishing a long-term plan under federal bankruptcy protections.",
     "Operating in the stone countertop and flooring segments, Caesarstone is a major supplier to fabricators and commercial builders in North America. Its restructuring moves remain significant for the natural stone and engineered surface markets, where suppliers closely monitor manufacturing capacity and countertop supply chains across the United States."
-  ]
+  ],
+  "revisao_dup": true,
+  "img_revisada": null
 }
