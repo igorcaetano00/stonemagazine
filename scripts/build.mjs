@@ -94,3 +94,42 @@ for (const l of ["pt", "en"]) {
 }
 
 console.log(`site gerado: ${completas.length} matérias, ${completas.length * 2 + 2 + EDITORIAS.length * 2 + 1} páginas`);
+
+/* Segurança: cabeçalhos HTTP com Content-Security-Policy por hash.
+   Só rodam scripts do próprio site, os blocos inline gerados aqui (cada um com seu hash SHA-256)
+   e o Google Tag Manager/Analytics. Qualquer script injetado por terceiros é bloqueado pelo navegador. */
+{
+  const { readdirSync, readFileSync } = await import("node:fs");
+  const { createHash } = await import("node:crypto");
+  const hashes = new Set();
+  const varrer = (d) => { for (const n of readdirSync(d, { withFileTypes: true })) { const p = join(d, n.name); if (n.isDirectory()) varrer(p); else if (n.name.endsWith(".html")) {
+    for (const m of readFileSync(p, "utf8").matchAll(/<script(?![^>]*\bsrc=)(?![^>]*application\/ld\+json)[^>]*>([\s\S]*?)<\/script>/g)) hashes.add("'sha256-" + createHash("sha256").update(m[1], "utf8").digest("base64") + "'");
+  } } };
+  varrer(OUT);
+  const G = "https://*.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://*.g.doubleclick.net https://www.google.com";
+  const csp = [
+    "default-src 'self'",
+    `script-src 'self' ${[...hashes].sort().join(" ")} https://www.googletagmanager.com https://*.googletagmanager.com`,
+    "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
+    "font-src 'self' https://fonts.gstatic.com",
+    `img-src 'self' data: ${G}`,
+    `connect-src 'self' https://economia.awesomeapi.com.br ${G}`,
+    "frame-src https://www.googletagmanager.com",
+    "frame-ancestors 'none'", "form-action 'self'", "base-uri 'self'", "object-src 'none'", "manifest-src 'self'", "worker-src 'self'",
+    "upgrade-insecure-requests",
+  ].join("; ");
+  const seguranca = `/*
+  Content-Security-Policy: ${csp}
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), magnetometer=(), gyroscope=(), accelerometer=(), interest-cohort=()
+  Cross-Origin-Opener-Policy: same-origin
+  Cross-Origin-Resource-Policy: same-site
+  X-Permitted-Cross-Domain-Policies: none
+`;
+  const atual = readFileSync(join(OUT, "_headers"), "utf8").replace(/\/\*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n/, "");
+  writeFileSync(join(OUT, "_headers"), seguranca + "\n" + atual);
+  console.log(`segurança: CSP com ${hashes.size} scripts inline autorizados`);
+}

@@ -1,0 +1,27 @@
+name: Sentinela de segurança
+on:
+  schedule:
+    - cron: "7 12 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["public/_headers", "public/_routes.json", "functions/**", "fn/**", "scripts/build.mjs", "lib/render.mjs"]
+permissions:
+  contents: read
+concurrency:
+  group: sentinela
+  cancel-in-progress: true
+jobs:
+  vigiar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: 22
+      - name: Esperar a publicação na Cloudflare
+        if: github.event_name == 'push'
+        run: sleep 180
+      - name: Conferir
+        run: node scripts/sentinela.mjs

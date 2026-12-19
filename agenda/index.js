@@ -25,10 +25,6 @@ export default {
       await disparar(env, "robo.yml");
     }
   },
-  // teste manual: GET /?teste=1 dispara o robô uma vez
-  async fetch(req, env) {
-    const u = new URL(req.url);
-    if (u.searchParams.get("teste") === env.CHAVE_TESTE && env.CHAVE_TESTE) return new Response("robo.yml: " + (await disparar(env, "robo.yml")));
-    return new Response("Stone Magazine: despertador do robô ativo.");
-  },
+  // sem acesso público: o endereço do Worker não dispara nada
+  async fetch() { return new Response("Not found", { status: 404 }); },
 };

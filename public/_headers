@@ -11,3 +11,10 @@
 /eventos/*.ics
   Content-Type: text/calendar; charset=utf-8
   Content-Disposition: attachment
+
+/api/*
+  Cache-Control: no-store
+  X-Robots-Tag: noindex
+
+/.well-known/*
+  Cache-Control: public, max-age=86400
