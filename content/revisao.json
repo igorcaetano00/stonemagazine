@@ -1,5 +1,5 @@
 {
- "em": "2026-12-19T19:21:58.826Z",
+ "em": "2026-12-19T20:27:18.154Z",
  "materias": 38,
  "achados": [
   {
@@ -14,7 +14,7 @@
    "titulo": "Silicose em pedra artificial: ação coletiva pede exames nos EUA",
    "tipo": "imagem refeita",
    "detalhe": "foto com nota 2",
-   "acao": "Foto: USCapitol / Wikimedia Commons"
+   "acao": "Foto: Dieter444 / Pixabay"
   },
   {
    "id": "perfect-stones-lanca-guia-sobre-bancadas-de-quartzo",
@@ -28,7 +28,7 @@
    "titulo": "Perfect Stones lança guia online para escolha de bancadas de quartzo",
    "tipo": "imagem refeita",
    "detalhe": "foto com nota 2",
-   "acao": "Foto: Brian Stansberry / Wikimedia Commons"
+   "acao": "Foto: Shagil Muzhappilangad / Wikimedia Commons"
   },
   {
    "id": "residuos-de-rochas-naturais-ganham-espaco-na-arte-e-no-design",
@@ -41,14 +41,14 @@
    "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
    "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
    "tipo": "foto sem relação",
-   "detalhe": "nota 0",
+   "detalhe": "nota 2",
    "acao": ""
   },
   {
    "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
    "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 0",
+   "detalhe": "foto com nota 2",
    "acao": "Foto: Shagil Muzhappilangad / Wikimedia Commons"
   }
  ]
