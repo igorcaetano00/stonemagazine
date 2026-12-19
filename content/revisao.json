@@ -1,6 +1,6 @@
 {
- "em": "2026-12-19T11:35:42.224Z",
- "materias": 33,
+ "em": "2026-12-19T12:06:19.293Z",
+ "materias": 36,
  "achados": [
   {
    "id": "california-proibe-fabricacao-de-pedra-artificial-com-silica",
@@ -14,7 +14,7 @@
    "titulo": "Pedra artificial: Califórnia proíbe fabricação com sílica acima de 1%",
    "tipo": "imagem refeita",
    "detalhe": "foto com nota 2",
-   "acao": "Foto: caouic / Pixabay"
+   "acao": "Foto: mostafa_meraji / Pixabay"
   },
   {
    "id": "california-avanca-para-proibir-superficies-de-quartzo-artificial",
@@ -28,41 +28,41 @@
    "titulo": "Quartzo artificial enfrenta avanço de proibições nos Estados Unidos",
    "tipo": "imagem refeita",
    "detalhe": "foto com nota 2",
-   "acao": "Foto: Dieter444 / Pixabay"
+   "acao": "Foto: Flimfix / Wikimedia Commons"
   },
   {
    "id": "silicose-pedra-artificial-acao-coletiva-monitoramento-medico",
    "titulo": "Silicose em pedra artificial: ação coletiva pede exames nos EUA",
    "tipo": "foto sem relação",
-   "detalhe": "nota 0",
+   "detalhe": "nota 2",
    "acao": ""
   },
   {
    "id": "silicose-pedra-artificial-acao-coletiva-monitoramento-medico",
    "titulo": "Silicose em pedra artificial: ação coletiva pede exames nos EUA",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 0",
-   "acao": "Foto: coyot / Pixabay"
+   "detalhe": "foto com nota 2",
+   "acao": "Foto: Flimfix / Wikimedia Commons"
   },
   {
    "id": "perfect-stones-lanca-guia-sobre-bancadas-de-quartzo",
    "titulo": "Perfect Stones lança guia online para escolha de bancadas de quartzo",
    "tipo": "foto sem relação",
-   "detalhe": "nota 0",
+   "detalhe": "nota 2",
    "acao": ""
   },
   {
    "id": "perfect-stones-lanca-guia-sobre-bancadas-de-quartzo",
    "titulo": "Perfect Stones lança guia online para escolha de bancadas de quartzo",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 0",
-   "acao": "Foto: KAVOWO / Pixabay"
+   "detalhe": "foto com nota 2",
+   "acao": "Foto: martynaszulist / Pixabay"
   },
   {
    "id": "residuos-de-rochas-naturais-ganham-espaco-na-arte-e-no-design",
    "titulo": "Resíduos de rochas naturais ganham espaço no design global",
    "tipo": "foto sem relação",
-   "detalhe": "nota 2",
+   "detalhe": "nota 1",
    "acao": ""
   },
   {
@@ -77,7 +77,21 @@
    "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
    "tipo": "imagem refeita",
    "detalhe": "foto com nota 2",
-   "acao": "Foto: Brian Stansberry / Wikimedia Commons"
+   "acao": "Foto: Annagiang / Pixabay"
+  },
+  {
+   "id": "rochas-estruturais-edificio-10-andares-londres",
+   "titulo": "Rochas estruturais sustentam edifício residencial de 10 andares em Londres",
+   "tipo": "foto sem relação",
+   "detalhe": "nota 2",
+   "acao": ""
+  },
+  {
+   "id": "rochas-estruturais-edificio-10-andares-londres",
+   "titulo": "Rochas estruturais sustentam edifício residencial de 10 andares em Londres",
+   "tipo": "imagem refeita",
+   "detalhe": "foto com nota 2",
+   "acao": "Foto: Fumikas Sagisavas / Wikimedia Commons"
   }
  ]
 }

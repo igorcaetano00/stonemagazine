@@ -3,12 +3,12 @@
   "editoria": "construcao",
   "data": "2026-12-19",
   "img": "/assets/fotos/rochas-estruturais-edificio-10-andares-londres.jpg",
-  "img_credito": "Foto: jplenio / Pixabay",
-  "img_licenca": "Licença Pixabay",
-  "img_origem": "https://pixabay.com/photos/building-princeton-university-8259184/",
+  "img_credito": "Foto: Fumikas Sagisavas / Wikimedia Commons",
+  "img_licenca": "CC0",
+  "img_origem": "https://commons.wikimedia.org/wiki/File:Granite_slabs_for_tombstones.jpg",
   "img_tipo": "banco",
-  "img_busca": "loadbearing stone building facade",
-  "img_cena": "Exterior architectural view of a multi-storey residential building under construction featuring thick massive natural stone columns and horizontal stone beams forming an exoskeleton, with steel connection dowels visible, set against an urban daylight backdrop without visible logos or identifiable people.",
+  "img_busca": "loadbearing stone building exterior",
+  "img_cena": "A wide exterior photograph showing the lower levels of a ten-storey modern residential building under construction in London, featuring a heavy loadbearing natural stone exoskeleton made of large grey igneous blocks and columns supporting the structure without concrete, viewed from the street level on a bright day.",
   "criado_em": "2026-12-19T11:38:37.298Z",
   "atualizado_em": "2026-12-19T11:38:37.298Z",
   "origem": "link",
@@ -45,5 +45,7 @@
     "The project originally specified Sicilian volcanic basalt, but supply disruptions prompted the use of Norwegian grey igneous larvikite from Lundhs on the upper levels. Storey-height larvikite slabs were also stacked to construct the lift core. Red Scottish sandstone was ruled out due to low strength, while limestone was dismissed based on fire performance requirements.",
     "According to Taha, one cubic meter of stone generates roughly 36 kilograms of carbon dioxide, compared to about 11 tonnes for mild steel beams. The finished structure achieved a 55 percent reduction in embodied carbon compared to conventional concrete frames clad in stone.",
     "For the global stone and construction industries, this project demonstrates the structural viability of massive stone in multi-storey architecture beyond decorative cladding. As developers seek low-carbon building solutions, loadbearing stonework opens substantial commercial opportunities for quarry operators and processors capable of meeting strict engineering tolerances."
-  ]
+  ],
+  "revisao_dup": true,
+  "img_revisada": null
 }
