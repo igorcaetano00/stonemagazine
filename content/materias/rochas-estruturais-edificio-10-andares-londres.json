@@ -1,0 +1,49 @@
+{
+  "id": "rochas-estruturais-edificio-10-andares-londres",
+  "editoria": "construcao",
+  "data": "2026-12-19",
+  "img": "/assets/fotos/rochas-estruturais-edificio-10-andares-londres.jpg",
+  "img_credito": "Foto: jplenio / Pixabay",
+  "img_licenca": "Licença Pixabay",
+  "img_origem": "https://pixabay.com/photos/building-princeton-university-8259184/",
+  "img_tipo": "banco",
+  "img_busca": "loadbearing stone building facade",
+  "img_cena": "Exterior architectural view of a multi-storey residential building under construction featuring thick massive natural stone columns and horizontal stone beams forming an exoskeleton, with steel connection dowels visible, set against an urban daylight backdrop without visible logos or identifiable people.",
+  "criado_em": "2026-12-19T11:38:37.298Z",
+  "atualizado_em": "2026-12-19T11:38:37.298Z",
+  "origem": "link",
+  "tipo": "curadoria",
+  "ia": true,
+  "fonte": {
+    "nome": "RIBA Journal",
+    "url": "https://www.ribaj.com/buildings/groupwork-petra-heights-housing-london-stone/",
+    "titulo": "Monument to stone: Petra Heights by Groupwork",
+    "publicado": "2026-10-20T09:00:00+01:00"
+  },
+  "palavras_chave": [
+    "rocha estrutural",
+    "Groupwork",
+    "Amin Taha",
+    "larvikito",
+    "baixo carbono",
+    "construção civil"
+  ],
+  "title_pt": "Rochas estruturais sustentam edifício residencial de 10 andares em Londres",
+  "title_en": "Structural natural stone frames 10-storey residential building in London",
+  "excerpt_pt": "Edifício londrino usa exoesqueleto autoportante de rocha natural sem núcleo de concreto, reduzindo em 55% as emissões de carbono incorporado no projeto.",
+  "excerpt_en": "Petra Heights in North London uses a loadbearing natural stone exoskeleton without concrete cores, cutting embodied carbon emissions by 55 percent.",
+  "body_pt": [
+    "O projeto Petra Heights, um edifício residencial de 10 pavimentos na Finchley Road, ao norte de Londres, foi construído com exoesqueleto autoportante de rocha natural não armada, dispensando núcleo interno de concreto. Projetado pelo escritório Groupwork, liderado pelo arquiteto Amin Taha, o complexo reúne 22 apartamentos sobre área comercial distribuídos em três blocos interligados, totalizando 2.481 metros quadrados de área bruta interna.",
+    "A engenharia estrutural da Webb Yates utilizou 296 colunas e 278 vigas de rocha, totalizando 434 metros cúbicos de pedra e 1.125 toneladas. O sistema opera como uma estrutura oscilante fixada principalmente pela gravidade, contando com pinos de aço e contraventamentos metálicos para resistir às cargas de vento. Cada bloco pesa cerca de três toneladas, cortado com o mínimo de desperdício.",
+    "A especificação inicial empregou basalto vulcânico siciliano, mas interrupções no fornecimento levaram à adoção de larvikito ígneo cinza da fornecedora norueguesa Lundhs nos andares superiores. A caixa dos elevadores também foi executada com placas de larvikito empilhadas na altura de cada pavimento. A equipe descartou arenito escocês por baixa resistência e calcário por desempenho insuficiente contra fogo.",
+    "Do ponto de vista ambiental, o arquiteto aponta que um metro cúbico de rocha gera cerca de 36 quilos de dióxido de carbono, ante aproximadamente 11 toneladas no caso de vigas de aço comum. A concepção reduziu em 55% o carbono incorporado quando comparada a uma estrutura de concreto revestida em pedra.",
+    "Para o mercado de construção e de rochas naturais, a obra exemplifica o potencial das pedras como material estrutural primário de baixo impacto de carbono, superando a aplicação meramente ornamental. O avanço desses projetos valida a capacidade técnica de pedreiras e marmorarias em atender especificações rigorosas de engenharia civil pesada."
+  ],
+  "body_en": [
+    "Petra Heights, a 10-storey residential building on Finchley Road in North London, utilizes a loadbearing, unreinforced natural stone exoskeleton that eliminates the need for an internal concrete core. Designed by architectural practice Groupwork, led by Amin Taha, the scheme delivers 22 flats above ground-floor retail across three interconnected blocks, comprising 2,481 square meters of gross internal floor area.",
+    "Developed with structural engineering firm Webb Yates, the structural stone frame incorporates 296 columns and 278 beams, totaling 434 cubic meters of stone weighing 1,125 tonnes. The assembly functions as a gravity-held sway frame, relying on steel dowels and cross-bracing to resist lateral wind loads. The stone blocks weigh approximately three tonnes each, cut with minimal fabrication waste.",
+    "The project originally specified Sicilian volcanic basalt, but supply disruptions prompted the use of Norwegian grey igneous larvikite from Lundhs on the upper levels. Storey-height larvikite slabs were also stacked to construct the lift core. Red Scottish sandstone was ruled out due to low strength, while limestone was dismissed based on fire performance requirements.",
+    "According to Taha, one cubic meter of stone generates roughly 36 kilograms of carbon dioxide, compared to about 11 tonnes for mild steel beams. The finished structure achieved a 55 percent reduction in embodied carbon compared to conventional concrete frames clad in stone.",
+    "For the global stone and construction industries, this project demonstrates the structural viability of massive stone in multi-storey architecture beyond decorative cladding. As developers seek low-carbon building solutions, loadbearing stonework opens substantial commercial opportunities for quarry operators and processors capable of meeting strict engineering tolerances."
+  ]
+}
