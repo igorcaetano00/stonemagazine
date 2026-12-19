@@ -95,6 +95,14 @@ for (const l of ["pt", "en"]) {
 
 console.log(`site gerado: ${completas.length} matérias, ${completas.length * 2 + 2 + EDITORIAS.length * 2 + 1} páginas`);
 
+/* prévia do novo layout (não indexada) */
+{
+  const { previaHome, previaMateria } = await import("../lib/previa.mjs");
+  escrever("previa/index.html", previaHome(lista, fx));
+  const alvo = completas.find((a) => a.id === "rochas-estruturais-edificio-10-andares-londres") || completas[0];
+  escrever("previa/materia.html", previaMateria(alvo, lista.filter((x) => x.id !== alvo.id).slice(0, 6)));
+}
+
 /* Segurança: cabeçalhos HTTP com Content-Security-Policy por hash.
    Só rodam scripts do próprio site, os blocos inline gerados aqui (cada um com seu hash SHA-256)
    e o Google Tag Manager/Analytics. Qualquer script injetado por terceiros é bloqueado pelo navegador. */
