@@ -1,76 +1,48 @@
 {
- "em": "2026-12-19T15:23:05.195Z",
+ "em": "2026-12-19T15:43:24.511Z",
  "materias": 38,
  "achados": [
   {
    "id": "california-proibe-fabricacao-de-pedra-artificial-com-silica",
    "titulo": "Pedra artificial: Califórnia proíbe fabricação com sílica acima de 1%",
    "tipo": "foto sem relação",
-   "detalhe": "nota 4",
+   "detalhe": "nota 0",
    "acao": ""
   },
   {
    "id": "california-proibe-fabricacao-de-pedra-artificial-com-silica",
    "titulo": "Pedra artificial: Califórnia proíbe fabricação com sílica acima de 1%",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 4",
+   "detalhe": "foto com nota 0",
+   "acao": "Foto: joeclub_ake / Pixabay"
+  },
+  {
+   "id": "silicose-pedra-artificial-acao-coletiva-monitoramento-medico",
+   "titulo": "Silicose em pedra artificial: ação coletiva pede exames nos EUA",
+   "tipo": "foto sem relação",
+   "detalhe": "nota 0",
+   "acao": ""
+  },
+  {
+   "id": "silicose-pedra-artificial-acao-coletiva-monitoramento-medico",
+   "titulo": "Silicose em pedra artificial: ação coletiva pede exames nos EUA",
+   "tipo": "imagem refeita",
+   "detalhe": "foto com nota 0",
    "acao": "Foto: jarmoluk / Pixabay"
   },
   {
-   "id": "california-avanca-para-proibir-superficies-de-quartzo-artificial",
-   "titulo": "Quartzo artificial enfrenta avanço de proibições nos Estados Unidos",
-   "tipo": "foto sem relação",
-   "detalhe": "nota 2",
-   "acao": ""
-  },
-  {
-   "id": "california-avanca-para-proibir-superficies-de-quartzo-artificial",
-   "titulo": "Quartzo artificial enfrenta avanço de proibições nos Estados Unidos",
-   "tipo": "imagem refeita",
-   "detalhe": "foto com nota 2",
-   "acao": "Foto: ByZibo / Wikimedia Commons"
-  },
-  {
-   "id": "silicose-pedra-artificial-acao-coletiva-monitoramento-medico",
-   "titulo": "Silicose em pedra artificial: ação coletiva pede exames nos EUA",
-   "tipo": "foto repetida",
-   "detalhe": "mesma foto de \"Pedra artificial: Califórnia proíbe fabricação com sílica acima de 1%\"",
-   "acao": ""
-  },
-  {
-   "id": "silicose-pedra-artificial-acao-coletiva-monitoramento-medico",
-   "titulo": "Silicose em pedra artificial: ação coletiva pede exames nos EUA",
-   "tipo": "imagem refeita",
-   "detalhe": "foto repetida",
-   "acao": "Foto: Dieter444 / Pixabay"
-  },
-  {
-   "id": "silicose-pedra-artificial-acao-coletiva-monitoramento-medico",
-   "titulo": "Silicose em pedra artificial: ação coletiva pede exames nos EUA",
-   "tipo": "foto sem relação",
-   "detalhe": "nota 2",
-   "acao": ""
-  },
-  {
-   "id": "silicose-pedra-artificial-acao-coletiva-monitoramento-medico",
-   "titulo": "Silicose em pedra artificial: ação coletiva pede exames nos EUA",
-   "tipo": "imagem refeita",
-   "detalhe": "foto com nota 2",
-   "acao": "Foto: Dieter444 / Pixabay"
-  },
-  {
    "id": "perfect-stones-lanca-guia-sobre-bancadas-de-quartzo",
    "titulo": "Perfect Stones lança guia online para escolha de bancadas de quartzo",
    "tipo": "foto sem relação",
-   "detalhe": "nota 1",
+   "detalhe": "nota 2",
    "acao": ""
   },
   {
    "id": "perfect-stones-lanca-guia-sobre-bancadas-de-quartzo",
    "titulo": "Perfect Stones lança guia online para escolha de bancadas de quartzo",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 1",
-   "acao": "Foto: Fumikas Sagisavas / Wikimedia Commons"
+   "detalhe": "foto com nota 2",
+   "acao": "Foto: Shagil Muzhappilangad / Wikimedia Commons"
   },
   {
    "id": "residuos-de-rochas-naturais-ganham-espaco-na-arte-e-no-design",
@@ -80,18 +52,11 @@
    "acao": ""
   },
   {
-   "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
-   "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
-   "tipo": "foto repetida",
-   "detalhe": "mesma foto de \"Perfect Stones lança guia online para escolha de bancadas de quartzo\"",
-   "acao": ""
-  },
-  {
-   "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
-   "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
+   "id": "residuos-de-rochas-naturais-ganham-espaco-na-arte-e-no-design",
+   "titulo": "Resíduos de rochas naturais ganham espaço no design global",
    "tipo": "imagem refeita",
-   "detalhe": "foto repetida",
-   "acao": "Foto: Shagil Muzhappilangad / Wikimedia Commons"
+   "detalhe": "foto com nota 2",
+   "acao": "Foto: JamesDeMers / Pixabay"
   },
   {
    "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
@@ -105,7 +70,7 @@
    "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
    "tipo": "imagem refeita",
    "detalhe": "foto com nota 2",
-   "acao": "Foto: Brian Stansberry / Wikimedia Commons"
+   "acao": "Foto: Shagil Muzhappilangad / Wikimedia Commons"
   }
  ]
 }
