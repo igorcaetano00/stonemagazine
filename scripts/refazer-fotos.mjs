@@ -16,7 +16,7 @@ for (const a of todas()) {
   if (alvo.includes("todas") && ["fonte", "divulgacao"].includes(a.img_tipo)) continue; // já está com a foto original
   let cena = {};
   try { cena = await descreverCena({ titulo: a.title_en, resumo: a.excerpt_en, corpo: (a.body_en || []).join("\n") }); }
-  catch (e) { console.log(a.id, "sem descrição de cena:", e.message); if (e.esgotado) break; continue; }
+  catch (e) { console.log(a.id, "sem descrição de cena:", e.message); if (!forcadas[a.id]) { if (e.esgotado) break; continue; } }
   console.log(`\n${a.id}\n  cena: ${cena.cena}`);
   let fonte = null;
   if (forcadas[a.id]) fonte = { url: a.fonte?.url || forcadas[a.id], nome: a.fonte?.nome, imagem: forcadas[a.id], forcada: true };
