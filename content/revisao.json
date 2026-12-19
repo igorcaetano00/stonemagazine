@@ -1,48 +1,48 @@
 {
- "em": "2026-12-19T09:57:12.983Z",
- "materias": 30,
+ "em": "2026-12-19T11:15:57.229Z",
+ "materias": 32,
  "achados": [
   {
    "id": "california-proibe-fabricacao-de-pedra-artificial-com-silica",
    "titulo": "Pedra artificial: Califórnia proíbe fabricação com sílica acima de 1%",
    "tipo": "foto sem relação",
-   "detalhe": "nota 3",
+   "detalhe": "nota 0",
    "acao": ""
   },
   {
    "id": "california-proibe-fabricacao-de-pedra-artificial-com-silica",
    "titulo": "Pedra artificial: Califórnia proíbe fabricação com sílica acima de 1%",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 3",
-   "acao": "Foto: 32673519 / Pixabay"
+   "detalhe": "foto com nota 0",
+   "acao": "Foto: Bru-nO / Pixabay"
   },
   {
    "id": "california-avanca-para-proibir-superficies-de-quartzo-artificial",
    "titulo": "Quartzo artificial enfrenta avanço de proibições nos Estados Unidos",
    "tipo": "foto sem relação",
-   "detalhe": "nota 0",
+   "detalhe": "nota 2",
    "acao": ""
   },
   {
    "id": "california-avanca-para-proibir-superficies-de-quartzo-artificial",
    "titulo": "Quartzo artificial enfrenta avanço de proibições nos Estados Unidos",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 0",
-   "acao": "Foto: toyquests / Pixabay"
+   "detalhe": "foto com nota 2",
+   "acao": "Foto: Shagil Muzhappilangad / Wikimedia Commons"
   },
   {
    "id": "silicose-pedra-artificial-acao-coletiva-monitoramento-medico",
    "titulo": "Silicose em pedra artificial: ação coletiva pede exames nos EUA",
    "tipo": "foto sem relação",
-   "detalhe": "nota 1",
+   "detalhe": "nota 2",
    "acao": ""
   },
   {
-   "id": "perfect-stones-lanca-guia-sobre-bancadas-de-quartzo",
-   "titulo": "Perfect Stones lança guia online para escolha de bancadas de quartzo",
+   "id": "silicose-pedra-artificial-acao-coletiva-monitoramento-medico",
+   "titulo": "Silicose em pedra artificial: ação coletiva pede exames nos EUA",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 1",
-   "acao": "Foto: OrnaW / Pixabay"
+   "detalhe": "foto com nota 2",
+   "acao": "Foto: TheOtherKev / Pixabay"
   },
   {
    "id": "perfect-stones-lanca-guia-sobre-bancadas-de-quartzo",
@@ -56,7 +56,7 @@
    "titulo": "Perfect Stones lança guia online para escolha de bancadas de quartzo",
    "tipo": "imagem refeita",
    "detalhe": "foto com nota 2",
-   "acao": "Foto: Fumikas Sagisavas / Wikimedia Commons"
+   "acao": "Foto: Didgeman / Pixabay"
   },
   {
    "id": "residuos-de-rochas-naturais-ganham-espaco-na-arte-e-no-design",
@@ -70,7 +70,7 @@
    "titulo": "Resíduos de rochas naturais ganham espaço no design global",
    "tipo": "imagem refeita",
    "detalhe": "foto com nota 2",
-   "acao": "Foto: sferrario1968 / Pixabay"
+   "acao": "Foto: Emerald Pearl Kitche… / Wikimedia Commons"
   }
  ]
 }
