@@ -7,7 +7,9 @@ import { obterImagem } from "../lib/imagens.mjs";
 import { descreverCena } from "../lib/ia.mjs";
 import { lerPagina } from "../lib/extrair.mjs";
 import { resumoActions, SITE_PUBLICO } from "./resumo.mjs";
-const alvo = process.argv.slice(2);
+/* "id=https://..." usa a foto indicada pelo editor para aquela matéria */
+const forcadas = Object.fromEntries(process.argv.slice(2).filter((x) => x.includes("=http")).map((x) => [x.slice(0, x.indexOf("=")), x.slice(x.indexOf("=") + 1)]));
+const alvo = process.argv.slice(2).map((x) => (x.includes("=http") ? x.slice(0, x.indexOf("=")) : x));
 const linhas = [];
 for (const a of todas()) {
   if (!(alvo.includes("todas") || alvo.some((x) => a.id.startsWith(x)))) continue;
@@ -17,7 +19,8 @@ for (const a of todas()) {
   catch (e) { console.log(a.id, "sem descrição de cena:", e.message); if (e.esgotado) break; continue; }
   console.log(`\n${a.id}\n  cena: ${cena.cena}`);
   let fonte = null;
-  if (a.fonte?.url) { try { const p = await lerPagina(a.fonte.url); fonte = { url: p.url, nome: a.fonte.nome || p.siteNome, imagem: p.imagem }; } catch { fonte = null; } }
+  if (forcadas[a.id]) fonte = { url: a.fonte?.url || forcadas[a.id], nome: a.fonte?.nome, imagem: forcadas[a.id], forcada: true };
+  else if (a.fonte?.url) { try { const p = await lerPagina(a.fonte.url); fonte = { url: p.url, nome: a.fonte.nome || p.siteNome, imagem: p.imagem }; } catch { fonte = null; } }
   const f = await obterImagem({ id: a.id, editoria: a.editoria, busca: cena.busca, descricao: cena.cena, titulo: a.title_en, fonte });
   if (f) {
     Object.assign(a, { img: f.img, img_credito: f.credito, img_licenca: f.licenca || "", img_origem: f.origem || "", img_tipo: f.tipo, img_busca: cena.busca, img_cena: cena.cena });
