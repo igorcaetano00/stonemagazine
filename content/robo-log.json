@@ -1,5 +1,18 @@
 [
   {
+    "em": "2026-12-19T19:18:25.038Z",
+    "manual": true,
+    "resultado": "nada",
+    "detalhe": "Nenhuma pauta passou no filtro de tema.",
+    "tentativas": [
+      "Caesarstone files for bankruptcy - Business of Home: Repetida: já publicamos \"Caesarstone entra em Chapter 11 nos EUA por ações de silicose\"",
+      "What Caesarstone's bankruptcy means for silicosis claims - Daily Journal: A página respondeu com erro 403. Ela pode bloquear leitura automática.",
+      "California adopts ban on engineered quartz countertop production - KTLA: A página respondeu com erro 403. Ela pode bloquear leitura automática.",
+      "California Bans Engineered Stone - Qualified Remodeler: fetch failed"
+    ],
+    "fontes": 463
+  },
+  {
     "em": "2026-12-19T17:18:47.823Z",
     "manual": true,
     "resultado": "nada",
