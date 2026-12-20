@@ -1,20 +1,20 @@
 {
- "em": "2026-12-20T15:43:53.264Z",
+ "em": "2026-12-20T16:17:48.896Z",
  "materias": 43,
  "achados": [
   {
    "id": "perfect-stones-lanca-guia-sobre-bancadas-de-quartzo",
    "titulo": "Perfect Stones lança guia online para escolha de bancadas de quartzo",
    "tipo": "foto sem relação",
-   "detalhe": "nota 0",
+   "detalhe": "nota 3",
    "acao": ""
   },
   {
    "id": "perfect-stones-lanca-guia-sobre-bancadas-de-quartzo",
    "titulo": "Perfect Stones lança guia online para escolha de bancadas de quartzo",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 0",
-   "acao": "Foto: Brian Stansberry / Wikimedia Commons"
+   "detalhe": "foto com nota 3",
+   "acao": "Foto: Bru-nO / Pixabay"
   },
   {
    "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
@@ -34,15 +34,15 @@
    "id": "residuos-de-marmore-geram-alerta-ambiental-em-manghopir",
    "titulo": "Resíduos de mármore transformam área de Manghopir em deserto branco",
    "tipo": "foto sem relação",
-   "detalhe": "nota 0",
+   "detalhe": "nota 2",
    "acao": ""
   },
   {
    "id": "residuos-de-marmore-geram-alerta-ambiental-em-manghopir",
    "titulo": "Resíduos de mármore transformam área de Manghopir em deserto branco",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 0",
-   "acao": "Foto: Shagil Muzhappilangad / Wikimedia Commons"
+   "detalhe": "foto com nota 2",
+   "acao": "Foto: Sunilkumawatsunil / Wikimedia Commons"
   }
  ]
 }
