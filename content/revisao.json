@@ -1,34 +1,34 @@
 {
- "em": "2026-12-20T14:54:26.544Z",
- "materias": 42,
+ "em": "2026-12-20T15:28:48.676Z",
+ "materias": 43,
  "achados": [
   {
    "id": "silicose-pedra-artificial-acao-coletiva-monitoramento-medico",
    "titulo": "Silicose em pedra artificial: ação coletiva pede exames nos EUA",
    "tipo": "foto sem relação",
-   "detalhe": "nota 0",
+   "detalhe": "nota 2",
    "acao": ""
   },
   {
    "id": "silicose-pedra-artificial-acao-coletiva-monitoramento-medico",
    "titulo": "Silicose em pedra artificial: ação coletiva pede exames nos EUA",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 0",
+   "detalhe": "foto com nota 2",
    "acao": "Foto: USCapitol / Wikimedia Commons"
   },
   {
    "id": "perfect-stones-lanca-guia-sobre-bancadas-de-quartzo",
    "titulo": "Perfect Stones lança guia online para escolha de bancadas de quartzo",
    "tipo": "foto sem relação",
-   "detalhe": "nota 0",
+   "detalhe": "nota 2",
    "acao": ""
   },
   {
    "id": "perfect-stones-lanca-guia-sobre-bancadas-de-quartzo",
    "titulo": "Perfect Stones lança guia online para escolha de bancadas de quartzo",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 0",
-   "acao": "Foto: Brian Stansberry / Wikimedia Commons"
+   "detalhe": "foto com nota 2",
+   "acao": "Foto: U.S. Fish and Wildlife Service Southeast Region / Wikimedia Commons"
   },
   {
    "id": "residuos-de-rochas-naturais-ganham-espaco-na-arte-e-no-design",
@@ -36,6 +36,13 @@
    "tipo": "foto sem relação",
    "detalhe": "nota 2",
    "acao": ""
+  },
+  {
+   "id": "residuos-de-rochas-naturais-ganham-espaco-na-arte-e-no-design",
+   "titulo": "Resíduos de rochas naturais ganham espaço no design global",
+   "tipo": "imagem refeita",
+   "detalhe": "foto com nota 2",
+   "acao": "Foto: SuperVic / Pixabay"
   },
   {
    "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
@@ -49,20 +56,20 @@
    "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
    "tipo": "imagem refeita",
    "detalhe": "foto com nota 2",
-   "acao": "Foto: Shagil Muzhappilangad / Wikimedia Commons"
+   "acao": "Foto: Brian Stansberry / Wikimedia Commons"
   },
   {
    "id": "residuos-de-marmore-geram-alerta-ambiental-em-manghopir",
    "titulo": "Resíduos de mármore transformam área de Manghopir em deserto branco",
    "tipo": "foto sem relação",
-   "detalhe": "nota 0",
+   "detalhe": "nota 2",
    "acao": ""
   },
   {
    "id": "residuos-de-marmore-geram-alerta-ambiental-em-manghopir",
    "titulo": "Resíduos de mármore transformam área de Manghopir em deserto branco",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 0",
+   "detalhe": "foto com nota 2",
    "acao": "Foto: Flimfix / Wikimedia Commons"
   }
  ]
