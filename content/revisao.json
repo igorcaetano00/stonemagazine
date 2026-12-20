@@ -1,6 +1,6 @@
 {
- "em": "2026-12-20T16:17:48.896Z",
- "materias": 43,
+ "em": "2026-12-20T17:26:52.281Z",
+ "materias": 44,
  "achados": [
   {
    "id": "perfect-stones-lanca-guia-sobre-bancadas-de-quartzo",
@@ -14,7 +14,7 @@
    "titulo": "Perfect Stones lança guia online para escolha de bancadas de quartzo",
    "tipo": "imagem refeita",
    "detalhe": "foto com nota 3",
-   "acao": "Foto: Bru-nO / Pixabay"
+   "acao": "Foto: Fumikas Sagisavas / Wikimedia Commons"
   },
   {
    "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
@@ -26,23 +26,23 @@
   {
    "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
    "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
+   "tipo": "imagem refeita",
+   "detalhe": "foto com nota 2",
+   "acao": "Foto: Brian Stansberry / Wikimedia Commons"
+  },
+  {
+   "id": "residuos-de-marmore-geram-alerta-ambiental-em-manghopir",
+   "titulo": "Resíduos de mármore transformam área de Manghopir em deserto branco",
+   "tipo": "foto sem relação",
+   "detalhe": "nota 2",
+   "acao": ""
+  },
+  {
+   "id": "residuos-de-marmore-geram-alerta-ambiental-em-manghopir",
+   "titulo": "Resíduos de mármore transformam área de Manghopir em deserto branco",
    "tipo": "imagem refeita",
    "detalhe": "foto com nota 2",
    "acao": "Foto: Shagil Muzhappilangad / Wikimedia Commons"
-  },
-  {
-   "id": "residuos-de-marmore-geram-alerta-ambiental-em-manghopir",
-   "titulo": "Resíduos de mármore transformam área de Manghopir em deserto branco",
-   "tipo": "foto sem relação",
-   "detalhe": "nota 2",
-   "acao": ""
-  },
-  {
-   "id": "residuos-de-marmore-geram-alerta-ambiental-em-manghopir",
-   "titulo": "Resíduos de mármore transformam área de Manghopir em deserto branco",
-   "tipo": "imagem refeita",
-   "detalhe": "foto com nota 2",
-   "acao": "Foto: Sunilkumawatsunil / Wikimedia Commons"
   }
  ]
 }
