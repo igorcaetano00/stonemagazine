@@ -1,0 +1,48 @@
+{
+  "id": "marmore-carrara-debate-concessoes-toscana",
+  "editoria": "mercado",
+  "data": "2026-12-20",
+  "img": "/assets/fotos/marmore-carrara-debate-concessoes-toscana.jpg",
+  "img_credito": "Foto: Reprodução / La Nazione",
+  "img_licenca": "",
+  "img_origem": "https://www.lanazione.it/massa-carrara/cronaca/revisione-della-legge-regionale-35-c6324323",
+  "img_tipo": "fonte",
+  "img_busca": "Carrara marble mountain quarry",
+  "img_cena": "Wide view of a working white Carrara marble quarry carved into steep mountain slopes, showing massive stepped stone benches, heavy extraction machinery positioned in the background, and industrial haul trucks on gravel roads under daylight, with no visible faces or logos.",
+  "criado_em": "2026-12-20T13:20:34.729Z",
+  "atualizado_em": "2026-12-20T13:20:34.729Z",
+  "origem": "robo",
+  "tipo": "curadoria",
+  "ia": true,
+  "fonte": {
+    "nome": "La Nazione",
+    "url": "https://www.lanazione.it/massa-carrara/cronaca/revisione-della-legge-regionale-35-c6324323",
+    "titulo": "Revisione della legge regionale 35: \"Le concessioni del lapideo non diventino merce di scambio\"",
+    "publicado": "2026-12-20T04:45:16+00:00"
+  },
+  "palavras_chave": [
+    "mármore de carrara",
+    "pedreiras de mármore",
+    "legislação mineral",
+    "concessões de lavra",
+    "sustentabilidade na mineração"
+  ],
+  "title_pt": "Mármore de Carrara: debate sobre concessões divide setor na Toscana",
+  "title_en": "Carrara Marble: Concession Reform Sparks Debate in Tuscany",
+  "excerpt_pt": "Discussão sobre a Lei Regional 35 contrapõe metas de emprego e limites ambientais para a extração nas pedreiras dos Alpes Apuanos, na Itália.",
+  "excerpt_en": "Debate over Regional Law 35 divides quarry operators, trade unions, and environmentalists over extraction caps and labor rules in Italy's Apuan Alps.",
+  "body_pt": [
+    "A revisão da Lei Regional 35 de 2015, que regulamenta a exploração das pedreiras de mármore em Massa-Carrara, na região italiana da Toscana, reacendeu a disputa entre entidades do setor produtivo e ambientalistas. Representantes sindicais e industriais defendem vincular o prazo das concessões à geração de empregos locais, enquanto organizações civis exigem limites rígidos de extração.",
+    "A proposta apoiada pelo sindicato Cgil de Massa-Carrara, por meio do secretário Nicola Del Vecchio, e pela Legacoop Toscana sugere calibrar a duração das licenças pela proporção entre o volume lavrado e os postos de trabalho mantidos. Da mesma forma, Anselmo Ricci, presidente da Cooperativa Gioia, defende a atualização urgente do marco regulatório diante das pressões econômicas enfrentadas pelas pedreiras.",
+    "Em contrapartida, a entidade ambientalista Apuane Libere rejeita a fórmula de permuta entre empregos e prorrogação de lavra. O grupo aponta problemas como a poluição de mananciais hídricos pela marmettola na localidade de Forno e o aumento do tráfego pesado decorrente do avanço tecnológico das serras e maquinários modernos de corte.",
+    "Entre as reivindicações apresentadas pelo grupo preservacionista estão a fixação de tetos máximos para a retirada de blocos, o veto à reabertura de frentes desativadas e o alinhamento com o Regulamento Europeu 2024/1991 sobre restauração da natureza. Como alternativa produtiva, a entidade propõe incentivar o beneficiamento artístico e artesanal de volumes já extraídos, além de serviços de recuperação ambiental e contenção de encostas.",
+    "O desfecho dessa regulamentação tem impacto direto sobre o fornecimento global de mármore branco nobre, material amplamente importado por marmorarias brasileiras e norte-americanas para projetos residenciais e comerciais de alto padrão. Restrições adicionais aos volumes de lavra na bacia apuana tendem a pressionar os preços da pedra bruta no mercado internacional e abrir espaço para materiais concorrentes."
+  ],
+  "body_en": [
+    "The revision of Tuscany's Regional Law 35 of 2015, which governs marble quarrying in Massa-Carrara, has renewed tensions between industry stakeholders and conservation groups. Trade unions and quarry operators propose linking the duration of mining concessions to workforce levels, while preservation advocates demand strict volume ceilings and environmental safeguards.",
+    "Supported by Nicola Del Vecchio of the Cgil Massa-Carrara union and Legacoop Toscana, the measure would establish concession terms based on the ratio of extracted marble to employed workers. Anselmo Ricci, president of Cooperativa Gioia, also urged regulatory reform to help companies navigate current economic difficulties in the stone sector.",
+    "However, the environmental group Apuane Libere strongly opposes exchanging labor commitments for extended extraction rights. The organization cites ongoing ecological pressures, including marble sludge contamination affecting water sources in Forno, alongside heavy truck traffic and accelerated extraction enabled by modern machinery.",
+    "The association's core proposals include capping extraction volumes, preventing the reopening of inactive quarries, and adhering to European Union Nature Restoration Regulation 2024/1991. The group suggests focusing economic efforts on artisanal and artistic stone processing, slope stabilization, and quarry rehabilitation rather than expanding raw block output.",
+    "Policy outcomes in Massa-Carrara remain critical for international stone markets, including fabricators and specifiers across the United States and Brazil who rely on premium Italian white marble. Stricter environmental caps could tighten global supply and influence pricing benchmarks for commercial and high-end residential architectural surfaces."
+  ]
+}
