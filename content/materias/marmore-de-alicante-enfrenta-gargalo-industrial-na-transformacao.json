@@ -1,0 +1,46 @@
+{
+  "id": "marmore-de-alicante-enfrenta-gargalo-industrial-na-transformacao",
+  "editoria": "mercado",
+  "data": "2026-12-20",
+  "img": "/assets/fotos/marmore-de-alicante-enfrenta-gargalo-industrial-na-transformacao.jpg",
+  "img_credito": "Foto: Reprodução / Información",
+  "img_licenca": "",
+  "img_origem": "https://www.informacion.es/economia/2026/12/20/jose-maria-collado-presidente-marmol-137654274.html",
+  "img_tipo": "fonte",
+  "img_busca": "marble slab processing factory",
+  "img_cena": "An industrial stone processing facility showcasing rows of polished beige marble slabs neatly arranged on heavy steel A-frame racks. Natural light filters through high warehouse skylights onto the smooth stone surfaces, while an industrial overhead bridge crane stands above the shop floor and a worker wearing high-visibility gear stands seen from behind.",
+  "criado_em": "2026-12-20T11:20:50.879Z",
+  "atualizado_em": "2026-12-20T11:20:50.879Z",
+  "origem": "robo",
+  "tipo": "curadoria",
+  "ia": true,
+  "fonte": {
+    "nome": "Información",
+    "url": "https://www.informacion.es/economia/2026/12/20/jose-maria-collado-presidente-marmol-137654274.html",
+    "titulo": "José María Collado, presidente de Mármol de Alicante:",
+    "publicado": "2026-12-20T06:00:00+01:00"
+  },
+  "palavras_chave": [
+    "mármore de alicante",
+    "beneficiamento de rochas",
+    "exportação de mármore",
+    "pedra natural",
+    "mercado de rochas"
+  ],
+  "title_pt": "Mármore de Alicante enfrenta gargalo industrial na transformação",
+  "title_en": "Alicante Marble Faces Processing Bottlenecks Amid Export Push",
+  "excerpt_pt": "A falta de fábricas de beneficiamento gera prazos longos na Espanha, enquanto a região de Alicante volta 75% da produção para exportações como as Américas.",
+  "excerpt_en": "A shortage of processing plants in Alicante slows stone output, even as North and South American markets drive over 70% of the Spanish region's stone exports.",
+  "body_pt": [
+    "José María Collado assumiu a presidência da associação Mármol de Alicante, na Espanha, com o diagnóstico de que o setor local de rochas naturais enfrenta um gargalo produtivo decorrente da redução drástica de fábricas transformadoras. Após o longo ciclo de reconversão deflagrado pela crise de 2008, as grandes plantas industriais praticamente desapareceram da região, dando lugar a empresas menores, com quadro entre três e dez funcionários.",
+    "Para operar sem os elevados custos fixos de maquinário e pessoal do passado, a maioria das comercializadoras passou a adotar o modelo de maquila, adquirindo blocos brutos e terceirizando o desdobro e o acabamento. No entanto, restam hoje menos de dez empresas com linhas de polimento e teares disponíveis para prestar serviços a terceiros, o que tem obrigado os comerciantes a fracionar pedidos em diferentes instalações e ampliado os prazos de entrega.",
+    "Esse estrangulamento ocorre em um momento em que a indústria do mármore na comarca de Vinalopó opera quase inteiramente voltada ao mercado externo, responsável por uma fatia de 70% a 75% do volume total produzido. As vendas internacionais encontram maior dinamismo atualmente na América do Norte e na América do Sul, enquanto os embarques para o Oriente Médio sentem o impacto dos conflitos geopolíticos regionais.",
+    "O cenário do mármore espanhol reflete pressões comuns a outros polos produtores, incluindo a forte concorrência de materiais processados na China, a burocracia na liberação de lavras e a disputa com revestimentos cerâmicos. Para os distribuidores e importadores nas Américas, a limitada capacidade de corte e polimento na Espanha interfere diretamente no tempo de resposta e no ritmo de fornecimento dos tradicionais materiais alicantinos."
+  ],
+  "body_en": [
+    "José María Collado has taken office as president of the Mármol de Alicante association in Spain, highlighting that the local natural stone sector faces a critical manufacturing bottleneck due to the sharp decline in processing plants. Following years of restructuring that began after the 2008 financial collapse, large-scale factories across the province have largely vanished, leaving an ecosystem dominated by lean operations with three to ten employees.",
+    "To avoid the heavy overhead of maintaining machinery and large crews during market downturns, most distributors shifted to a toll-processing model, buying raw blocks and outsourcing sawing and polishing. However, fewer than ten regional facilities now operate gang saws and polishing lines dedicated to third-party processing, forcing commercial firms to divide orders among multiple providers and resulting in extended delivery lead times.",
+    "This processing squeeze arrives at a time when the stone industry in the Vinalopó district depends heavily on international commerce, with foreign sales generating between 70% and 75% of total output. Demand remains robust across North and South America, whereas shipments destined for key Middle Eastern markets have decelerated due to heightened regional geopolitical tensions.",
+    "The operational landscape in Alicante illustrates broader industry dynamics, such as fierce competition against Chinese processors, permitting delays at active quarries, and market share pressure from artificial surfaces. For natural stone distributors and fabricators in the Americas, constrained processing capacity in Spain directly influences delivery schedules and procurement lead times for classic Spanish marble."
+  ]
+}
