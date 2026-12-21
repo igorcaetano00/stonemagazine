@@ -1,36 +1,36 @@
 {
- "em": "2026-12-21T08:50:27.768Z",
- "materias": 45,
+ "em": "2026-12-21T11:30:58.550Z",
+ "materias": 46,
  "achados": [
   {
    "id": "perfect-stones-lanca-guia-sobre-bancadas-de-quartzo",
    "titulo": "Perfect Stones lança guia online para escolha de bancadas de quartzo",
    "tipo": "foto sem relação",
-   "detalhe": "nota 0",
+   "detalhe": "nota 2",
    "acao": ""
   },
   {
    "id": "perfect-stones-lanca-guia-sobre-bancadas-de-quartzo",
    "titulo": "Perfect Stones lança guia online para escolha de bancadas de quartzo",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 0",
+   "detalhe": "foto com nota 2",
+   "acao": "Foto: Fumikas Sagisavas / Wikimedia Commons"
+  },
+  {
+   "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
+   "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
+   "tipo": "foto sem relação",
+   "detalhe": "nota 2",
+   "acao": ""
+  },
+  {
+   "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
+   "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
+   "tipo": "imagem refeita",
+   "detalhe": "foto com nota 2",
    "acao": "Foto: U.S. Fish and Wildlife Service Southeast Region / Wikimedia Commons"
   },
   {
-   "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
-   "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
-   "tipo": "foto sem relação",
-   "detalhe": "nota 2",
-   "acao": ""
-  },
-  {
-   "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
-   "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
-   "tipo": "imagem refeita",
-   "detalhe": "foto com nota 2",
-   "acao": "Foto: MustangJoe / Pixabay"
-  },
-  {
    "id": "residuos-de-marmore-geram-alerta-ambiental-em-manghopir",
    "titulo": "Resíduos de mármore transformam área de Manghopir em deserto branco",
    "tipo": "foto sem relação",
@@ -42,7 +42,21 @@
    "titulo": "Resíduos de mármore transformam área de Manghopir em deserto branco",
    "tipo": "imagem refeita",
    "detalhe": "foto com nota 2",
-   "acao": "Foto: ByZibo / Wikimedia Commons"
+   "acao": "Foto: 652234 / Pixabay"
+  },
+  {
+   "id": "balanco-mercado-rochas-superficies-europa-2027",
+   "titulo": "Superfícies e rochas: executivos projetam desafios de mercado para 2027",
+   "tipo": "foto sem relação",
+   "detalhe": "nota 2",
+   "acao": ""
+  },
+  {
+   "id": "balanco-mercado-rochas-superficies-europa-2027",
+   "titulo": "Superfícies e rochas: executivos projetam desafios de mercado para 2027",
+   "tipo": "imagem refeita",
+   "detalhe": "foto com nota 2",
+   "acao": "Foto: Reprodução / Focus Piedra - Noticias sobre piedra natural y materiales de"
   }
  ]
 }
