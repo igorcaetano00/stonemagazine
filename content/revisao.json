@@ -1,5 +1,5 @@
 {
- "em": "2026-12-21T17:26:38.144Z",
+ "em": "2026-12-21T18:16:09.052Z",
  "materias": 49,
  "achados": [
   {
@@ -14,7 +14,7 @@
    "titulo": "Perfect Stones lança guia online para escolha de bancadas de quartzo",
    "tipo": "imagem refeita",
    "detalhe": "foto com nota 2",
-   "acao": "Foto: Shagil Muzhappilangad / Wikimedia Commons"
+   "acao": "Foto: 089photoshootings / Pixabay"
   },
   {
    "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
@@ -33,44 +33,30 @@
   {
    "id": "residuos-de-marmore-geram-alerta-ambiental-em-manghopir",
    "titulo": "Resíduos de mármore transformam área de Manghopir em deserto branco",
-   "tipo": "foto repetida",
-   "detalhe": "mesma foto de \"Silicose em pedra artificial: ação coletiva pede exames nos EUA\"",
-   "acao": ""
-  },
-  {
-   "id": "residuos-de-marmore-geram-alerta-ambiental-em-manghopir",
-   "titulo": "Resíduos de mármore transformam área de Manghopir em deserto branco",
-   "tipo": "imagem refeita",
-   "detalhe": "foto repetida",
-   "acao": "Foto: ByZibo / Wikimedia Commons"
-  },
-  {
-   "id": "residuos-de-marmore-geram-alerta-ambiental-em-manghopir",
-   "titulo": "Resíduos de mármore transformam área de Manghopir em deserto branco",
-   "tipo": "foto sem relação",
-   "detalhe": "nota 2",
-   "acao": ""
-  },
-  {
-   "id": "residuos-de-marmore-geram-alerta-ambiental-em-manghopir",
-   "titulo": "Resíduos de mármore transformam área de Manghopir em deserto branco",
-   "tipo": "imagem refeita",
-   "detalhe": "foto com nota 2",
-   "acao": "Foto: Sunilkumawatsunil / Wikimedia Commons"
-  },
-  {
-   "id": "coldspring-anuncia-nova-estrutura-de-lideranca-para-2027",
-   "titulo": "Coldspring anuncia nova estrutura de liderança para o ano de 2027",
    "tipo": "foto sem relação",
    "detalhe": "nota 3",
    "acao": ""
   },
   {
+   "id": "residuos-de-marmore-geram-alerta-ambiental-em-manghopir",
+   "titulo": "Resíduos de mármore transformam área de Manghopir em deserto branco",
+   "tipo": "imagem refeita",
+   "detalhe": "foto com nota 3",
+   "acao": "Foto: USCapitol / Wikimedia Commons"
+  },
+  {
+   "id": "coldspring-anuncia-nova-estrutura-de-lideranca-para-2027",
+   "titulo": "Coldspring anuncia nova estrutura de liderança para o ano de 2027",
+   "tipo": "foto sem relação",
+   "detalhe": "nota 2",
+   "acao": ""
+  },
+  {
    "id": "coldspring-anuncia-nova-estrutura-de-lideranca-para-2027",
    "titulo": "Coldspring anuncia nova estrutura de liderança para o ano de 2027",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 3",
-   "acao": "Foto: ykaiavu / Pixabay"
+   "detalhe": "foto com nota 2",
+   "acao": "Foto: Pixaline / Pixabay"
   },
   {
    "id": "exportacoes-de-rochas-naturais-brasileiras-crescem-em-2026",
@@ -84,7 +70,7 @@
    "titulo": "Exportações brasileiras de rochas naturais crescem 2% em 2026",
    "tipo": "imagem refeita",
    "detalhe": "foto com nota 2",
-   "acao": "Foto: cegoh / Pixabay"
+   "acao": "Foto: Raimond Spekking / Wikimedia Commons"
   }
  ]
 }
