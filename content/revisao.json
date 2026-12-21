@@ -1,48 +1,55 @@
 {
- "em": "2026-12-21T13:45:39.143Z",
- "materias": 47,
+ "em": "2026-12-21T15:52:35.188Z",
+ "materias": 48,
  "achados": [
   {
-   "id": "perfect-stones-lanca-guia-sobre-bancadas-de-quartzo",
-   "titulo": "Perfect Stones lança guia online para escolha de bancadas de quartzo",
-   "tipo": "foto sem relação",
-   "detalhe": "nota 2",
+   "id": "cosentino-lanca-eclos-superficie-mineral-com-veios-passantes",
+   "titulo": "Superfícies minerais: Cosentino apresenta linha ĒCLOS com veios passantes",
+   "tipo": "possível repetição",
+   "detalhe": "parece o mesmo fato de \"Sílica cristalina: Cosentino tornará Silestone zero sílica até 2027\". Para remover, use Despublicar matéria",
    "acao": ""
   },
   {
    "id": "perfect-stones-lanca-guia-sobre-bancadas-de-quartzo",
    "titulo": "Perfect Stones lança guia online para escolha de bancadas de quartzo",
-   "tipo": "imagem refeita",
-   "detalhe": "foto com nota 2",
-   "acao": "Foto: Fumikas Sagisavas / Wikimedia Commons"
-  },
-  {
-   "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
-   "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
-   "tipo": "foto sem relação",
-   "detalhe": "nota 2",
-   "acao": ""
-  },
-  {
-   "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
-   "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
-   "tipo": "imagem refeita",
-   "detalhe": "foto com nota 2",
-   "acao": "Foto: Shagil Muzhappilangad / Wikimedia Commons"
-  },
-  {
-   "id": "residuos-de-marmore-geram-alerta-ambiental-em-manghopir",
-   "titulo": "Resíduos de mármore transformam área de Manghopir em deserto branco",
    "tipo": "foto sem relação",
    "detalhe": "nota 0",
    "acao": ""
   },
   {
+   "id": "perfect-stones-lanca-guia-sobre-bancadas-de-quartzo",
+   "titulo": "Perfect Stones lança guia online para escolha de bancadas de quartzo",
+   "tipo": "imagem refeita",
+   "detalhe": "foto com nota 0",
+   "acao": "Foto: Eurico Zimbres / Wikimedia Commons"
+  },
+  {
+   "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
+   "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
+   "tipo": "foto sem relação",
+   "detalhe": "nota 2",
+   "acao": ""
+  },
+  {
+   "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
+   "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
+   "tipo": "imagem refeita",
+   "detalhe": "foto com nota 2",
+   "acao": "Foto: Brian Stansberry / Wikimedia Commons"
+  },
+  {
+   "id": "residuos-de-marmore-geram-alerta-ambiental-em-manghopir",
+   "titulo": "Resíduos de mármore transformam área de Manghopir em deserto branco",
+   "tipo": "foto sem relação",
+   "detalhe": "nota 2",
+   "acao": ""
+  },
+  {
    "id": "residuos-de-marmore-geram-alerta-ambiental-em-manghopir",
    "titulo": "Resíduos de mármore transformam área de Manghopir em deserto branco",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 0",
-   "acao": "Foto: bakhrom_media / Pixabay"
+   "detalhe": "foto com nota 2",
+   "acao": "Foto: USCapitol / Wikimedia Commons"
   },
   {
    "id": "coldspring-anuncia-nova-estrutura-de-lideranca-para-2027",
@@ -56,7 +63,7 @@
    "titulo": "Coldspring anuncia nova estrutura de liderança para o ano de 2027",
    "tipo": "imagem refeita",
    "detalhe": "foto com nota 2",
-   "acao": "Foto: schauhi / Pixabay"
+   "acao": "Foto: Pexels / Pixabay"
   }
  ]
 }
