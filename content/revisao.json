@@ -1,20 +1,20 @@
 {
- "em": "2026-12-21T08:48:03.683Z",
+ "em": "2026-12-21T08:50:27.768Z",
  "materias": 45,
  "achados": [
   {
    "id": "perfect-stones-lanca-guia-sobre-bancadas-de-quartzo",
    "titulo": "Perfect Stones lança guia online para escolha de bancadas de quartzo",
    "tipo": "foto sem relação",
-   "detalhe": "nota 2",
+   "detalhe": "nota 0",
    "acao": ""
   },
   {
    "id": "perfect-stones-lanca-guia-sobre-bancadas-de-quartzo",
    "titulo": "Perfect Stones lança guia online para escolha de bancadas de quartzo",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 2",
-   "acao": "Foto: Fumikas Sagisavas / Wikimedia Commons"
+   "detalhe": "foto com nota 0",
+   "acao": "Foto: U.S. Fish and Wildlife Service Southeast Region / Wikimedia Commons"
   },
   {
    "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
@@ -28,7 +28,7 @@
    "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
    "tipo": "imagem refeita",
    "detalhe": "foto com nota 2",
-   "acao": "Foto: Brian Stansberry / Wikimedia Commons"
+   "acao": "Foto: MustangJoe / Pixabay"
   },
   {
    "id": "residuos-de-marmore-geram-alerta-ambiental-em-manghopir",
