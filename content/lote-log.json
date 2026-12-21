@@ -1,38 +1,44 @@
 [
   {
-    "em": "2026-12-21T08:41:08.433Z",
+    "em": "2026-12-21T18:10:42.068Z",
     "ed": "mercado",
     "titulo": "(meta)",
-    "resultado": "já tem 15 matérias; nada a fazer"
+    "resultado": "já tem 17 matérias; nada a fazer"
   },
   {
-    "em": "2026-12-21T08:41:08.434Z",
+    "em": "2026-12-21T18:10:42.071Z",
     "ed": "arquitetura",
     "titulo": "(meta)",
     "resultado": "já tem 9 matérias; nada a fazer"
   },
   {
-    "em": "2026-12-21T08:41:08.435Z",
+    "em": "2026-12-21T18:10:42.072Z",
     "ed": "construcao",
     "titulo": "(meta)",
     "resultado": "já tem 5 matérias; nada a fazer"
   },
   {
-    "em": "2026-12-21T08:41:08.436Z",
+    "em": "2026-12-21T18:10:42.074Z",
     "ed": "exportacao",
+    "titulo": "(meta)",
+    "resultado": "já tem 8 matérias; nada a fazer"
+  },
+  {
+    "em": "2026-12-21T18:10:42.076Z",
+    "ed": "tecnologia",
     "titulo": "(meta)",
     "resultado": "já tem 7 matérias; nada a fazer"
   },
   {
-    "em": "2026-12-21T08:41:08.437Z",
-    "ed": "tecnologia",
-    "titulo": "(meta)",
-    "resultado": "já tem 6 matérias; nada a fazer"
-  },
-  {
-    "em": "2026-12-21T08:41:08.857Z",
+    "em": "2026-12-21T18:10:42.686Z",
     "ed": "feiras",
     "titulo": "(busca)",
     "resultado": "85 notícias encontradas nas fontes"
+  },
+  {
+    "em": "2026-12-21T18:10:57.468Z",
+    "ed": "feiras",
+    "titulo": "Exportações de rochas naturais brasileiras crescem 2% em 2026",
+    "resultado": "Repetida: já publicamos \"Exportações brasileiras de rochas naturais crescem 2% em 2026\""
   }
 ]
