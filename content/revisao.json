@@ -1,62 +1,48 @@
 {
- "em": "2026-12-20T23:21:37.222Z",
+ "em": "2026-12-21T00:31:09.155Z",
  "materias": 45,
  "achados": [
   {
    "id": "perfect-stones-lanca-guia-sobre-bancadas-de-quartzo",
    "titulo": "Perfect Stones lança guia online para escolha de bancadas de quartzo",
    "tipo": "foto sem relação",
-   "detalhe": "nota 1",
+   "detalhe": "nota 2",
    "acao": ""
   },
   {
    "id": "perfect-stones-lanca-guia-sobre-bancadas-de-quartzo",
    "titulo": "Perfect Stones lança guia online para escolha de bancadas de quartzo",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 1",
+   "detalhe": "foto com nota 2",
+   "acao": "Foto: Fumikas Sagisavas / Wikimedia Commons"
+  },
+  {
+   "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
+   "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
+   "tipo": "foto sem relação",
+   "detalhe": "nota 2",
+   "acao": ""
+  },
+  {
+   "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
+   "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
+   "tipo": "imagem refeita",
+   "detalhe": "foto com nota 2",
+   "acao": "Foto: North_Studio / Pixabay"
+  },
+  {
+   "id": "residuos-de-marmore-geram-alerta-ambiental-em-manghopir",
+   "titulo": "Resíduos de mármore transformam área de Manghopir em deserto branco",
+   "tipo": "foto sem relação",
+   "detalhe": "nota 2",
+   "acao": ""
+  },
+  {
+   "id": "residuos-de-marmore-geram-alerta-ambiental-em-manghopir",
+   "titulo": "Resíduos de mármore transformam área de Manghopir em deserto branco",
+   "tipo": "imagem refeita",
+   "detalhe": "foto com nota 2",
    "acao": "Foto: Shagil Muzhappilangad / Wikimedia Commons"
-  },
-  {
-   "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
-   "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
-   "tipo": "foto sem relação",
-   "detalhe": "nota 2",
-   "acao": ""
-  },
-  {
-   "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
-   "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
-   "tipo": "imagem refeita",
-   "detalhe": "foto com nota 2",
-   "acao": "Foto: patrickkatsman0 / Pixabay"
-  },
-  {
-   "id": "residuos-de-marmore-geram-alerta-ambiental-em-manghopir",
-   "titulo": "Resíduos de mármore transformam área de Manghopir em deserto branco",
-   "tipo": "foto repetida",
-   "detalhe": "mesma foto de \"Silicose em pedra artificial: ação coletiva pede exames nos EUA\"",
-   "acao": ""
-  },
-  {
-   "id": "residuos-de-marmore-geram-alerta-ambiental-em-manghopir",
-   "titulo": "Resíduos de mármore transformam área de Manghopir em deserto branco",
-   "tipo": "imagem refeita",
-   "detalhe": "foto repetida",
-   "acao": "Foto: pasja1000 / Pixabay"
-  },
-  {
-   "id": "residuos-de-marmore-geram-alerta-ambiental-em-manghopir",
-   "titulo": "Resíduos de mármore transformam área de Manghopir em deserto branco",
-   "tipo": "foto sem relação",
-   "detalhe": "nota 2",
-   "acao": ""
-  },
-  {
-   "id": "residuos-de-marmore-geram-alerta-ambiental-em-manghopir",
-   "titulo": "Resíduos de mármore transformam área de Manghopir em deserto branco",
-   "tipo": "imagem refeita",
-   "detalhe": "foto com nota 2",
-   "acao": "Foto: pasja1000 / Pixabay"
   }
  ]
 }
