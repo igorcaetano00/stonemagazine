@@ -1,5 +1,11 @@
 [
   {
+    "em": "2026-12-21T00:27:53.801Z",
+    "manual": false,
+    "resultado": "limite",
+    "detalhe": "Limite diário de 5 matérias atingido."
+  },
+  {
     "em": "2026-12-20T23:18:16.174Z",
     "manual": true,
     "resultado": "limite",
