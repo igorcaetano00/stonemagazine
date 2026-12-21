@@ -1,0 +1,46 @@
+{
+  "id": "robo-sandrob-automacao-pulido-pedra",
+  "editoria": "tecnologia",
+  "data": "2026-12-21",
+  "img": "/assets/fotos/robo-sandrob-automacao-pulido-pedra.jpg",
+  "img_credito": "Foto: Reprodução / Focus Piedra - Noticias sobre piedra natural y materiales de",
+  "img_licenca": "",
+  "img_origem": "https://www.focuspiedra.com/el-robot-sandrob-para-la-automatizacion-del-pulido-y-acabado-de-superficies/",
+  "img_tipo": "fonte",
+  "img_busca": "robotic arm polishing stone slab",
+  "img_cena": "A heavy industrial robotic arm equipped with a diamond tool polishing a large natural quartz slab inside a modern automated stone processing plant, with safety barriers and industrial lighting in the background.",
+  "criado_em": "2026-12-21T19:20:21.463Z",
+  "atualizado_em": "2026-12-21T19:20:21.463Z",
+  "origem": "robo",
+  "tipo": "curadoria",
+  "ia": true,
+  "fonte": {
+    "nome": "Focus Piedra - Noticias sobre piedra natural y materiales de gran formato",
+    "url": "https://www.focuspiedra.com/el-robot-sandrob-para-la-automatizacion-del-pulido-y-acabado-de-superficies/",
+    "titulo": "El robot SandRob™ para la automatización del pulido y acabado de superficies - Focus Piedra - Noticias sobre piedra natural y materiales de gran formato",
+    "publicado": "2026-12-21T04:00:32+00:00"
+  },
+  "palavras_chave": [
+    "SandRob",
+    "robô de polimento",
+    "automação em rochas",
+    "tecnologia para marmoraria",
+    "acabamento de pedra"
+  ],
+  "title_pt": "Robô SandRob para automação de polimento e acabamento em rochas",
+  "title_en": "SandRob robot for stone polishing and surface finishing automation",
+  "excerpt_pt": "Conheça o SandRob, modelo da Roboticon US para automação do polimento de pedra, oferecendo precisão, segurança e integração com a Indústria 5.0.",
+  "excerpt_en": "Discover SandRob, a Roboticon US model for stone polishing automation, offering high precision, safety, and Industry 5.0 integration.",
+  "body_pt": [
+    "O robô SandRob, desenvolvido pela norte-americana Roboticon US, automatiza o polimento de superfícies de pedra com foco em desempenho, precisão e versatilidade. O equipamento realiza operações de lixamento e polimento com acabamento uniforme, além de integrar-se a sistemas da Indústria 5.0.",
+    "Projetado para diferentes demandas fabris, o sistema opera em geometrias complexas e variados materiais, incluindo pedras naturais, metais e plásticos. Seus avançados controles de velocidade e força garantem resultados homogêneos mesmo em peças intrincadas.",
+    "A tecnologia contribui para a redução de prazos de fabricação, minimização de falhas e corte na necessidade de retrabalhos. Além disso, a automação afasta os operadores da exposição direta a poeiras e partículas perigosas, gerando um ambiente produtivo mais seguro.",
+    "Além do polimento, a plataforma executa cortes, perfurações, desbastes, entalhes e fresagem, ampliando sua aplicabilidade fabril. Para o setor de rochas, a adoção de soluções robóticas representa um avanço importante na busca por eficiência, padronização e melhoria nas condições de trabalho nas marmorarias."
+  ],
+  "body_en": [
+    "The SandRob robot, manufactured by US-based Roboticon US, automates stone surface polishing operations with high performance, precision, and versatility. The equipment delivers uniform surface finishes while supporting seamless integration with Industry 5.0 systems.",
+    "Designed to adapt to various manufacturing needs, the system works with complex geometries and a wide range of materials, including natural stone, plastics, and metals. Advanced electronic speed control and force feedback mechanisms ensure precise and homogeneous finishes on intricate pieces.",
+    "The technology helps reduce production times, minimize errors, and decrease the need for rework, optimizing industrial resources. Furthermore, automating these repetitive tasks minimizes direct operator exposure to dust and potentially hazardous particles, fostering safer workspaces.",
+    "Beyond sanding and polishing, the platform performs cutting, drilling, grinding, carving, and milling operations. For the stone industry, deploying such robotic solutions represents a key step toward greater production efficiency, consistent quality, and enhanced workplace safety."
+  ]
+}
