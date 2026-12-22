@@ -1,0 +1,47 @@
+{
+  "id": "infraestrutura-eua-2026-projetos",
+  "editoria": "construcao",
+  "data": "2026-12-22",
+  "img": "/assets/fotos/infraestrutura-eua-2026-projetos.jpg",
+  "img_credito": "Foto: joffi / Pixabay",
+  "img_licenca": "Licença Pixabay",
+  "img_origem": "https://pixabay.com/photos/construction-site-1359136/",
+  "img_tipo": "banco",
+  "img_busca": "large infrastructure construction site",
+  "img_cena": "A wide-angle realistic photographic scene of a large infrastructure construction site with concrete structures, heavy machinery, and workers wearing high-visibility vests and hard hats in the background.",
+  "criado_em": "2026-12-22T18:00:30.461Z",
+  "atualizado_em": "2026-12-22T18:00:30.461Z",
+  "origem": "robo",
+  "tipo": "curadoria",
+  "ia": true,
+  "fonte": {
+    "nome": "Construction Dive",
+    "url": "https://www.constructiondive.com/news/top-infrastructure-construction-news-of-2026/886578/",
+    "titulo": "Top infrastructure construction news of 2026",
+    "publicado": null
+  },
+  "palavras_chave": [
+    "infraestrutura EUA",
+    "projetos de construção",
+    "transporte",
+    "construção civil"
+  ],
+  "title_pt": "Projetos de infraestrutura nos EUA avançam com novos financiamentos em 2026",
+  "title_en": "US infrastructure projects advance with federal funding and court rulings in 2026",
+  "excerpt_pt": "Obras de infraestrutura em Nova York, Chicago e Baltimore avançam em 2026 após decisões judiciais liberarem verbas federais e novas legislações.",
+  "excerpt_en": "Infrastructure projects in New York, Chicago, and Baltimore advance in 2026 after court rulings release federal funds and new laws pass.",
+  "body_pt": [
+    "Grandes projetos de infraestrutura nos Estados Unidos registraram avanços significativos ao longo de 2026, impulsionados por decisões judiciais que liberaram repasses federais retidos pela administração de Donald Trump. Obras de mobilidade urbana e modernização em cidades como Nova York e Chicago superaram impasses políticos e garantiram os recursos necessários para a continuidade dos trabalhos.",
+    "Na cidade de Nova York, o projeto do Túnel Hudson, orçado em 16 bilhões de dólares, iniciou a operação de sua segunda máquina perfuradora de túneis. Paralelamente, tribunais federais ordenaram a restituição de mais de 2 bilhões de dólares em verbas para o transporte de Chicago e barraram tentativas do Departamento de Transportes de bloquear os repasses.",
+    "Em Baltimore, a reconstrução da Ponte Key passou por mudanças contratuais estruturadas pela Autoridade de Transporte de Maryland, dividindo o processo em quatro concorrências públicas que somam mais de 4 bilhões de dólares. A Amtrak também atualizou o cronograma de seu megaprojeto de 6 bilhões de dólares para o túnel ferroviário na mesma região.",
+    "O setor de construção civil também recebeu positivamente a sanção da Lei Bipartidária de Acessibilidade e Empregos Americanos em dezembro de 2026. A nova legislação busca otimizar o cronograma de licenciamento de obras e agilizar o andamento de empreendimentos federais em todo o país.",
+    "O avanço em grandes obras públicas nos Estados Unidos sustenta a demanda contínua por materiais pesados, concreto, rochas naturais e serviços de engenharia civil, movimentando a cadeia de fornecedores e a atividade construtiva norte-americana."
+  ],
+  "body_en": [
+    "Major infrastructure projects across the United States achieved significant progress throughout 2026, driven by court rulings that released federal funds previously withheld by President Donald Trump's administration. Public transportation and modernization works in cities such as New York and Chicago overcame political hurdles to secure necessary funding.",
+    "In New York, the 16 billion dollar Hudson Tunnel project launched its second tunnel boring machine to advance excavation. Meanwhile, federal courts ordered the Department of Transportation to restore over 2 billion dollars for Chicago transit work and permanently barred blocks on Hudson Tunnel funds.",
+    "In Baltimore, the Key Bridge reconstruction moved forward as the Maryland Transportation Authority outlined four separate procurements totaling over 4 billion dollars. Amtrak also advanced its 6 billion dollar tunnel project in the area to alleviate congestion on the historic route.",
+    "The construction sector applauded the passage of the Bipartisan American Affordability and Jobs Act in December 2026. Industry groups noted that the new law aims to improve project timelines and streamline permitting processes for federal developments nationwide.",
+    "The continuous advancement of large public works in the United States sustains steady demand for heavy construction materials, natural stone elements, and engineering services, directly impacting the American construction supply chain."
+  ]
+}
