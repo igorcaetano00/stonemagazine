@@ -1,5 +1,5 @@
 {
- "em": "2026-12-22T17:25:55.379Z",
+ "em": "2026-12-22T17:40:21.192Z",
  "materias": 54,
  "achados": [
   {
@@ -14,23 +14,23 @@
    "titulo": "Perfect Stones lança guia online para escolha de bancadas de quartzo",
    "tipo": "imagem refeita",
    "detalhe": "foto com nota 2",
-   "acao": "Foto: U.S. Fish and Wildlife Service Southeast Region / Wikimedia Commons"
-  },
-  {
-   "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
-   "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
-   "tipo": "foto sem relação",
-   "detalhe": "nota 2",
-   "acao": ""
-  },
-  {
-   "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
-   "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
-   "tipo": "imagem refeita",
-   "detalhe": "foto com nota 2",
    "acao": "Foto: Shagil Muzhappilangad / Wikimedia Commons"
   },
   {
+   "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
+   "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
+   "tipo": "foto sem relação",
+   "detalhe": "nota 2",
+   "acao": ""
+  },
+  {
+   "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
+   "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
+   "tipo": "imagem refeita",
+   "detalhe": "foto com nota 2",
+   "acao": "Foto: Fumikas Sagisavas / Wikimedia Commons"
+  },
+  {
    "id": "exportacoes-de-rochas-naturais-brasileiras-crescem-em-2026",
    "titulo": "Exportações brasileiras de rochas naturais crescem 2% em 2026",
    "tipo": "foto sem relação",
@@ -42,14 +42,7 @@
    "titulo": "Exportações brasileiras de rochas naturais crescem 2% em 2026",
    "tipo": "imagem refeita",
    "detalhe": "foto com nota 2",
-   "acao": "Foto: Rodhullandemu / Wikimedia Commons"
-  },
-  {
-   "id": "kreoo-lanca-colecoes-de-mobiliario-em-marmore-com-designers",
-   "titulo": "Mármore no design: Kreoo apresenta coleções com assinaturas internacionais",
-   "tipo": "foto sem relação",
-   "detalhe": "nota 4",
-   "acao": ""
+   "acao": "Foto: pixel2013 / Pixabay"
   },
   {
    "id": "quartzito-maturatta-piaui-mercado-internacional",
@@ -63,7 +56,7 @@
    "titulo": "Quartzito Maturatta do Piauí é lançado no mercado internacional",
    "tipo": "imagem refeita",
    "detalhe": "foto com nota 2",
-   "acao": "Foto: pasja1000 / Pixabay"
+   "acao": "Foto: Glenn Ashton / Wikimedia Commons"
   }
  ]
 }
