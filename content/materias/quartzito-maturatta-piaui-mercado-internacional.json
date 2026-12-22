@@ -3,12 +3,12 @@
   "editoria": "exportacao",
   "data": "2026-12-22",
   "img": "/assets/fotos/quartzito-maturatta-piaui-mercado-internacional.jpg",
-  "img_credito": "Foto: Glenn Ashton / Wikimedia Commons",
-  "img_licenca": "CC BY-SA 3.0",
-  "img_origem": "https://commons.wikimedia.org/wiki/File:Aswan_granite_quarry_with_hole_where_an_obelisk_block_was_carved_out.JPG",
+  "img_credito": "Foto: pasja1000 / Pixabay",
+  "img_licenca": "Licença Pixabay",
+  "img_origem": "https://pixabay.com/photos/marble-abstract-texture-nature-3291973/",
   "img_tipo": "banco",
-  "img_busca": "reddish quartzite slab warehouse",
-  "img_cena": "A realistic indoor view of a stone processing facility featuring large polished slabs of reddish and earthy quartzite stacked vertically on metal A frames, with industrial lighting reflecting on the glossy stone surfaces and workers wearing safety vests visible in the background.",
+  "img_busca": "red quartzite slab",
+  "img_cena": "A large polished slab of exotic Brazilian quartzite featuring vibrant earthy and reddish tones with intricate natural mineral patterns, displayed vertically in a modern slab yard with other stone blocks visible in the blurred background under natural daylight.",
   "criado_em": "2026-12-22T17:18:26.915Z",
   "atualizado_em": "2026-12-22T17:18:26.915Z",
   "origem": "robo",
@@ -44,5 +44,7 @@
     "From a technical standpoint, the stone exhibits high resistance to abrasion, medium to high compressive strength, and low water absorption. These attributes enable its application in humid areas and outdoor spaces, including kitchens and bathrooms.",
     "The quartzite will be supplied in blocks and slabs, directly serving distributors and fabricators across different stages of the production chain. The strategy aims to meet the demand for surfaces combining physical performance and aesthetic appeal.",
     "Maturatta carries a very distinct identity, noted Granistone CEO Nicolas Diogenes Meneses while emphasizing the importance of mineral origin. For the Brazilian stone sector, the launch expands the supply of exotic materials with high added value directed at American and global markets."
-  ]
+  ],
+  "revisao_dup": true,
+  "img_revisada": null
 }

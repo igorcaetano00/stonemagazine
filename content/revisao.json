@@ -1,6 +1,6 @@
 {
- "em": "2026-12-22T16:13:08.932Z",
- "materias": 53,
+ "em": "2026-12-22T17:25:55.379Z",
+ "materias": 54,
  "achados": [
   {
    "id": "perfect-stones-lanca-guia-sobre-bancadas-de-quartzo",
@@ -14,21 +14,21 @@
    "titulo": "Perfect Stones lança guia online para escolha de bancadas de quartzo",
    "tipo": "imagem refeita",
    "detalhe": "foto com nota 2",
-   "acao": "Foto: Brian Stansberry / Wikimedia Commons"
+   "acao": "Foto: U.S. Fish and Wildlife Service Southeast Region / Wikimedia Commons"
   },
   {
    "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
    "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
    "tipo": "foto sem relação",
-   "detalhe": "nota 1",
+   "detalhe": "nota 2",
    "acao": ""
   },
   {
    "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
    "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 1",
-   "acao": "Foto: Fumikas Sagisavas / Wikimedia Commons"
+   "detalhe": "foto com nota 2",
+   "acao": "Foto: Shagil Muzhappilangad / Wikimedia Commons"
   },
   {
    "id": "exportacoes-de-rochas-naturais-brasileiras-crescem-em-2026",
@@ -42,21 +42,28 @@
    "titulo": "Exportações brasileiras de rochas naturais crescem 2% em 2026",
    "tipo": "imagem refeita",
    "detalhe": "foto com nota 2",
-   "acao": "Foto: Elchinator / Pixabay"
+   "acao": "Foto: Rodhullandemu / Wikimedia Commons"
   },
   {
    "id": "kreoo-lanca-colecoes-de-mobiliario-em-marmore-com-designers",
    "titulo": "Mármore no design: Kreoo apresenta coleções com assinaturas internacionais",
    "tipo": "foto sem relação",
+   "detalhe": "nota 4",
+   "acao": ""
+  },
+  {
+   "id": "quartzito-maturatta-piaui-mercado-internacional",
+   "titulo": "Quartzito Maturatta do Piauí é lançado no mercado internacional",
+   "tipo": "foto sem relação",
    "detalhe": "nota 2",
    "acao": ""
   },
   {
-   "id": "kreoo-lanca-colecoes-de-mobiliario-em-marmore-com-designers",
-   "titulo": "Mármore no design: Kreoo apresenta coleções com assinaturas internacionais",
+   "id": "quartzito-maturatta-piaui-mercado-internacional",
+   "titulo": "Quartzito Maturatta do Piauí é lançado no mercado internacional",
    "tipo": "imagem refeita",
    "detalhe": "foto com nota 2",
-   "acao": "Foto: 2814052 / Pixabay"
+   "acao": "Foto: pasja1000 / Pixabay"
   }
  ]
 }
