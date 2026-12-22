@@ -1,20 +1,20 @@
 {
- "em": "2026-12-22T18:23:22.432Z",
+ "em": "2026-12-22T19:23:09.669Z",
  "materias": 55,
  "achados": [
   {
    "id": "perfect-stones-lanca-guia-sobre-bancadas-de-quartzo",
    "titulo": "Perfect Stones lança guia online para escolha de bancadas de quartzo",
    "tipo": "foto sem relação",
-   "detalhe": "nota 1",
+   "detalhe": "nota 0",
    "acao": ""
   },
   {
    "id": "perfect-stones-lanca-guia-sobre-bancadas-de-quartzo",
    "titulo": "Perfect Stones lança guia online para escolha de bancadas de quartzo",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 1",
-   "acao": "Foto: congerdesign / Pixabay"
+   "detalhe": "foto com nota 0",
+   "acao": "Foto: stux / Pixabay"
   },
   {
    "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
@@ -28,7 +28,7 @@
    "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
    "tipo": "imagem refeita",
    "detalhe": "foto com nota 2",
-   "acao": "Foto: U.S. Fish and Wildlife Service Southeast Region / Wikimedia Commons"
+   "acao": "Foto: blickpixel / Pixabay"
   },
   {
    "id": "exportacoes-de-rochas-naturais-brasileiras-crescem-em-2026",
@@ -42,21 +42,21 @@
    "titulo": "Exportações brasileiras de rochas naturais crescem 2% em 2026",
    "tipo": "imagem refeita",
    "detalhe": "foto com nota 2",
-   "acao": "Foto: Peter_Lindenau / Pixabay"
+   "acao": "Foto: Petar Milošević / Wikimedia Commons"
   },
   {
    "id": "quartzito-maturatta-piaui-mercado-internacional",
    "titulo": "Quartzito Maturatta do Piauí é lançado no mercado internacional",
    "tipo": "foto sem relação",
-   "detalhe": "nota 2",
+   "detalhe": "nota 0",
    "acao": ""
   },
   {
    "id": "quartzito-maturatta-piaui-mercado-internacional",
    "titulo": "Quartzito Maturatta do Piauí é lançado no mercado internacional",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 2",
-   "acao": "Foto: Downtowngal / Wikimedia Commons"
+   "detalhe": "foto com nota 0",
+   "acao": "Foto: Glenn Ashton / Wikimedia Commons"
   }
  ]
 }
