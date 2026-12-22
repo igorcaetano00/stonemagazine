@@ -1,48 +1,55 @@
 {
- "em": "2026-12-22T13:29:02.446Z",
- "materias": 52,
+ "em": "2026-12-22T15:30:50.610Z",
+ "materias": 53,
  "achados": [
   {
    "id": "perfect-stones-lanca-guia-sobre-bancadas-de-quartzo",
    "titulo": "Perfect Stones lança guia online para escolha de bancadas de quartzo",
    "tipo": "foto sem relação",
-   "detalhe": "nota 2",
+   "detalhe": "nota 3",
    "acao": ""
   },
   {
    "id": "perfect-stones-lanca-guia-sobre-bancadas-de-quartzo",
    "titulo": "Perfect Stones lança guia online para escolha de bancadas de quartzo",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 2",
-   "acao": "Foto: Fumikas Sagisavas / Wikimedia Commons"
-  },
-  {
-   "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
-   "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
-   "tipo": "foto sem relação",
-   "detalhe": "nota 2",
-   "acao": ""
-  },
-  {
-   "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
-   "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
-   "tipo": "imagem refeita",
-   "detalhe": "foto com nota 2",
+   "detalhe": "foto com nota 3",
    "acao": "Foto: Shagil Muzhappilangad / Wikimedia Commons"
   },
   {
+   "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
+   "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
+   "tipo": "foto sem relação",
+   "detalhe": "nota 2",
+   "acao": ""
+  },
+  {
+   "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
+   "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
+   "tipo": "imagem refeita",
+   "detalhe": "foto com nota 2",
+   "acao": "Foto: U.S. Fish and Wildlife Service Southeast Region / Wikimedia Commons"
+  },
+  {
    "id": "exportacoes-de-rochas-naturais-brasileiras-crescem-em-2026",
    "titulo": "Exportações brasileiras de rochas naturais crescem 2% em 2026",
    "tipo": "foto sem relação",
-   "detalhe": "nota 2",
+   "detalhe": "nota 0",
    "acao": ""
   },
   {
    "id": "exportacoes-de-rochas-naturais-brasileiras-crescem-em-2026",
    "titulo": "Exportações brasileiras de rochas naturais crescem 2% em 2026",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 2",
-   "acao": "Foto: ValdasMiskinis / Pixabay"
+   "detalhe": "foto com nota 0",
+   "acao": "Foto: smartschwarz / Pixabay"
+  },
+  {
+   "id": "kreoo-lanca-colecoes-de-mobiliario-em-marmore-com-designers",
+   "titulo": "Mármore no design: Kreoo apresenta coleções com assinaturas internacionais",
+   "tipo": "imagem refeita",
+   "detalhe": "matéria sem foto",
+   "acao": "Foto: 姑苏Gm / Pixabay"
   }
  ]
 }
