@@ -1,38 +1,50 @@
 [
   {
-    "em": "2026-12-23T08:47:36.561Z",
+    "em": "2026-12-23T15:58:33.945Z",
     "ed": "mercado",
     "titulo": "(meta)",
     "resultado": "já tem 19 matérias; nada a fazer"
   },
   {
-    "em": "2026-12-23T08:47:36.562Z",
+    "em": "2026-12-23T15:58:33.947Z",
     "ed": "arquitetura",
     "titulo": "(meta)",
-    "resultado": "já tem 10 matérias; nada a fazer"
+    "resultado": "já tem 11 matérias; nada a fazer"
   },
   {
-    "em": "2026-12-23T08:47:36.564Z",
+    "em": "2026-12-23T15:58:33.949Z",
     "ed": "construcao",
     "titulo": "(meta)",
-    "resultado": "já tem 6 matérias; nada a fazer"
+    "resultado": "já tem 7 matérias; nada a fazer"
   },
   {
-    "em": "2026-12-23T08:47:36.565Z",
+    "em": "2026-12-23T15:58:33.951Z",
     "ed": "exportacao",
     "titulo": "(meta)",
     "resultado": "já tem 9 matérias; nada a fazer"
   },
   {
-    "em": "2026-12-23T08:47:36.566Z",
+    "em": "2026-12-23T15:58:33.953Z",
     "ed": "tecnologia",
     "titulo": "(meta)",
     "resultado": "já tem 8 matérias; nada a fazer"
   },
   {
-    "em": "2026-12-23T08:47:46.000Z",
+    "em": "2026-12-23T15:58:34.568Z",
     "ed": "feiras",
     "titulo": "(busca)",
-    "resultado": "3 notícias encontradas nas fontes"
+    "resultado": "87 notícias encontradas nas fontes"
+  },
+  {
+    "em": "2026-12-23T16:02:12.051Z",
+    "ed": "feiras",
+    "titulo": "IUPAT brings installation competition back to TISE 2027 - Floor Covering News",
+    "resultado": "PUBLICADA com foto"
+  },
+  {
+    "em": "2026-12-23T16:02:44.893Z",
+    "ed": "feiras",
+    "titulo": "Coverings 2027 Previews Educational Programming in Orlando - Pool Magazine",
+    "resultado": "Repetida: já publicamos \"Coverings 2027 antecipa programa de palestras técnicas em Orlando\""
   }
 ]
