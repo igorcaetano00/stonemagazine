@@ -1,5 +1,13 @@
 [
   {
+    "em": "2026-12-23T15:28:30.035Z",
+    "manual": true,
+    "resultado": "publicado",
+    "detalhe": "Premios Macael celebram projetos globais em rochas naturais",
+    "id": "premios-macael-celebram-projetos-globais-em-rochas",
+    "fontes": 394
+  },
+  {
     "em": "2026-12-23T13:18:50.384Z",
     "manual": true,
     "resultado": "nada",
@@ -401,19 +409,6 @@
     "detalhe": "Nenhuma pauta passou no filtro de tema.",
     "tentativas": [
       "Volcano Xpress Bridge Saw Blades for Quartzite and Granite | DIATOP - openPR.com: Falha na IA: {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
-    ],
-    "fontes": 179
-  },
-  {
-    "em": "2026-12-17T20:17:10.256Z",
-    "manual": true,
-    "resultado": "nada",
-    "detalhe": "Nenhuma pauta passou no filtro de tema.",
-    "tentativas": [
-      "Volcano Xpress Bridge Saw Blades for Quartzite and Granite | DIATOP - openPR.com: {\"error\":{\"code\":404,\"message\":\"models/gemini-flash-latest is not found for API version v1, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.\",\"status\":\"NOT_FOUND\"}}",
-      "Como fica a escala 5x2 no setor de rochas ornamentais - G1: A página não tem texto suficiente para produzir uma matéria (pode exigir login ou assinatura).",
-      "Quixeramobim atrai nova mineradora de rochas ornamentais com foco na ZPE - O POV: {\"error\":{\"code\":404,\"message\":\"models/gemini-flash-latest is not found for API version v1, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.\",\"status\":\"NOT_FOUND\"}}",
-      "Quixeramobim atrai nova mineradora de rochas ornamentais com foco na ZPE - O POV: {\"error\":{\"code\":404,\"message\":\"models/gemini-flash-latest is not found for API version v1, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.\",\"status\":\"NOT_FOUND\"}}"
     ],
     "fontes": 179
   }
