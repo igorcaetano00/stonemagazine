@@ -1,5 +1,13 @@
 [
   {
+    "em": "2026-12-23T17:21:42.681Z",
+    "manual": true,
+    "resultado": "publicado",
+    "detalhe": "Construção de centros de dados nos EUA avança para 2027",
+    "id": "construcao-de-centros-de-dados-nos-eua-avanca-para-2027",
+    "fontes": 402
+  },
+  {
     "em": "2026-12-23T15:28:30.035Z",
     "manual": true,
     "resultado": "publicado",
@@ -401,15 +409,5 @@
     "detalhe": "Quixeramobim negocia fábrica da Bramagram na futura ZPE do Ceará",
     "id": "quixeramobim-negocia-planta-da-bramagram-na-zpe",
     "fontes": 177
-  },
-  {
-    "em": "2026-12-17T20:18:47.501Z",
-    "manual": true,
-    "resultado": "nada",
-    "detalhe": "Nenhuma pauta passou no filtro de tema.",
-    "tentativas": [
-      "Volcano Xpress Bridge Saw Blades for Quartzite and Granite | DIATOP - openPR.com: Falha na IA: {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
-    ],
-    "fontes": 179
   }
 ]
