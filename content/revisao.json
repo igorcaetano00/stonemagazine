@@ -1,19 +1,19 @@
 {
- "em": "2026-12-23T00:00:46.076Z",
+ "em": "2026-12-23T08:46:59.654Z",
  "materias": 55,
  "achados": [
   {
    "id": "perfect-stones-lanca-guia-sobre-bancadas-de-quartzo",
    "titulo": "Perfect Stones lança guia online para escolha de bancadas de quartzo",
    "tipo": "foto sem relação",
-   "detalhe": "nota 0",
+   "detalhe": "nota 2",
    "acao": ""
   },
   {
    "id": "perfect-stones-lanca-guia-sobre-bancadas-de-quartzo",
    "titulo": "Perfect Stones lança guia online para escolha de bancadas de quartzo",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 0",
+   "detalhe": "foto com nota 2",
    "acao": "Foto: Brian Stansberry / Wikimedia Commons"
   },
   {
@@ -28,7 +28,7 @@
    "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
    "tipo": "imagem refeita",
    "detalhe": "foto com nota 2",
-   "acao": "Foto: U.S. Fish and Wildlife Service Southeast Region / Wikimedia Commons"
+   "acao": "Foto: Eurico Zimbres / Wikimedia Commons"
   },
   {
    "id": "exportacoes-de-rochas-naturais-brasileiras-crescem-em-2026",
@@ -42,21 +42,21 @@
    "titulo": "Exportações brasileiras de rochas naturais crescem 2% em 2026",
    "tipo": "imagem refeita",
    "detalhe": "foto com nota 2",
-   "acao": "Foto: Phil Champion / Wikimedia Commons"
+   "acao": "Foto: LoboStudioHamburg / Pixabay"
   },
   {
    "id": "quartzito-maturatta-piaui-mercado-internacional",
    "titulo": "Quartzito Maturatta do Piauí é lançado no mercado internacional",
    "tipo": "foto sem relação",
-   "detalhe": "nota 2",
+   "detalhe": "nota 0",
    "acao": ""
   },
   {
    "id": "quartzito-maturatta-piaui-mercado-internacional",
    "titulo": "Quartzito Maturatta do Piauí é lançado no mercado internacional",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 2",
-   "acao": "Foto: Eric Kilby / Wikimedia Commons"
+   "detalhe": "foto com nota 0",
+   "acao": "Foto: Nathan.cima / Wikimedia Commons"
   }
  ]
 }
