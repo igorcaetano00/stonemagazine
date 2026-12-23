@@ -1,19 +1,19 @@
 {
- "em": "2026-12-23T18:14:08.026Z",
- "materias": 60,
+ "em": "2026-12-23T19:25:46.234Z",
+ "materias": 61,
  "achados": [
   {
    "id": "perfect-stones-lanca-guia-sobre-bancadas-de-quartzo",
    "titulo": "Perfect Stones lança guia online para escolha de bancadas de quartzo",
    "tipo": "foto sem relação",
-   "detalhe": "nota 3",
+   "detalhe": "nota 1",
    "acao": ""
   },
   {
    "id": "perfect-stones-lanca-guia-sobre-bancadas-de-quartzo",
    "titulo": "Perfect Stones lança guia online para escolha de bancadas de quartzo",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 3",
+   "detalhe": "foto com nota 1",
    "acao": "Foto: Fumikas Sagisavas / Wikimedia Commons"
   },
   {
@@ -34,29 +34,29 @@
    "id": "exportacoes-de-rochas-naturais-brasileiras-crescem-em-2026",
    "titulo": "Exportações brasileiras de rochas naturais crescem 2% em 2026",
    "tipo": "foto sem relação",
-   "detalhe": "nota 2",
+   "detalhe": "nota 3",
    "acao": ""
   },
   {
    "id": "exportacoes-de-rochas-naturais-brasileiras-crescem-em-2026",
    "titulo": "Exportações brasileiras de rochas naturais crescem 2% em 2026",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 2",
-   "acao": "Foto: pixel2013 / Pixabay"
+   "detalhe": "foto com nota 3",
+   "acao": "Foto: Eric Kilby / Wikimedia Commons"
   },
   {
    "id": "quartzito-maturatta-piaui-mercado-internacional",
    "titulo": "Quartzito Maturatta do Piauí é lançado no mercado internacional",
    "tipo": "foto sem relação",
-   "detalhe": "nota 2",
+   "detalhe": "nota 0",
    "acao": ""
   },
   {
    "id": "quartzito-maturatta-piaui-mercado-internacional",
    "titulo": "Quartzito Maturatta do Piauí é lançado no mercado internacional",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 2",
-   "acao": "Foto: King of Hearts / Wikimedia Commons"
+   "detalhe": "foto com nota 0",
+   "acao": "Foto: Wolfgang-1958 / Pixabay"
   },
   {
    "id": "iupat-confirma-competicao-de-instalacao-na-tise-2027",
@@ -70,21 +70,35 @@
    "titulo": "IUPAT confirma competição de instalação de pisos na TISE 2027",
    "tipo": "imagem refeita",
    "detalhe": "foto com nota 2",
-   "acao": "Foto: jarmoluk / Pixabay"
+   "acao": "Foto: Counselling / Pixabay"
   },
   {
    "id": "construcao-de-centros-de-dados-nos-eua-avanca-para-2027",
    "titulo": "Construção de centros de dados nos EUA avança para 2027",
    "tipo": "foto sem relação",
-   "detalhe": "nota 4",
+   "detalhe": "nota 2",
    "acao": ""
   },
   {
    "id": "construcao-de-centros-de-dados-nos-eua-avanca-para-2027",
    "titulo": "Construção de centros de dados nos EUA avança para 2027",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 4",
-   "acao": "Foto: PIX1861 / Pixabay"
+   "detalhe": "foto com nota 2",
+   "acao": "Foto: Kecko from Eastern Switzerland / Wikimedia Commons"
+  },
+  {
+   "id": "fornecedores-maquinaria-ferramentas-desafios-2027",
+   "titulo": "Setor de máquinas e ferramentas aponta tendências e desafios para 2027",
+   "tipo": "foto sem relação",
+   "detalhe": "nota 2",
+   "acao": ""
+  },
+  {
+   "id": "fornecedores-maquinaria-ferramentas-desafios-2027",
+   "titulo": "Setor de máquinas e ferramentas aponta tendências e desafios para 2027",
+   "tipo": "imagem refeita",
+   "detalhe": "foto com nota 2",
+   "acao": "Foto: Reprodução / Focus Piedra - Noticias sobre piedra natural y materiales de"
   }
  ]
 }

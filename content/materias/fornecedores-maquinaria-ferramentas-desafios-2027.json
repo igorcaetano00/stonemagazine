@@ -7,8 +7,8 @@
   "img_licenca": "",
   "img_origem": "https://www.focuspiedra.com/los-directivos-de-maquinaria-herramientas-y-tratamientos-hablan-balance-2026-y-retos-de-2027/",
   "img_tipo": "fonte",
-  "img_busca": "stone bridge saw factory",
-  "img_cena": "A realistic indoor photograph of a modern industrial stone workshop showing a five-axis CNC cutting machine working on a large natural quartzite slab, with water spray on the cutting line. In the background, workers wearing safety vests and helmets operate machinery near stacks of polished stone slabs. Natural daylight mixed with industrial LED lighting illuminates the clean concrete floor.",
+  "img_busca": "stone cutting machine workshop",
+  "img_cena": "A modern five-axis CNC stone cutting machine operating in a bright, clean fabrication workshop, precision-cutting a large grey quartzite slab with water jets spraying to suppress dust. In the background, workers wearing safety vests and hard hats observe the automated process from a safe distance.",
   "criado_em": "2026-12-23T19:18:43.871Z",
   "atualizado_em": "2026-12-23T19:18:43.871Z",
   "origem": "robo",
@@ -42,5 +42,7 @@
     "Industrial automation and the pursuit of greater efficiency defined fabricator demands over the past year. Equipment such as five-axis cutting centers, dust suppression systems, and manipulator arms gained prominence due to skilled labor shortages and the need to optimize production times and heavy slab handling.",
     "For the upcoming cycle, suppliers plan to introduce innovations focused on artificial intelligence, advanced telemetry systems, and new generations of drill bits and cutting discs. The primary objective is to provide specialized technical support and help stone shops maintain competitiveness amid increasingly rigorous technical demands.",
     "These technological advancements in machinery and consumables directly impact productivity and finishing quality in stone processing facilities. Modernizing manufacturing processes and focusing on automated solutions allow the stone sector to meet demanding market standards more efficiently while improving safety and reducing operational costs."
-  ]
+  ],
+  "revisao_dup": true,
+  "img_revisada": null
 }
