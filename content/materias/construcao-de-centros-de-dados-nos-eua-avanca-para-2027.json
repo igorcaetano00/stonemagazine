@@ -3,12 +3,12 @@
   "editoria": "construcao",
   "data": "2026-12-23",
   "img": "/assets/fotos/construcao-de-centros-de-dados-nos-eua-avanca-para-2027.jpg",
-  "img_credito": "Foto: borevina / Pixabay",
+  "img_credito": "Foto: PIX1861 / Pixabay",
   "img_licenca": "Licença Pixabay",
-  "img_origem": "https://pixabay.com/photos/architect-plan-construction-3979490/",
+  "img_origem": "https://pixabay.com/photos/stone-wall-natural-stones-wall-668100/",
   "img_tipo": "banco",
-  "img_busca": "commercial data center building construction",
-  "img_cena": "Wide-angle exterior photograph of a modern commercial data center building under construction, featuring heavy steel framing, precast concrete wall panels, and large granite rainscreen exterior cladding panels being installed under clear daylight without visible brand logos or recognizable faces.",
+  "img_busca": "stone facade data center",
+  "img_cena": "A sleek modern data center building exterior featuring a durable natural stone rainscreen facade with large granite panels under a clear blue sky, illustrating heavy commercial construction materials and architectural stone cladding in a contemporary technology park.",
   "criado_em": "2026-12-23T17:20:32.990Z",
   "atualizado_em": "2026-12-23T17:20:32.990Z",
   "origem": "robo",
@@ -44,5 +44,7 @@
     "Specialized developers are also advancing massive infrastructure hubs across key corridors. AVAIO is initiating a project in Arkansas with a preliminary $6 billion investment that could expand up to $21 billion. In Virginia, CleanArc broke ground on a $3 billion, 900-megawatt campus, and Vantage Data Centers plans to deliver its first building in Stafford County by late 2027 as part of a $2 billion expansion.",
     "Developer DataBank expects its campuses in Culpeper, Virginia, and Atlanta to enter operations in the first half of 2027, backed by $2 billion in financing and contracts awarded to AECOM Tishman, Rogers-O'Brien, and Brasfield & Gorrie. In New York, Gilbane broke ground on the $74.5 million Empire AI research and education data center.",
     "The sustained growth of large-scale data center infrastructure across North America strengthens overall demand for heavy construction materials and specialized building envelopes. For natural stone exporters and commercial specifiers, these multi-building technological hubs frequently require durable exterior stone cladding, rainscreen facades, and heavy-duty interior finishes for administrative headquarters."
-  ]
+  ],
+  "revisao_dup": true,
+  "img_revisada": null
 }
