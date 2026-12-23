@@ -1,5 +1,13 @@
 [
   {
+    "em": "2026-12-23T17:57:37.386Z",
+    "manual": false,
+    "resultado": "publicado",
+    "detalhe": "Francis Gistelinck deixa cargo de CEO da Novy após uma década",
+    "id": "francis-gistelinck-deixa-cargo-ceo-novy",
+    "fontes": 399
+  },
+  {
     "em": "2026-12-23T17:21:42.681Z",
     "manual": true,
     "resultado": "publicado",
@@ -401,13 +409,5 @@
     "detalhe": "Coverings 2027 antecipa temas e palestras tecnicas em Orlando",
     "id": "coverings-2027-antecipa-programacao-de-conferencias",
     "fontes": 178
-  },
-  {
-    "em": "2026-12-17T22:46:01.338Z",
-    "manual": false,
-    "resultado": "publicado",
-    "detalhe": "Quixeramobim negocia fábrica da Bramagram na futura ZPE do Ceará",
-    "id": "quixeramobim-negocia-planta-da-bramagram-na-zpe",
-    "fontes": 177
   }
 ]
