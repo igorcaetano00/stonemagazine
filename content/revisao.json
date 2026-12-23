@@ -1,19 +1,19 @@
 {
- "em": "2026-12-23T13:26:32.359Z",
- "materias": 56,
+ "em": "2026-12-23T15:37:08.470Z",
+ "materias": 57,
  "achados": [
   {
    "id": "perfect-stones-lanca-guia-sobre-bancadas-de-quartzo",
    "titulo": "Perfect Stones lança guia online para escolha de bancadas de quartzo",
    "tipo": "foto sem relação",
-   "detalhe": "nota 2",
+   "detalhe": "nota 3",
    "acao": ""
   },
   {
    "id": "perfect-stones-lanca-guia-sobre-bancadas-de-quartzo",
    "titulo": "Perfect Stones lança guia online para escolha de bancadas de quartzo",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 2",
+   "detalhe": "foto com nota 3",
    "acao": "Foto: Fumikas Sagisavas / Wikimedia Commons"
   },
   {
@@ -42,21 +42,28 @@
    "titulo": "Exportações brasileiras de rochas naturais crescem 2% em 2026",
    "tipo": "imagem refeita",
    "detalhe": "foto com nota 2",
-   "acao": "Foto: Gordon Hatton / Wikimedia Commons"
+   "acao": "Foto: Złapane_Chwile / Pixabay"
   },
   {
    "id": "quartzito-maturatta-piaui-mercado-internacional",
    "titulo": "Quartzito Maturatta do Piauí é lançado no mercado internacional",
    "tipo": "foto sem relação",
-   "detalhe": "nota 2",
+   "detalhe": "nota 0",
    "acao": ""
   },
   {
    "id": "quartzito-maturatta-piaui-mercado-internacional",
    "titulo": "Quartzito Maturatta do Piauí é lançado no mercado internacional",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 2",
-   "acao": "Foto: Raimond Spekking / Wikimedia Commons"
+   "detalhe": "foto com nota 0",
+   "acao": "Foto: H. Zell / Wikimedia Commons"
+  },
+  {
+   "id": "premios-macael-celebram-projetos-globais-em-rochas",
+   "titulo": "Premios Macael celebram projetos globais em rochas naturais",
+   "tipo": "imagem refeita",
+   "detalhe": "matéria sem foto",
+   "acao": "Foto: Viktor_Birkus / Pixabay"
   }
  ]
 }

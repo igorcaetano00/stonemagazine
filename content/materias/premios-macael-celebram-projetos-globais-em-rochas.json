@@ -2,13 +2,13 @@
   "id": "premios-macael-celebram-projetos-globais-em-rochas",
   "editoria": "arquitetura",
   "data": "2026-12-23",
-  "img": "",
-  "img_credito": "",
-  "img_licenca": "",
-  "img_origem": "",
-  "img_tipo": "",
-  "img_busca": "travertine stone public plaza",
-  "img_cena": "A wide outdoor public walkway paved with large beige travertine stone slabs under bright daylight, featuring stone planters, modern benches, and architectural steps with clean geometric lines, without visible logos, readable text, or recognizable people.",
+  "img": "/assets/fotos/premios-macael-celebram-projetos-globais-em-rochas.jpg",
+  "img_credito": "Foto: Viktor_Birkus / Pixabay",
+  "img_licenca": "Licença Pixabay",
+  "img_origem": "https://pixabay.com/photos/balcony-beautiful-bushes-cloudy-3009152/",
+  "img_tipo": "banco",
+  "img_busca": "modern stone architecture exterior",
+  "img_cena": "A wide angle photograph of a modern luxury residence exterior featuring a combination of black granite cladding and white marble architectural elements, with manicured landscaping around the building under bright daylight. A person is seen from behind walking in the distance.",
   "criado_em": "2026-12-23T15:24:19.450Z",
   "atualizado_em": "2026-12-23T15:24:19.450Z",
   "origem": "robo",
@@ -44,5 +44,7 @@
     "Civic and restoration initiatives were also highlighted during the event. The Almería City Council received the Institution Award for modernizing 26,089 square meters of the central Paseo de Almería using local travertine across public squares and walkways, while a private library earned the Excellence Award for its bespoke structural shelving made entirely from Belim limestone.",
     "Beyond the project honors, association president Jesús Posadas addressed key operational challenges facing the industry. He called for quarrying activities to gain incentives comparable to other primary extractive sectors, while advocating for targeted measures regarding labor costs, absenteeism, and social security contributions to safeguard small and medium-sized stone enterprises.",
     "For the dimensional stone trade across Brazil and the United States, such global recognitions underline sustained demand for high-performance natural materials in prestige architecture. The consistent specification of distinctive granites and marbles in high-end North American residential projects highlights steady market avenues for international stone producers."
-  ]
+  ],
+  "revisao_dup": true,
+  "img_revisada": null
 }
