@@ -1,5 +1,18 @@
 [
   {
+    "em": "2026-12-24T21:18:24.349Z",
+    "manual": true,
+    "resultado": "nada",
+    "detalhe": "Nenhuma pauta passou no filtro de tema.",
+    "tentativas": [
+      "MISR Intercontinental for Granite & Marble Market Cap – EGX:MISR - TradingView: Fora do tema (nota 1): O texto-fonte é apenas uma página genérica de dados financeiros e cotação de mercado da empresa MISR Intercontinental for Granite & Marble na bolsa egípcia (EGX), sem novidades operacionais, comerciais ou impacto para o setor de rochas no Brasil ou nos Estados Unidos.",
+      "Net debt of CAESARSTONE LTD – OTC:CSTEQ - TradingView: A página não tem texto suficiente para produzir uma matéria (pode exigir login ou assinatura).",
+      "Enterprise value to EBITDA forward of CAESARSTONE LTD – OTC:CSTEQ - TradingView: Fora do tema (nota 1): O texto-fonte contém apenas dados genéricos de cotação e índice financeiro (EV/EBITDA) da empresa Caesarstone na plataforma TradingView, sem informações jornalísticas, fatos novos ou relevância para o setor de rochas naturais.",
+      "\"Muchas veces es por ignorancia\": Denuncian desembarco ilegal de turistas en las: Fora do tema (nota 2): O texto relata o desembarco ilegal de turistas em uma área de proteção na Patagônia chilena, sem relação com a indústria de rochas ornamentais, exportação, arquitetura ou construção."
+    ],
+    "fontes": 432
+  },
+  {
     "em": "2026-12-24T19:18:47.794Z",
     "manual": true,
     "resultado": "publicado",
@@ -405,18 +418,5 @@
       "Every Saturday, we invite our readers to have a look into our archive. See the R: The operation was aborted due to timeout"
     ],
     "fontes": 457
-  },
-  {
-    "em": "2026-12-19T15:59:22.051Z",
-    "manual": false,
-    "resultado": "nada",
-    "detalhe": "Nenhuma pauta passou no filtro de tema.",
-    "tentativas": [
-      "California bans popular countertop material after spike in deadly lung disease -: Repetida: já publicamos \"Pedra artificial: Califórnia proíbe fabricação com sílica acima de 1%\"",
-      "Live Caesarstone Ltd. (CSTE) Technical Analysis - Traders Union: A página respondeu com erro 403. Ela pode bloquear leitura automática.",
-      "California's Engineered Stone Silica Ban Puts Manufacturers On Alert For Fresh L: Repetida: já publicamos \"Pedra artificial: Califórnia proíbe fabricação com sílica acima de 1%\"",
-      "Sen. Jeanne Shaheen: From a grateful Granite Stater, thank you - New Hampshire U: A página respondeu com erro 403. Ela pode bloquear leitura automática."
-    ],
-    "fontes": 456
   }
 ]
