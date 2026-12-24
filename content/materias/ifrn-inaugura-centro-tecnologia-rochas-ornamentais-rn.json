@@ -3,12 +3,12 @@
   "editoria": "tecnologia",
   "data": "2026-12-24",
   "img": "/assets/fotos/ifrn-inaugura-centro-tecnologia-rochas-ornamentais-rn.jpg",
-  "img_credito": "Foto: DarkoStojanovic / Pixabay",
+  "img_credito": "Foto: vjgalaxy / Pixabay",
   "img_licenca": "Licença Pixabay",
-  "img_origem": "https://pixabay.com/photos/laboratory-test-tubes-563423/",
+  "img_origem": "https://pixabay.com/photos/quartz-stone-quartz-ore-gemstone-8068478/",
   "img_tipo": "banco",
-  "img_busca": "stone testing laboratory equipment",
-  "img_cena": "A quality control laboratory technician in industrial safety gear viewed from behind, testing a polished slab of natural quartzite in a hydraulic compression testing machine, surrounded by sample rock cores and scientific measurement equipment on clean steel workbenches in a bright, modern materials testing facility.",
+  "img_busca": "geological laboratory stone testing",
+  "img_cena": "A modern geological laboratory in a Brazilian institute, featuring advanced testing equipment for natural stone. A technician wearing safety glasses is placing a core sample of granite into a mechanical strength testing machine. The setting includes polished stone slabs and technical instruments on stainless steel lab benches.",
   "criado_em": "2026-12-24T19:18:36.263Z",
   "atualizado_em": "2026-12-24T19:18:36.263Z",
   "origem": "robo",
@@ -44,5 +44,7 @@
     "Conceived by mining engineer Carolina, coordinator of the campus Mineral Museum, the initiative received backing from institutional foundations and private enterprise, including Aspen Mineração. The center pays tribute to researcher Vanildo Almeida Mendes, a geologist from the national survey who dedicated his career to advancing Brazilian mineral resources.",
     "Beyond standard laboratory testing, the center plans to expand into mineral exploration and geoprocessing to map operational quarries and evaluate geological deposits across Rio Grande do Norte. The technological hub has also drawn interest from stone producers in neighboring states, such as Ceará, seeking local testing capabilities.",
     "For the Brazilian natural stone industry, establishing accredited testing facilities outside the traditional southeastern production hub significantly lowers certification and logistics costs. Accessible technical reports and standardized testing will help speed up the specification and export qualification of regional granites and marbles for international markets."
-  ]
+  ],
+  "revisao_dup": true,
+  "img_revisada": null
 }
