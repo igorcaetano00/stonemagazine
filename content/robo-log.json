@@ -1,5 +1,18 @@
 [
   {
+    "em": "2026-12-24T11:23:30.463Z",
+    "manual": true,
+    "resultado": "nada",
+    "detalhe": "Nenhuma pauta passou no filtro de tema.",
+    "tentativas": [
+      "Discussing ways to develop granite & marble industry - وكالة سبأ: A página respondeu com erro 403. Ela pode bloquear leitura automática.",
+      "Porto do Namibe dinamiza exportação de ferro e rochas - Jornal de Angola: A página não tem texto suficiente para produzir uma matéria (pode exigir login ou assinatura).",
+      "Long term debt to total assets ratio of CAESARSTONE LTD – OTC:CSTEQ - TradingVie: A página não tem texto suficiente para produzir uma matéria (pode exigir login ou assinatura).",
+      "Schmidt Groupe afronta el 2027 con el objetivo firme de llegar a los 100 puntos : Fora do tema (nota 5): A notícia trata da expansão de uma rede francesa de lojas de móveis planejados na Espanha, sem menção direta a rochas naturais ou marmorarias, tangenciando o setor apenas pelo canal de venda de cozinhas e bancadas."
+    ],
+    "fontes": 439
+  },
+  {
     "em": "2026-12-23T23:45:40.395Z",
     "manual": false,
     "resultado": "limite",
@@ -395,13 +408,5 @@
     "detalhe": "Resíduos de rochas naturais ganham espaço no design global",
     "id": "residuos-de-rochas-naturais-ganham-espaco-na-arte-e-no-design",
     "fontes": 454
-  },
-  {
-    "em": "2026-12-18T21:20:11.061Z",
-    "manual": true,
-    "resultado": "publicado",
-    "detalhe": "Stakeholder Gold acelera produção e vendas de quartzito no Brasil",
-    "id": "stakeholder-gold-avanca-producao-quartzito-brasil",
-    "fontes": 412
   }
 ]
