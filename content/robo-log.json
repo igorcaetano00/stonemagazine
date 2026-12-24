@@ -1,5 +1,13 @@
 [
   {
+    "em": "2026-12-24T23:18:48.334Z",
+    "manual": true,
+    "resultado": "publicado",
+    "detalhe": "Akemi lança Akepur 333 Fixing Bond para montagem rápida em rochas",
+    "id": "akemi-lanca-novo-adesivo-de-montagem-rapida-para-pedras",
+    "fontes": 141
+  },
+  {
     "em": "2026-12-24T21:18:24.349Z",
     "manual": true,
     "resultado": "nada",
@@ -405,18 +413,5 @@
       "California Bans Engineered Stone - Qualified Remodeler: fetch failed"
     ],
     "fontes": 463
-  },
-  {
-    "em": "2026-12-19T17:18:47.823Z",
-    "manual": true,
-    "resultado": "nada",
-    "detalhe": "Nenhuma pauta passou no filtro de tema.",
-    "tentativas": [
-      "Caesarstone Ltd. Stock Price Today | CSTE Live Chart & News - Traders Union: A página respondeu com erro 403. Ela pode bloquear leitura automática.",
-      "Caesarstone Files for Chapter 11, Eyes Sale, What Outdoor Kitchen Dealers & Buil: Repetida: já publicamos \"Caesarstone entra em Chapter 11 nos EUA por ações de silicose\"",
-      "California’s Engineered Stone Ban: What It Means for Silica Litigation Defense -: Repetida: já publicamos \"Pedra artificial: Califórnia proíbe fabricação com sílica acima de 1%\"",
-      "Every Saturday, we invite our readers to have a look into our archive. See the R: The operation was aborted due to timeout"
-    ],
-    "fontes": 457
   }
 ]
