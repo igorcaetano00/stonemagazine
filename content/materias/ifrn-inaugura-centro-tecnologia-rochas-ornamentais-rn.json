@@ -1,0 +1,48 @@
+{
+  "id": "ifrn-inaugura-centro-tecnologia-rochas-ornamentais-rn",
+  "editoria": "tecnologia",
+  "data": "2026-12-24",
+  "img": "/assets/fotos/ifrn-inaugura-centro-tecnologia-rochas-ornamentais-rn.jpg",
+  "img_credito": "Foto: DarkoStojanovic / Pixabay",
+  "img_licenca": "Licença Pixabay",
+  "img_origem": "https://pixabay.com/photos/laboratory-test-tubes-563423/",
+  "img_tipo": "banco",
+  "img_busca": "stone testing laboratory equipment",
+  "img_cena": "A quality control laboratory technician in industrial safety gear viewed from behind, testing a polished slab of natural quartzite in a hydraulic compression testing machine, surrounded by sample rock cores and scientific measurement equipment on clean steel workbenches in a bright, modern materials testing facility.",
+  "criado_em": "2026-12-24T19:18:36.263Z",
+  "atualizado_em": "2026-12-24T19:18:36.263Z",
+  "origem": "robo",
+  "tipo": "curadoria",
+  "ia": true,
+  "fonte": {
+    "nome": "portal.ifrn.edu.br",
+    "url": "https://portal.ifrn.edu.br/campus/natalcentral/noticias/entre-rochas-e-sonhos-cnat-inaugura-centro-de-tecnologia-em-rochas-ornamentais/",
+    "titulo": "Entre rochas e sonhos, CNAT inaugura Centro de Tecnologia em Rochas Ornamentais",
+    "publicado": null
+  },
+  "palavras_chave": [
+    "rochas ornamentais",
+    "tecnologia mineral",
+    "ensaios tecnológicos",
+    "IFRN",
+    "caracterização de rochas"
+  ],
+  "title_pt": "Rochas ornamentais: IFRN inaugura centro de tecnologia no RN",
+  "title_en": "IFRN Inaugurates Natural Stone Technology Center in Northeast Brazil",
+  "excerpt_pt": "IFRN inaugura o Centro de Tecnologia em Rochas Ornamentais em Natal para realizar ensaios técnicos, mapear jazidas e apoiar o setor mineral do Nordeste.",
+  "excerpt_en": "IFRN opens the Ornamental Stone Technology Center in Natal to conduct technical testing, quarry mapping, and support the mineral sector in Northeast Brazil.",
+  "body_pt": [
+    "O Campus Natal-Central do Instituto Federal do Rio Grande do Norte inaugurou o Centro de Tecnologia em Rochas Ornamentais Geólogo Vanildo Almeida Mendes. A nova estrutura laboratorial foi projetada para atender às demandas de caracterização técnica, formação profissional e pesquisa no estado, suprindo uma carência histórica da cadeia produtiva mineral potiguar.",
+    "Fruto de articulação com o Serviço Geológico do Brasil, o centro conta com equipamentos capazes de executar ensaios essenciais de caracterização física e mecânica. A unidade está apta a avaliar densidade, porosidade, permeabilidade, resistência ao impacto, alterabilidade, compressão uniaxial e flexão em três e quatro apoios, além de testes de gelo e degelo. A futura aquisição de maquinário para ensaios de atrito completará os parâmetros exigidos pela Agência Nacional de Mineração.",
+    "Idealizado pela engenheira de minas Carolina, coordenadora do Museu de Minérios da instituição, o projeto contou com o suporte da Fundação de Apoio à Educação e ao Desenvolvimento Tecnológico do RN e cooperação com a iniciativa privada, incluindo a empresa Aspen Mineração. O espaço homenageia o pesquisador Vanildo Almeida Mendes, geólogo do SGB que dedicou sua trajetória ao setor mineral brasileiro.",
+    "Além dos serviços laboratoriais imediatos, o CTRO planeja avançar em pesquisas de prospecção e geoprocessamento para mapear pedreiras ativas e identificar novas jazidas no Rio Grande do Norte. A iniciativa já atrai o interesse de mineradoras de outros estados da região, como o Ceará, que buscam suporte técnico qualificado.",
+    "Para o mercado brasileiro de rochas ornamentais, a consolidação de laboratórios especializados fora do eixo tradicional do Sudeste reduz custos logísticos de certificação de materiais. A oferta regional de laudos técnicos e ensaios normatizados acelera a inserção de novos granitos e mármores nordestinos nos mercados nacional e internacional."
+  ],
+  "body_en": [
+    "The Natal-Central Campus of the Federal Institute of Rio Grande do Norte inaugurated the Geologist Vanildo Almeida Mendes Ornamental Stone Technology Center. The new laboratory facility was designed to meet the demands of technical characterization, professional training, and scientific research, addressing a long-standing infrastructure gap in the local stone sector.",
+    "Established through a partnership with the Geological Survey of Brazil, the center is equipped to carry out essential physical and mechanical rock testing. The facility can analyze density, porosity, permeability, impact resistance, weatherability, uniaxial compressive strength, and flexural strength under three- and four-point loading, as well as freeze-thaw cycles. Future acquisition of abrasion testing machinery will complete the regulatory suite required by Brazil's National Mining Agency.",
+    "Conceived by mining engineer Carolina, coordinator of the campus Mineral Museum, the initiative received backing from institutional foundations and private enterprise, including Aspen Mineração. The center pays tribute to researcher Vanildo Almeida Mendes, a geologist from the national survey who dedicated his career to advancing Brazilian mineral resources.",
+    "Beyond standard laboratory testing, the center plans to expand into mineral exploration and geoprocessing to map operational quarries and evaluate geological deposits across Rio Grande do Norte. The technological hub has also drawn interest from stone producers in neighboring states, such as Ceará, seeking local testing capabilities.",
+    "For the Brazilian natural stone industry, establishing accredited testing facilities outside the traditional southeastern production hub significantly lowers certification and logistics costs. Accessible technical reports and standardized testing will help speed up the specification and export qualification of regional granites and marbles for international markets."
+  ]
+}

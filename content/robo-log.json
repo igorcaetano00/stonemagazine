@@ -1,5 +1,13 @@
 [
   {
+    "em": "2026-12-24T19:18:47.794Z",
+    "manual": true,
+    "resultado": "publicado",
+    "detalhe": "Rochas ornamentais: IFRN inaugura centro de tecnologia no RN",
+    "id": "ifrn-inaugura-centro-tecnologia-rochas-ornamentais-rn",
+    "fontes": 445
+  },
+  {
     "em": "2026-12-24T17:51:54.166Z",
     "manual": false,
     "resultado": "nada",
@@ -410,13 +418,5 @@
       "Sen. Jeanne Shaheen: From a grateful Granite Stater, thank you - New Hampshire U: A página respondeu com erro 403. Ela pode bloquear leitura automática."
     ],
     "fontes": 456
-  },
-  {
-    "em": "2026-12-19T15:18:32.110Z",
-    "manual": true,
-    "resultado": "publicado",
-    "detalhe": "Centro de congressos revestido de calcário é inaugurado em Nîmes",
-    "id": "centro-de-congressos-em-nimes-revestido-de-calcario-por-3xn",
-    "fontes": 452
   }
 ]
