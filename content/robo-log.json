@@ -1,5 +1,13 @@
 [
   {
+    "em": "2026-12-24T15:32:24.095Z",
+    "manual": true,
+    "resultado": "publicado",
+    "detalhe": "Escultura em rocha: Instituto Jorge Schröder abre edital para 2027",
+    "id": "escultura-em-rocha-instituto-jorge-schroder-edital-2027",
+    "fontes": 442
+  },
+  {
     "em": "2026-12-24T13:27:54.302Z",
     "manual": true,
     "resultado": "nada",
@@ -405,13 +413,5 @@
     "detalhe": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
     "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
     "fontes": 450
-  },
-  {
-    "em": "2026-12-19T00:39:32.707Z",
-    "manual": false,
-    "resultado": "publicado",
-    "detalhe": "Arenito reveste fachada de novo complexo residencial na Alemanha",
-    "id": "arenisca-fachada-complejo-residencial-alemania",
-    "fontes": 462
   }
 ]
