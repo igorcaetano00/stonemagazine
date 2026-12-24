@@ -1,5 +1,18 @@
 [
   {
+    "em": "2026-12-24T17:51:54.166Z",
+    "manual": false,
+    "resultado": "nada",
+    "detalhe": "Nenhuma pauta passou no filtro de tema.",
+    "tentativas": [
+      "Compania Levantina de Edificacion y Obras Publicas, S.A. Market Cap – BME:CLEO -: Texto em português veio sem acentuação; matéria descartada para nova tentativa.",
+      "Debt to equity ratio of CAESARSTONE LTD – OTC:CSTEQ - TradingView: A página não tem texto suficiente para produzir uma matéria (pode exigir login ou assinatura).",
+      "Total liabilities of CAESARSTONE LTD – OTC:CSTEQ - TradingView: A página não tem texto suficiente para produzir uma matéria (pode exigir login ou assinatura).",
+      "Net current asset value per share of CAESARSTONE LTD – OTC:CSTEQ - TradingView: Fora do tema (nota 2): O texto-fonte consiste apenas em cabeçalhos de métricas da plataforma TradingView sobre a Caesarstone no mercado de balcão (OTC), sem dados numéricos, análises ou acontecimentos noticiosos."
+    ],
+    "fontes": 437
+  },
+  {
     "em": "2026-12-24T17:19:23.512Z",
     "manual": true,
     "resultado": "publicado",
@@ -405,13 +418,5 @@
     "detalhe": "Centro de congressos revestido de calcário é inaugurado em Nîmes",
     "id": "centro-de-congressos-em-nimes-revestido-de-calcario-por-3xn",
     "fontes": 452
-  },
-  {
-    "em": "2026-12-19T13:21:41.195Z",
-    "manual": true,
-    "resultado": "publicado",
-    "detalhe": "Caesarstone entra em Chapter 11 nos EUA por ações de silicose",
-    "id": "caesarstone-entra-em-chapter-11-nos-eua-por-acoes-de-silicose",
-    "fontes": 457
   }
 ]
