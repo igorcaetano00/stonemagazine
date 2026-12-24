@@ -1,5 +1,13 @@
 [
   {
+    "em": "2026-12-24T17:19:23.512Z",
+    "manual": true,
+    "resultado": "publicado",
+    "detalhe": "Quartzito valoriza imóveis nos Estados Unidos em até 5,3%",
+    "id": "quartzito-valoriza-imoveis-eua-zillow",
+    "fontes": 433
+  },
+  {
     "em": "2026-12-24T15:32:24.095Z",
     "manual": true,
     "resultado": "publicado",
@@ -405,13 +413,5 @@
     "detalhe": "Caesarstone entra em Chapter 11 nos EUA por ações de silicose",
     "id": "caesarstone-entra-em-chapter-11-nos-eua-por-acoes-de-silicose",
     "fontes": 457
-  },
-  {
-    "em": "2026-12-19T11:28:23.489Z",
-    "manual": true,
-    "resultado": "publicado",
-    "detalhe": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
-    "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
-    "fontes": 450
   }
 ]
