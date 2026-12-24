@@ -1,5 +1,18 @@
 [
   {
+    "em": "2026-12-24T23:32:57.018Z",
+    "manual": false,
+    "resultado": "nada",
+    "detalhe": "Nenhuma pauta passou no filtro de tema.",
+    "tentativas": [
+      "Daniel Voshart transforms marble busts of Roman emperors into photorealistic dig: Fora do tema (nota 2): A notícia aborda um projeto artístico e digital de recriação de rostos de imperadores romanos a partir de bustos de mármore, sem impacto direto sobre o mercado de rochas naturais, construção civil, arquitetura contemporânea ou exportações.",
+      "Operating cash flow per share of CAESARSTONE LTD – OTC:CSTEQ - TradingView: A página não tem texto suficiente para produzir uma matéria (pode exigir login ou assinatura).",
+      "Diluted earnings per share (diluted EPS) of CAESARSTONE LTD – OTC:CSTEQ - Tradin: Fora do tema (nota 1): O texto-fonte contém apenas metadados de uma página financeira genérica sem trazer notícias, fatos econômicos concretos ou dados de desempenho da Caesarstone.",
+      "Free cash flow of CAESARSTONE LTD – OTC:CSTEQ - TradingView: A página não tem texto suficiente para produzir uma matéria (pode exigir login ou assinatura)."
+    ],
+    "fontes": 424
+  },
+  {
     "em": "2026-12-24T23:18:48.334Z",
     "manual": true,
     "resultado": "publicado",
@@ -400,18 +413,5 @@
       "Why Caesarstone (NASDAQ:CSTE) Is Sinking Pre-Market as Shares Slump to Cents - k: A página respondeu com erro 403. Ela pode bloquear leitura automática."
     ],
     "fontes": 454
-  },
-  {
-    "em": "2026-12-19T19:18:25.038Z",
-    "manual": true,
-    "resultado": "nada",
-    "detalhe": "Nenhuma pauta passou no filtro de tema.",
-    "tentativas": [
-      "Caesarstone files for bankruptcy - Business of Home: Repetida: já publicamos \"Caesarstone entra em Chapter 11 nos EUA por ações de silicose\"",
-      "What Caesarstone's bankruptcy means for silicosis claims - Daily Journal: A página respondeu com erro 403. Ela pode bloquear leitura automática.",
-      "California adopts ban on engineered quartz countertop production - KTLA: A página respondeu com erro 403. Ela pode bloquear leitura automática.",
-      "California Bans Engineered Stone - Qualified Remodeler: fetch failed"
-    ],
-    "fontes": 463
   }
 ]
