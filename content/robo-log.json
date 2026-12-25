@@ -1,5 +1,18 @@
 [
   {
+    "em": "2026-12-25T13:36:37.134Z",
+    "manual": true,
+    "resultado": "nada",
+    "detalhe": "Nenhuma pauta passou no filtro de tema.",
+    "tentativas": [
+      "From Italian marble to Kota stone: How home interiors changed in 2026: Fora do tema (nota 1): O texto-fonte contém apenas metadados e avisos sobre a seção de comentários do site, sem o conteúdo jornalístico da matéria.",
+      "CSTEQ: Caesarstone - Cash Flow Statements - Zacks Investment Research: Fora do tema (nota 0): O texto-fonte consiste apenas em uma mensagem de bloqueio anti-bot (Cloudflare/captura de acesso) do site Zacks, sem qualquer conteúdo factual, notícia ou relação com o setor de rochas ornamentais, arquitetura ou construção.",
+      "CSTEQ: Caesarstone - Brokerage Recommendations Chart - Zacks Investment Research: Fora do tema (nota 0): O texto-fonte consiste exclusivamente em uma mensagem de bloqueio de segurança contra bots, sem qualquer conteúdo ou dado jornalístico sobre o setor de rochas naturais ou construção.",
+      "Granite Geek: Can you be a world-class athlete with a belly like a bowl full of : Fora do tema (nota 1): O artigo aborda cálculos matemáticos e físicos humorísticos sobre o Papai Noel publicados na coluna 'Granite Geek', da imprensa de New Hampshire. O termo 'Granite' refere-se apenas ao apelido do estado norte-americano, sem qualquer relação com rochas naturais, arquitetura ou construção civil."
+    ],
+    "fontes": 400
+  },
+  {
     "em": "2026-12-25T11:37:29.267Z",
     "manual": true,
     "resultado": "nada",
@@ -405,13 +418,5 @@
     "detalhe": "Granito Silver Grey Bohus entra no catálogo internacional de pedras",
     "id": "granito-silver-grey-bohus-suecia",
     "fontes": 459
-  },
-  {
-    "em": "2026-12-19T21:18:29.982Z",
-    "manual": true,
-    "resultado": "publicado",
-    "detalhe": "Resíduos de mármore transformam área de Manghopir em deserto branco",
-    "id": "residuos-de-marmore-geram-alerta-ambiental-em-manghopir",
-    "fontes": 456
   }
 ]
