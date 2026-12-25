@@ -1,20 +1,20 @@
 {
- "em": "2026-12-25T19:22:46.105Z",
- "materias": 66,
+ "em": "2026-12-25T21:24:00.950Z",
+ "materias": 67,
  "achados": [
   {
    "id": "perfect-stones-lanca-guia-sobre-bancadas-de-quartzo",
    "titulo": "Perfect Stones lança guia online para escolha de bancadas de quartzo",
    "tipo": "foto sem relação",
-   "detalhe": "nota 1",
+   "detalhe": "nota 2",
    "acao": ""
   },
   {
    "id": "perfect-stones-lanca-guia-sobre-bancadas-de-quartzo",
    "titulo": "Perfect Stones lança guia online para escolha de bancadas de quartzo",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 1",
-   "acao": "Foto: Fumikas Sagisavas / Wikimedia Commons"
+   "detalhe": "foto com nota 2",
+   "acao": "Foto: Eurico Zimbres / Wikimedia Commons"
   },
   {
    "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
@@ -28,35 +28,35 @@
    "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
    "tipo": "imagem refeita",
    "detalhe": "foto com nota 2",
-   "acao": "Foto: U.S. Fish and Wildlife Service Southeast Region / Wikimedia Commons"
+   "acao": "Foto: Shagil Muzhappilangad / Wikimedia Commons"
   },
   {
    "id": "quartzito-maturatta-piaui-mercado-internacional",
    "titulo": "Quartzito Maturatta do Piauí é lançado no mercado internacional",
    "tipo": "foto sem relação",
-   "detalhe": "nota 2",
+   "detalhe": "nota 0",
    "acao": ""
   },
   {
    "id": "quartzito-maturatta-piaui-mercado-internacional",
    "titulo": "Quartzito Maturatta do Piauí é lançado no mercado internacional",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 2",
-   "acao": "Foto: King of Hearts / Wikimedia Commons"
+   "detalhe": "foto com nota 0",
+   "acao": "Foto: Rodhullandemu / Wikimedia Commons"
   },
   {
    "id": "iupat-confirma-competicao-de-instalacao-na-tise-2027",
    "titulo": "IUPAT confirma competição de instalação de pisos na TISE 2027",
    "tipo": "foto sem relação",
-   "detalhe": "nota 2",
+   "detalhe": "nota 0",
    "acao": ""
   },
   {
    "id": "iupat-confirma-competicao-de-instalacao-na-tise-2027",
    "titulo": "IUPAT confirma competição de instalação de pisos na TISE 2027",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 2",
-   "acao": "Foto: Flimfix / Wikimedia Commons"
+   "detalhe": "foto com nota 0",
+   "acao": "Foto: Brian Stansberry / Wikimedia Commons"
   },
   {
    "id": "ifrn-inaugura-centro-tecnologia-rochas-ornamentais-rn",
@@ -70,7 +70,7 @@
    "titulo": "Rochas ornamentais: IFRN inaugura centro de tecnologia no RN",
    "tipo": "imagem refeita",
    "detalhe": "foto com nota 2",
-   "acao": "Foto: Tama66 / Pixabay"
+   "acao": "Foto: PublicDomainPictures / Pixabay"
   }
  ]
 }
