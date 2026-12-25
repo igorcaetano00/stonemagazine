@@ -1,5 +1,18 @@
 [
   {
+    "em": "2026-12-25T11:37:29.267Z",
+    "manual": true,
+    "resultado": "nada",
+    "detalhe": "Nenhuma pauta passou no filtro de tema.",
+    "tentativas": [
+      "What is the current Price Target and Forecast for Caesarstone (CSTEQ) - Zacks In: Fora do tema (nota 0): O texto-fonte consiste exclusivamente em uma mensagem de bloqueio automatizado e verificação anti-robô de navegador (erro/aviso técnico), sem nenhuma informação sobre o setor de rochas, construção ou mercado.",
+      "CSTEQ: Caesarstone - Income Statment - Zacks Investment Research: Fora do tema (nota 0): O texto-fonte consiste apenas em uma mensagem técnica de bloqueio de bot e verificação de navegador do site Zacks, sem qualquer informação jornalística ou relação com o setor de rochas ornamentais.",
+      "What date does Caesarstone's (CSTEQ) report Earnings - Earnings Calendar & Annou: Fora do tema (nota 0): O texto-fonte é apenas uma mensagem automatizada de bloqueio por detecção de bot do site de origem, não contendo qualquer conteúdo noticioso ou relevância para o setor de rochas ornamentais e construção civil.",
+      "CSTEQ: Caesarstone - Price & Consenus Chart - Zacks Investment Research: Fora do tema (nota 0): O texto-fonte consiste exclusivamente em um aviso de verificação de navegador e bloqueio anti-bot, sem nenhuma informação, dado factual ou conteúdo setorial sobre rochas naturais, construção ou mercado."
+    ],
+    "fontes": 427
+  },
+  {
     "em": "2026-12-24T23:32:57.018Z",
     "manual": false,
     "resultado": "nada",
@@ -400,18 +413,5 @@
     "detalhe": "Resíduos de mármore transformam área de Manghopir em deserto branco",
     "id": "residuos-de-marmore-geram-alerta-ambiental-em-manghopir",
     "fontes": 456
-  },
-  {
-    "em": "2026-12-19T20:22:16.239Z",
-    "manual": false,
-    "resultado": "nada",
-    "detalhe": "Nenhuma pauta passou no filtro de tema.",
-    "tentativas": [
-      "Así es la casa de Luis Fonsi en Miami: jardín tropical, cocina de mármol negro y: Fora do tema (nota 3): O texto original e uma reportagem de celebridades focada na residencia particular de Luis Fonsi, citando mármore claro e escuro de maneira superficial e decorativa, sem informacoes tecnicas, comerciais ou analises mercadologicas relevantes para a cadeia produtiva de rochas ornamentais.",
-      "Stakeholder Gold (TSXV:SRC) Receives Advance for Taj Mahal Quartzite - Kalkine M: Repetida: já publicamos \"Stakeholder Gold acelera produção e vendas de quartzito no Brasil\"",
-      "José María Muscari renovó su departamento: mármol de Carrara, iluminación LED y : Resposta da IA com corpo (body_pt) incompleto.",
-      "Why Caesarstone (NASDAQ:CSTE) Is Sinking Pre-Market as Shares Slump to Cents - k: A página respondeu com erro 403. Ela pode bloquear leitura automática."
-    ],
-    "fontes": 454
   }
 ]
