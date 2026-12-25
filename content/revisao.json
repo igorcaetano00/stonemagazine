@@ -1,6 +1,6 @@
 {
- "em": "2026-12-25T23:23:42.048Z",
- "materias": 68,
+ "em": "2026-12-25T23:33:53.519Z",
+ "materias": 69,
  "achados": [
   {
    "id": "perfect-stones-lanca-guia-sobre-bancadas-de-quartzo",
@@ -28,7 +28,7 @@
    "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
    "tipo": "imagem refeita",
    "detalhe": "foto com nota 2",
-   "acao": "Foto: Shagil Muzhappilangad / Wikimedia Commons"
+   "acao": "Foto: Brian Stansberry / Wikimedia Commons"
   },
   {
    "id": "quartzito-maturatta-piaui-mercado-internacional",
@@ -42,49 +42,49 @@
    "titulo": "Quartzito Maturatta do Piauí é lançado no mercado internacional",
    "tipo": "imagem refeita",
    "detalhe": "foto com nota 0",
-   "acao": "Foto: Downtowngal / Wikimedia Commons"
+   "acao": "Foto: Eric Kilby / Wikimedia Commons"
   },
   {
    "id": "iupat-confirma-competicao-de-instalacao-na-tise-2027",
    "titulo": "IUPAT confirma competição de instalação de pisos na TISE 2027",
    "tipo": "foto sem relação",
-   "detalhe": "nota 0",
+   "detalhe": "nota 2",
    "acao": ""
   },
   {
    "id": "iupat-confirma-competicao-de-instalacao-na-tise-2027",
    "titulo": "IUPAT confirma competição de instalação de pisos na TISE 2027",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 0",
+   "detalhe": "foto com nota 2",
+   "acao": "Foto: Flimfix / Wikimedia Commons"
+  },
+  {
+   "id": "ifrn-inaugura-centro-tecnologia-rochas-ornamentais-rn",
+   "titulo": "Rochas ornamentais: IFRN inaugura centro de tecnologia no RN",
+   "tipo": "foto repetida",
+   "detalhe": "mesma foto de \"Quartzo artificial enfrenta avanço de proibições nos Estados Unidos\"",
+   "acao": ""
+  },
+  {
+   "id": "ifrn-inaugura-centro-tecnologia-rochas-ornamentais-rn",
+   "titulo": "Rochas ornamentais: IFRN inaugura centro de tecnologia no RN",
+   "tipo": "imagem refeita",
+   "detalhe": "foto repetida",
    "acao": "Foto: Flimfix / Wikimedia Commons"
   },
   {
    "id": "ifrn-inaugura-centro-tecnologia-rochas-ornamentais-rn",
    "titulo": "Rochas ornamentais: IFRN inaugura centro de tecnologia no RN",
    "tipo": "foto sem relação",
-   "detalhe": "nota 2",
+   "detalhe": "nota 0",
    "acao": ""
   },
   {
    "id": "ifrn-inaugura-centro-tecnologia-rochas-ornamentais-rn",
    "titulo": "Rochas ornamentais: IFRN inaugura centro de tecnologia no RN",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 2",
+   "detalhe": "foto com nota 0",
    "acao": "Foto: ByZibo / Wikimedia Commons"
-  },
-  {
-   "id": "granite-construction-crescimento-mercado-eua",
-   "titulo": "Granite Construction registra alta e projeta forte expansão até 2029",
-   "tipo": "foto sem relação",
-   "detalhe": "nota 2",
-   "acao": ""
-  },
-  {
-   "id": "granite-construction-crescimento-mercado-eua",
-   "titulo": "Granite Construction registra alta e projeta forte expansão até 2029",
-   "tipo": "imagem refeita",
-   "detalhe": "foto com nota 2",
-   "acao": "Foto: bridgesward / Pixabay"
   }
  ]
 }
