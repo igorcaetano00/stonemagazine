@@ -1,5 +1,18 @@
 [
   {
+    "em": "2026-12-25T19:18:23.616Z",
+    "manual": true,
+    "resultado": "nada",
+    "detalhe": "Nenhuma pauta passou no filtro de tema.",
+    "tentativas": [
+      "IFRN inaugura centro de tecnologia para testar a qualidade de rochas ornamentais: Texto em português veio sem acentuação; matéria descartada para nova tentativa.",
+      "California bans the manufacturing of quartz countertops—here are the best altern: A página não tem texto suficiente para produzir uma matéria (pode exigir login ou assinatura).",
+      "Egipto halla un sarcófago de granito rosa atribuido a la gran esposa del faraón : A página não tem texto suficiente para produzir uma matéria (pode exigir login ou assinatura).",
+      "Incautan 100 kilos de marihuana premium que venían de EE.UU. ocultos en una mesa: A página não tem texto suficiente para produzir uma matéria (pode exigir login ou assinatura)."
+    ],
+    "fontes": 409
+  },
+  {
     "em": "2026-12-25T17:50:00.694Z",
     "manual": false,
     "resultado": "nada",
@@ -422,13 +435,5 @@
     "detalhe": "Rochas naturais: Grupo Brasigran reforça exportação de chapas aos EUA",
     "id": "rochas-naturais-grupo-brasigran-reforca-exportacao-de-chapas-aos-eua",
     "fontes": 459
-  },
-  {
-    "em": "2026-12-20T13:20:38.466Z",
-    "manual": true,
-    "resultado": "publicado",
-    "detalhe": "Mármore de Carrara: debate sobre concessões divide setor na Toscana",
-    "id": "marmore-carrara-debate-concessoes-toscana",
-    "fontes": 452
   }
 ]
