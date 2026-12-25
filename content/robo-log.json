@@ -1,5 +1,13 @@
 [
   {
+    "em": "2026-12-25T17:19:49.122Z",
+    "manual": true,
+    "resultado": "publicado",
+    "detalhe": "Quartzito ganha destaque como alternativa sustentável ao sal de calçada",
+    "id": "quartzito-como-alternativa-ao-sal-de-calcada-nos-eua",
+    "fontes": 411
+  },
+  {
     "em": "2026-12-25T15:18:29.792Z",
     "manual": true,
     "resultado": "nada",
@@ -417,11 +425,5 @@
     "detalhe": "Mármore de Alicante enfrenta gargalo industrial na transformação",
     "id": "marmore-de-alicante-enfrenta-gargalo-industrial-na-transformacao",
     "fontes": 435
-  },
-  {
-    "em": "2026-12-19T23:54:57.583Z",
-    "manual": false,
-    "resultado": "limite",
-    "detalhe": "Limite diário de 5 matérias atingido."
   }
 ]
