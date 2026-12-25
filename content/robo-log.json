@@ -1,5 +1,13 @@
 [
   {
+    "em": "2026-12-25T23:18:35.419Z",
+    "manual": true,
+    "resultado": "publicado",
+    "detalhe": "Granite Construction registra alta e projeta forte expansão até 2029",
+    "id": "granite-construction-crescimento-mercado-eua",
+    "fontes": 393
+  },
+  {
     "em": "2026-12-25T21:19:48.889Z",
     "manual": true,
     "resultado": "publicado",
@@ -422,18 +430,5 @@
     "detalhe": "Mercado americano aponta rejeição a bancadas antigas e busca pedra natural",
     "id": "preferencias-compradores-eua-bancadas-cozinha-pedras-naturais",
     "fontes": 454
-  },
-  {
-    "em": "2026-12-20T16:13:16.869Z",
-    "manual": false,
-    "resultado": "nada",
-    "detalhe": "Nenhuma pauta passou no filtro de tema.",
-    "tentativas": [
-      "Priscila “Pri” Cosentino, Founder of Fern Prosperity, Outlines The 2027 Retireme: Fora do tema (nota 1): O texto-fonte aborda exclusivamente estratégias de planejamento financeiro pessoal e aposentadoria nos Estados Unidos, sem nenhuma relação com o setor de rochas naturais, arquitetura, construção civil ou mercado imobiliário.",
-      "Caesarstone Ltd. (CSTE) Earnings Date, Reports and Estimates - Traders Union: A página respondeu com erro 403. Ela pode bloquear leitura automática.",
-      "Granite Real Estate Investment Trust (GRT-UN.TO) Stock Price, News, Quote & Hist: fetch failed",
-      "California Votes to Ban Quartz Countertop Production Over Deadly Lung Disease - : Resposta da IA com corpo (body_pt) incompleto."
-    ],
-    "fontes": 433
   }
 ]
