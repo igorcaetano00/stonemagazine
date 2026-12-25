@@ -1,5 +1,5 @@
 {
- "em": "2026-12-25T16:03:19.157Z",
+ "em": "2026-12-25T17:19:19.253Z",
  "materias": 65,
  "achados": [
   {
@@ -19,6 +19,20 @@
   {
    "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
    "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
+   "tipo": "foto repetida",
+   "detalhe": "mesma foto de \"Perfect Stones lança guia online para escolha de bancadas de quartzo\"",
+   "acao": ""
+  },
+  {
+   "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
+   "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
+   "tipo": "imagem refeita",
+   "detalhe": "foto repetida",
+   "acao": "Foto: Shagil Muzhappilangad / Wikimedia Commons"
+  },
+  {
+   "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
+   "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
    "tipo": "foto sem relação",
    "detalhe": "nota 2",
    "acao": ""
@@ -28,7 +42,7 @@
    "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
    "tipo": "imagem refeita",
    "detalhe": "foto com nota 2",
-   "acao": "Foto: Fumikas Sagisavas / Wikimedia Commons"
+   "acao": "Foto: Eurico Zimbres / Wikimedia Commons"
   },
   {
    "id": "quartzito-maturatta-piaui-mercado-internacional",
@@ -42,20 +56,20 @@
    "titulo": "Quartzito Maturatta do Piauí é lançado no mercado internacional",
    "tipo": "imagem refeita",
    "detalhe": "foto com nota 0",
-   "acao": "Foto: Waldrebell / Pixabay"
+   "acao": "Foto: Glenn Ashton / Wikimedia Commons"
   },
   {
    "id": "iupat-confirma-competicao-de-instalacao-na-tise-2027",
    "titulo": "IUPAT confirma competição de instalação de pisos na TISE 2027",
    "tipo": "foto sem relação",
-   "detalhe": "nota 1",
+   "detalhe": "nota 0",
    "acao": ""
   },
   {
    "id": "iupat-confirma-competicao-de-instalacao-na-tise-2027",
    "titulo": "IUPAT confirma competição de instalação de pisos na TISE 2027",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 1",
+   "detalhe": "foto com nota 0",
    "acao": "Foto: Shagil Muzhappilangad / Wikimedia Commons"
   },
   {
@@ -70,7 +84,7 @@
    "titulo": "Rochas ornamentais: IFRN inaugura centro de tecnologia no RN",
    "tipo": "imagem refeita",
    "detalhe": "foto com nota 2",
-   "acao": "Foto: Engin_Akyurt / Pixabay"
+   "acao": "Foto: ahmetyuksek / Pixabay"
   }
  ]
 }
