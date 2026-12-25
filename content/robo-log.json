@@ -1,5 +1,13 @@
 [
   {
+    "em": "2026-12-25T21:19:48.889Z",
+    "manual": true,
+    "resultado": "publicado",
+    "detalhe": "Marble Izmir 2027 convida empresas do Turcomenistão para feira de rochas",
+    "id": "turcomenistao-convidado-marble-izmir-2027",
+    "fontes": 408
+  },
+  {
     "em": "2026-12-25T19:18:23.616Z",
     "manual": true,
     "resultado": "nada",
@@ -427,13 +435,5 @@
       "California Votes to Ban Quartz Countertop Production Over Deadly Lung Disease - : Resposta da IA com corpo (body_pt) incompleto."
     ],
     "fontes": 433
-  },
-  {
-    "em": "2026-12-20T15:20:48.478Z",
-    "manual": true,
-    "resultado": "publicado",
-    "detalhe": "Rochas naturais: Grupo Brasigran reforça exportação de chapas aos EUA",
-    "id": "rochas-naturais-grupo-brasigran-reforca-exportacao-de-chapas-aos-eua",
-    "fontes": 459
   }
 ]
