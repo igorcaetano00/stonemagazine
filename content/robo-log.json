@@ -1,5 +1,18 @@
 [
   {
+    "em": "2026-12-25T17:50:00.694Z",
+    "manual": false,
+    "resultado": "nada",
+    "detalhe": "Nenhuma pauta passou no filtro de tema.",
+    "tentativas": [
+      "ETFs Investing in Caesarstone Ltd. Stocks - TradingView: Fora do tema (nota 2): O texto trata apenas de dados genéricos de fundos e ETFs listados na TradingView para uma empresa específica, sem qualquer dado novo sobre o mercado de rochas naturais, arquitetura ou construção.",
+      "\"Get Gritty\" program helping Minnesotans swap sidewalk salt for quartzite - CBS : A página respondeu com erro 406. Ela pode bloquear leitura automática.",
+      "‘Cada granito cuenta’, nueva vía en Cochamó para celebrar la protección de 133.0: fetch failed",
+      "Este año, ECIJA también ha puesto su granito de arena en La Marató - www.ecija.c: Fora do tema (nota 1): O texto trata exclusivamente de uma doação beneficente de uma empresa de serviços jurídicos para um programa de televisão solidário na Espanha, sem qualquer relação com o setor de rochas ornamentais, arquitetura ou construção."
+    ],
+    "fontes": 423
+  },
+  {
     "em": "2026-12-25T17:19:49.122Z",
     "manual": true,
     "resultado": "publicado",
@@ -417,13 +430,5 @@
     "detalhe": "Mármore de Carrara: debate sobre concessões divide setor na Toscana",
     "id": "marmore-carrara-debate-concessoes-toscana",
     "fontes": 452
-  },
-  {
-    "em": "2026-12-20T11:21:09.389Z",
-    "manual": true,
-    "resultado": "publicado",
-    "detalhe": "Mármore de Alicante enfrenta gargalo industrial na transformação",
-    "id": "marmore-de-alicante-enfrenta-gargalo-industrial-na-transformacao",
-    "fontes": 435
   }
 ]
