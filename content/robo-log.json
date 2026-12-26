@@ -1,5 +1,13 @@
 [
   {
+    "em": "2026-12-26T13:23:16.429Z",
+    "manual": true,
+    "resultado": "publicado",
+    "detalhe": "Exportação de rochas ornamentais na Serra atinge US$ 256 mi",
+    "id": "serra-lidera-exportacoes-de-rochas-no-espirito-santo-com-256-mi",
+    "fontes": 399
+  },
+  {
     "em": "2026-12-26T11:26:55.423Z",
     "manual": true,
     "resultado": "publicado",
@@ -417,13 +425,5 @@
     "manual": true,
     "resultado": "limite",
     "detalhe": "Limite diário de 5 matérias atingido."
-  },
-  {
-    "em": "2026-12-20T20:36:18.231Z",
-    "manual": false,
-    "resultado": "publicado",
-    "detalhe": "Artista Thierry Noir esculpe obra em mármore Calacata Borghini",
-    "id": "thierry-noir-eternal-heads-marmore-carrara",
-    "fontes": 411
   }
 ]
