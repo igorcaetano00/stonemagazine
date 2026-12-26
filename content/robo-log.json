@@ -1,5 +1,18 @@
 [
   {
+    "em": "2026-12-26T15:45:01.450Z",
+    "manual": true,
+    "resultado": "nada",
+    "detalhe": "Nenhuma pauta passou no filtro de tema.",
+    "tentativas": [
+      "Entramos en la casa de Marie Chantal en Manhattan: salón de inspiracion neoyorqu: A página respondeu com erro 403. Ela pode bloquear leitura automática.",
+      "Madhav Marbles NSE:MADHAV Trading Window Closure Q3 FY27 - Kalkine India: Fora do tema (nota 3): Trata-se de um comunicado burocrático de rotina sobre o fechamento de janela de negociação de ações para pessoas designadas de uma empresa indiana, sem dados econômicos, operacionais ou impacto para os mercados de rochas no Brasil ou nos Estados Unidos.",
+      "Urbanizadora Constructora Levantina SOCIMI, S.A. Market Cap – EURONEXT:MLURC - T: Texto em português veio sem acentuação; matéria descartada para nova tentativa.",
+      "CSTEQ: Caesarstone - Insider Transations - Zacks Investment Research: Fora do tema (nota 0): O texto-fonte é uma página de bloqueio anti-bot (captchas/proteção de acesso) e não contém nenhuma notícia ou dado sobre o setor de rochas naturais, arquitetura ou construção."
+    ],
+    "fontes": 402
+  },
+  {
     "em": "2026-12-26T13:23:16.429Z",
     "manual": true,
     "resultado": "publicado",
@@ -416,12 +429,6 @@
   },
   {
     "em": "2026-12-20T23:18:16.174Z",
-    "manual": true,
-    "resultado": "limite",
-    "detalhe": "Limite diário de 5 matérias atingido."
-  },
-  {
-    "em": "2026-12-20T21:18:15.871Z",
     "manual": true,
     "resultado": "limite",
     "detalhe": "Limite diário de 5 matérias atingido."
