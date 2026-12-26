@@ -1,6 +1,6 @@
 {
- "em": "2026-12-26T11:40:27.728Z",
- "materias": 70,
+ "em": "2026-12-26T13:41:12.082Z",
+ "materias": 71,
  "achados": [
   {
    "id": "perfect-stones-lanca-guia-sobre-bancadas-de-quartzo",
@@ -14,35 +14,35 @@
    "titulo": "Perfect Stones lança guia online para escolha de bancadas de quartzo",
    "tipo": "imagem refeita",
    "detalhe": "foto com nota 3",
-   "acao": "Foto: StockSnap / Pixabay"
-  },
-  {
-   "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
-   "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
-   "tipo": "foto sem relação",
-   "detalhe": "nota 3",
-   "acao": ""
-  },
-  {
-   "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
-   "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
-   "tipo": "imagem refeita",
-   "detalhe": "foto com nota 3",
    "acao": "Foto: Shagil Muzhappilangad / Wikimedia Commons"
   },
   {
+   "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
+   "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
+   "tipo": "foto sem relação",
+   "detalhe": "nota 2",
+   "acao": ""
+  },
+  {
+   "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
+   "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
+   "tipo": "imagem refeita",
+   "detalhe": "foto com nota 2",
+   "acao": "Foto: Brian Stansberry / Wikimedia Commons"
+  },
+  {
    "id": "quartzito-maturatta-piaui-mercado-internacional",
    "titulo": "Quartzito Maturatta do Piauí é lançado no mercado internacional",
    "tipo": "foto sem relação",
-   "detalhe": "nota 0",
+   "detalhe": "nota 2",
    "acao": ""
   },
   {
    "id": "quartzito-maturatta-piaui-mercado-internacional",
    "titulo": "Quartzito Maturatta do Piauí é lançado no mercado internacional",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 0",
-   "acao": "Foto: H. Zell / Wikimedia Commons"
+   "detalhe": "foto com nota 2",
+   "acao": "Foto: Raimond Spekking / Wikimedia Commons"
   },
   {
    "id": "iupat-confirma-competicao-de-instalacao-na-tise-2027",
@@ -56,21 +56,7 @@
    "titulo": "IUPAT confirma competição de instalação de pisos na TISE 2027",
    "tipo": "imagem refeita",
    "detalhe": "foto com nota 0",
-   "acao": "Foto: Shagil Muzhappilangad / Wikimedia Commons"
-  },
-  {
-   "id": "ifrn-inaugura-centro-tecnologia-rochas-ornamentais-rn",
-   "titulo": "Rochas ornamentais: IFRN inaugura centro de tecnologia no RN",
-   "tipo": "foto repetida",
-   "detalhe": "mesma foto de \"Silicose em pedra artificial: ação coletiva pede exames nos EUA\"",
-   "acao": ""
-  },
-  {
-   "id": "ifrn-inaugura-centro-tecnologia-rochas-ornamentais-rn",
-   "titulo": "Rochas ornamentais: IFRN inaugura centro de tecnologia no RN",
-   "tipo": "imagem refeita",
-   "detalhe": "foto repetida",
-   "acao": "Foto: ahmetyuksek / Pixabay"
+   "acao": "Foto: Flimfix / Wikimedia Commons"
   },
   {
    "id": "ifrn-inaugura-centro-tecnologia-rochas-ornamentais-rn",
@@ -84,7 +70,21 @@
    "titulo": "Rochas ornamentais: IFRN inaugura centro de tecnologia no RN",
    "tipo": "imagem refeita",
    "detalhe": "foto com nota 2",
-   "acao": "Foto: ahmetyuksek / Pixabay"
+   "acao": "Foto: guojinliang4104 / Pixabay"
+  },
+  {
+   "id": "serra-lidera-exportacoes-de-rochas-no-espirito-santo-com-256-mi",
+   "titulo": "Exportação de rochas ornamentais na Serra atinge US$ 256 mi",
+   "tipo": "foto sem relação",
+   "detalhe": "nota 2",
+   "acao": ""
+  },
+  {
+   "id": "serra-lidera-exportacoes-de-rochas-no-espirito-santo-com-256-mi",
+   "titulo": "Exportação de rochas ornamentais na Serra atinge US$ 256 mi",
+   "tipo": "imagem refeita",
+   "detalhe": "foto com nota 2",
+   "acao": "Foto: Captain Albert E. Theberge, NOAA Corps (ret.) / Wikimedia Commons"
   }
  ]
 }

@@ -3,12 +3,12 @@
   "editoria": "exportacao",
   "data": "2026-12-26",
   "img": "/assets/fotos/serra-lidera-exportacoes-de-rochas-no-espirito-santo-com-256-mi.jpg",
-  "img_credito": "Foto: Squirrel_photos / Pixabay",
-  "img_licenca": "Licença Pixabay",
-  "img_origem": "https://pixabay.com/photos/port-crains-container-lift-trade-4908710/",
+  "img_credito": "Foto: Captain Albert E. Theberge, NOAA Corps (ret.) / Wikimedia Commons",
+  "img_licenca": "Public domain",
+  "img_origem": "https://commons.wikimedia.org/wiki/File:Line3174_-_Shipping_Containers_at_the_terminal_at_Port_Elizabeth,_New_Jersey_-_NOAA.jpg",
   "img_tipo": "banco",
-  "img_busca": "granite slabs yard port loading",
-  "img_cena": "A high-angle outdoor shot of an industrial stone processing yard near a shipping terminal. Bundles of polished granite and quartzite slabs are arranged neatly on heavy-duty steel frames, with cranes and logistics trucks operating in the background under daylight.",
+  "img_busca": "granite slab yard export",
+  "img_cena": "An industrial slab yard in a bustling Brazilian port municipality, featuring rows of polished granite and quartzite slabs stacked vertically on heavy-duty metal racks. A crane is visible in the background moving large stone blocks under the bright sunlight, with workers wearing high-visibility vests operating in the distance.",
   "criado_em": "2026-12-26T13:22:44.384Z",
   "atualizado_em": "2026-12-26T13:22:44.384Z",
   "origem": "robo",
@@ -44,5 +44,7 @@
     "The state of Espírito Santo accounts for 82.7% of Brazil's total natural stone exports, reaching nearly $828 million in 2019, an increase of 4.43% year-over-year. Capixaba production supplies key international markets, primarily the United States, China, Italy, Mexico, and the United Kingdom.",
     "Serra hosts more than 200 of the 1,600 natural stone companies operating in the state, spanning extraction, processing, supplies, trade, and services. To sustain international trade flows, local authorities are focusing on logistics infrastructure improvements, including major highway projects like the Mestre Álvaro Bypass.",
     "Serra's dominant market position highlights the city's role as a vital processing and logistics hub for exporting granite and quartzite slabs to international buyers, particularly in the United States. Local infrastructure efficiency directly influences the Brazilian stone sector's ability to serve North American construction demand."
-  ]
+  ],
+  "revisao_dup": true,
+  "img_revisada": null
 }
