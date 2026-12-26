@@ -1,5 +1,18 @@
 [
   {
+    "em": "2026-12-26T20:57:11.235Z",
+    "manual": false,
+    "resultado": "nada",
+    "detalhe": "Nenhuma pauta passou no filtro de tema.",
+    "tentativas": [
+      "Free cash flow per share of CAESARSTONE LTD – OTC:CSTEQ - TradingView: A página não tem texto suficiente para produzir uma matéria (pode exigir login ou assinatura).",
+      "Non-operating income (total) of CAESARSTONE LTD – OTC:CSTEQ - TradingView: A página não tem texto suficiente para produzir uma matéria (pode exigir login ou assinatura).",
+      "Enterprise value of CAESARSTONE LTD – OTC:CSTEQ - TradingView: A página não tem texto suficiente para produzir uma matéria (pode exigir login ou assinatura).",
+      "Diluted net income available to common stockholders of Caesarstone Ltd. – OTC:CS: Fora do tema (nota 1): A fonte traz apenas um cabeçalho genérico e vazio de página financeira sobre dados acionários sem nenhuma informação de mercado relevante, números ou fatos sobre o setor de rochas."
+    ],
+    "fontes": 409
+  },
+  {
     "em": "2026-12-26T19:20:26.335Z",
     "manual": true,
     "resultado": "nada",
@@ -438,13 +451,5 @@
     "detalhe": "Superfícies minerais: Cosentino apresenta linha ĒCLOS com veios passantes",
     "id": "cosentino-lanca-eclos-superficie-mineral-com-veios-passantes",
     "fontes": 438
-  },
-  {
-    "em": "2026-12-21T13:40:46.997Z",
-    "manual": true,
-    "resultado": "publicado",
-    "detalhe": "Coldspring anuncia nova estrutura de liderança para o ano de 2027",
-    "id": "coldspring-anuncia-nova-estrutura-de-lideranca-para-2027",
-    "fontes": 428
   }
 ]
