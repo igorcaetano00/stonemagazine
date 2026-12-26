@@ -3,12 +3,12 @@
   "editoria": "mercado",
   "data": "2026-12-26",
   "img": "/assets/fotos/caesarstone-registra-receita-e-lucro-liquido.jpg",
-  "img_credito": "Foto: Tama66 / Pixabay",
-  "img_licenca": "Licença Pixabay",
-  "img_origem": "https://pixabay.com/photos/factory-nostalgia-machinery-past-4477482/",
+  "img_credito": "Foto: Stilfehler / Wikimedia Commons",
+  "img_licenca": "CC BY-SA 4.0",
+  "img_origem": "https://commons.wikimedia.org/w/index.php?curid=145144539",
   "img_tipo": "banco",
-  "img_busca": "quartz slab manufacturing warehouse",
-  "img_cena": "An industrial indoor warehouse with large engineered quartz slabs stored in vertical racks, industrial lighting, and workers wearing high visibility safety vests and hard hats operating machinery in the background.",
+  "img_busca": "engineered quartz kitchen countertop",
+  "img_cena": "A sleek modern kitchen interior featuring a large island topped with a pristine engineered quartz countertop, showing realistic surface gloss and veining. In the softly blurred background, a worker in business casual attire reviews architectural blueprints on a wooden table, emphasizing the connection between surface manufacturing and high-end residential design.",
   "criado_em": "2026-12-26T17:00:51.495Z",
   "atualizado_em": "2026-12-26T17:00:51.495Z",
   "origem": "robo",
@@ -42,5 +42,7 @@
     "In the balance sheet for the third quarter, the company reported a net loss of 56.06 million USD. The consolidated data covers the income statements of the company traded under the ticker CSTEQ.",
     "The financial performance of the company reflects the current scenario of the surfacing and countertop market. Changes in demand for finishing materials directly impact the stone fabrication industry, builders, and distributors.",
     "Monitoring the results of major global manufacturers is essential for the strategic planning of the stone and surface supply chain in the American and Brazilian markets. The financial behavior of these companies signals trends for the architecture and construction sector."
-  ]
+  ],
+  "revisao_dup": true,
+  "img_revisada": null
 }
