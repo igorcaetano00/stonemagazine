@@ -3,12 +3,12 @@
   "editoria": "arquitetura",
   "data": "2026-12-26",
   "img": "/assets/fotos/sunstone-novo-arenito-espanhol-restauracao.jpg",
-  "img_credito": "Foto: emamulandalib / Pixabay",
+  "img_credito": "Foto: PIRO4D / Pixabay",
   "img_licenca": "Licença Pixabay",
-  "img_origem": "https://pixabay.com/photos/door-church-street-architecture-8104924/",
+  "img_origem": "https://pixabay.com/photos/background-texture-material-graphic-1988181/",
   "img_tipo": "banco",
-  "img_busca": "pinkish yellowish sandstone facade",
-  "img_cena": "A detailed outdoor shot of a modern architectural wall made of medium-grained sandstone blocks with natural pinkish and yellowish tones, showing homogeneous texture and precise joints under daylight.",
+  "img_busca": "Spanish sandstone slab",
+  "img_cena": "A close-up shot of a medium-grained Spanish sandstone block with natural pinkish and yellowish tones, resting in a bright stone fabrication workshop, showing its textured surface intended for architectural restoration and exterior cladding.",
   "criado_em": "2026-12-26T23:18:48.457Z",
   "atualizado_em": "2026-12-26T23:18:48.457Z",
   "origem": "robo",
@@ -42,5 +42,7 @@
     "The primary technical feature of the material is its ability to blend seamlessly with original surfaces from historical periods. Texture and coloration aim to ensure visual unity and respect for historical identity in heritage interventions.",
     "Recommended applications by the manufacturer include exterior cladding and architectural structures. The company combines advanced technological resources with traditional stonemasonry to guarantee the precision and production capacity required by the sector.",
     "The introduction of new materials focused on restoration and exterior applications is relevant for architects and specifiers seeking alternatives with chromatic continuity and durability. Awareness of new options expands the range of solutions available for complex natural stone projects."
-  ]
+  ],
+  "revisao_dup": true,
+  "img_revisada": null
 }
