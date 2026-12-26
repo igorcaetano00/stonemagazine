@@ -1,19 +1,33 @@
 {
- "em": "2026-12-26T15:40:26.139Z",
+ "em": "2026-12-26T15:53:14.119Z",
  "materias": 71,
  "achados": [
   {
    "id": "perfect-stones-lanca-guia-sobre-bancadas-de-quartzo",
    "titulo": "Perfect Stones lança guia online para escolha de bancadas de quartzo",
    "tipo": "foto sem relação",
-   "detalhe": "nota 3",
+   "detalhe": "nota 0",
    "acao": ""
   },
   {
    "id": "perfect-stones-lanca-guia-sobre-bancadas-de-quartzo",
    "titulo": "Perfect Stones lança guia online para escolha de bancadas de quartzo",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 3",
+   "detalhe": "foto com nota 0",
+   "acao": "Foto: Fumikas Sagisavas / Wikimedia Commons"
+  },
+  {
+   "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
+   "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
+   "tipo": "foto repetida",
+   "detalhe": "mesma foto de \"Perfect Stones lança guia online para escolha de bancadas de quartzo\"",
+   "acao": ""
+  },
+  {
+   "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
+   "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
+   "tipo": "imagem refeita",
+   "detalhe": "foto repetida",
    "acao": "Foto: Shagil Muzhappilangad / Wikimedia Commons"
   },
   {
@@ -34,14 +48,14 @@
    "id": "quartzito-maturatta-piaui-mercado-internacional",
    "titulo": "Quartzito Maturatta do Piauí é lançado no mercado internacional",
    "tipo": "foto sem relação",
-   "detalhe": "nota 0",
+   "detalhe": "nota 2",
    "acao": ""
   },
   {
    "id": "quartzito-maturatta-piaui-mercado-internacional",
    "titulo": "Quartzito Maturatta do Piauí é lançado no mercado internacional",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 0",
+   "detalhe": "foto com nota 2",
    "acao": "Foto: Glenn Ashton / Wikimedia Commons"
   },
   {
@@ -61,16 +75,16 @@
   {
    "id": "ifrn-inaugura-centro-tecnologia-rochas-ornamentais-rn",
    "titulo": "Rochas ornamentais: IFRN inaugura centro de tecnologia no RN",
-   "tipo": "foto sem relação",
-   "detalhe": "nota 3",
+   "tipo": "foto repetida",
+   "detalhe": "mesma foto de \"IUPAT confirma competição de instalação de pisos na TISE 2027\"",
    "acao": ""
   },
   {
    "id": "ifrn-inaugura-centro-tecnologia-rochas-ornamentais-rn",
    "titulo": "Rochas ornamentais: IFRN inaugura centro de tecnologia no RN",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 3",
-   "acao": "Foto: Flimfix / Wikimedia Commons"
+   "detalhe": "foto repetida",
+   "acao": "Foto: Kost9n4 / Pixabay"
   },
   {
    "id": "serra-lidera-exportacoes-de-rochas-no-espirito-santo-com-256-mi",
@@ -84,7 +98,7 @@
    "titulo": "Exportação de rochas ornamentais na Serra atinge US$ 256 mi",
    "tipo": "imagem refeita",
    "detalhe": "foto com nota 2",
-   "acao": "Foto: Nathan.cima / Wikimedia Commons"
+   "acao": "Foto: Glenn Ashton / Wikimedia Commons"
   }
  ]
 }
