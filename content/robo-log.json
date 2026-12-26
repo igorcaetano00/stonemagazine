@@ -1,5 +1,18 @@
 [
   {
+    "em": "2026-12-26T21:20:55.288Z",
+    "manual": true,
+    "resultado": "nada",
+    "detalhe": "Nenhuma pauta passou no filtro de tema.",
+    "tentativas": [
+      "EBITDA of CAESARSTONE LTD – OTC:CSTEQ - TradingView: A página não tem texto suficiente para produzir uma matéria (pode exigir login ou assinatura).",
+      "EBITDA margin % of CAESARSTONE LTD – OTC:CSTEQ - TradingView: A página não tem texto suficiente para produzir uma matéria (pode exigir login ou assinatura).",
+      "CAESARSTONE LTD Earnings and Revenue – OTC:CSTEQ - TradingView: Repetida: já publicamos \"Caesarstone registra receita de 96,27 milhões de dólares no último trimestre\"",
+      "Gross profit of CAESARSTONE LTD – OTC:CSTEQ - TradingView: A página não tem texto suficiente para produzir uma matéria (pode exigir login ou assinatura)."
+    ],
+    "fontes": 408
+  },
+  {
     "em": "2026-12-26T20:57:11.235Z",
     "manual": false,
     "resultado": "nada",
@@ -443,13 +456,5 @@
     "detalhe": "Exportações brasileiras de rochas naturais crescem 2% em 2026",
     "id": "exportacoes-de-rochas-naturais-brasileiras-crescem-em-2026",
     "fontes": 425
-  },
-  {
-    "em": "2026-12-21T15:47:08.887Z",
-    "manual": true,
-    "resultado": "publicado",
-    "detalhe": "Superfícies minerais: Cosentino apresenta linha ĒCLOS com veios passantes",
-    "id": "cosentino-lanca-eclos-superficie-mineral-com-veios-passantes",
-    "fontes": 438
   }
 ]
