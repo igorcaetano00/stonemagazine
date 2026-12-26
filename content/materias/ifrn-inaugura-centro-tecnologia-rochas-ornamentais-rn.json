@@ -3,12 +3,12 @@
   "editoria": "tecnologia",
   "data": "2026-12-24",
   "img": "/assets/fotos/ifrn-inaugura-centro-tecnologia-rochas-ornamentais-rn.jpg",
-  "img_credito": "Foto: This_is_Engineering / Pixabay",
-  "img_licenca": "Licença Pixabay",
-  "img_origem": "https://pixabay.com/photos/woman-engineer-tech-electronics-8499928/",
+  "img_credito": "Foto: USCapitol / Wikimedia Commons",
+  "img_licenca": "Public domain",
+  "img_origem": "https://commons.wikimedia.org/wiki/File:Stone_Preservation_-_Senate_Extension_(26899984746).jpg",
   "img_tipo": "banco",
-  "img_busca": "geology rock testing laboratory",
-  "img_cena": "A modern geological laboratory in Brazil where a technician wearing safety glasses and a lab coat is operating a rock testing machine on a sample of natural granite. The bright, clean indoor facility features specialized equipment for measuring mechanical strength and physical properties of stone samples on a workbench.",
+  "img_busca": "stone testing laboratory",
+  "img_cena": "A modern geological laboratory in a research institute, featuring a technician wearing safety glasses examining a core sample of beige natural marble on a workbench with testing equipment. In the background, shelving holds various rock samples and testing machinery inside a well-lit technical facility.",
   "criado_em": "2026-12-24T19:18:36.263Z",
   "atualizado_em": "2026-12-24T19:18:36.263Z",
   "origem": "robo",
@@ -46,5 +46,5 @@
     "For the Brazilian natural stone industry, establishing accredited testing facilities outside the traditional southeastern production hub significantly lowers certification and logistics costs. Accessible technical reports and standardized testing will help speed up the specification and export qualification of regional granites and marbles for international markets."
   ],
   "revisao_dup": true,
-  "img_revisada": null
+  "img_revisada": "/assets/fotos/ifrn-inaugura-centro-tecnologia-rochas-ornamentais-rn.jpg:Foto: USCapitol / Wikimedia Commons"
 }
