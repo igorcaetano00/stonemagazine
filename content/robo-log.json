@@ -1,5 +1,13 @@
 [
   {
+    "em": "2026-12-26T11:26:55.423Z",
+    "manual": true,
+    "resultado": "publicado",
+    "detalhe": "Mármore verde ganha espaço em bancadas e desponta no design",
+    "id": "marmore-verde-ganha-espaco-em-bancadas-de-cozinha",
+    "fontes": 386
+  },
+  {
     "em": "2026-12-25T23:28:32.068Z",
     "manual": false,
     "resultado": "publicado",
@@ -417,18 +425,5 @@
     "detalhe": "Artista Thierry Noir esculpe obra em mármore Calacata Borghini",
     "id": "thierry-noir-eternal-heads-marmore-carrara",
     "fontes": 411
-  },
-  {
-    "em": "2026-12-20T19:20:33.371Z",
-    "manual": true,
-    "resultado": "nada",
-    "detalhe": "Nenhuma pauta passou no filtro de tema.",
-    "tentativas": [
-      "California Approves First US Ban on High-Silica Engineered Stone - Demokratis.co: A página respondeu com erro 403. Ela pode bloquear leitura automática.",
-      "Canada's S&P/TSX Venture Composite spotlight turns to Stakeholder Gold as first : A página respondeu com erro 403. Ela pode bloquear leitura automática.",
-      "Blanca Rosa Mármol de León plantea paro nacional que incluya sector petrolero - : A página respondeu com erro 403. Ela pode bloquear leitura automática.",
-      "Granito Rojo 10K y 5K en Sierra Chica: más de 180 anotados y expectativas por el: Fora do tema (nota 1): O texto aborda exclusivamente uma competição de corrida de rua amadora intitulada Granito Rojo 10K e 5K em Sierra Chica, Argentina. O uso da expressão granito vermelho é apenas o nome temático do evento esportivo, sem qualquer ligação comercial, técnica ou institucional com a cadeia produtiva de roc"
-    ],
-    "fontes": 421
   }
 ]
