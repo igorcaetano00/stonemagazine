@@ -1,5 +1,5 @@
 {
- "em": "2026-12-26T17:06:38.135Z",
+ "em": "2026-12-26T17:23:56.167Z",
  "materias": 72,
  "achados": [
   {
@@ -28,7 +28,7 @@
    "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
    "tipo": "imagem refeita",
    "detalhe": "foto com nota 2",
-   "acao": "Foto: Fumikas Sagisavas / Wikimedia Commons"
+   "acao": "Foto: Shagil Muzhappilangad / Wikimedia Commons"
   },
   {
    "id": "quartzito-maturatta-piaui-mercado-internacional",
@@ -62,29 +62,15 @@
    "id": "serra-lidera-exportacoes-de-rochas-no-espirito-santo-com-256-mi",
    "titulo": "Exportação de rochas ornamentais na Serra atinge US$ 256 mi",
    "tipo": "foto sem relação",
-   "detalhe": "nota 2",
+   "detalhe": "nota 3",
    "acao": ""
   },
   {
    "id": "serra-lidera-exportacoes-de-rochas-no-espirito-santo-com-256-mi",
    "titulo": "Exportação de rochas ornamentais na Serra atinge US$ 256 mi",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 2",
-   "acao": "Foto: H. Zell / Wikimedia Commons"
-  },
-  {
-   "id": "caesarstone-registra-receita-e-lucro-liquido",
-   "titulo": "Caesarstone registra receita de 96,27 milhões de dólares no último trimestre",
-   "tipo": "foto sem relação",
-   "detalhe": "nota 2",
-   "acao": ""
-  },
-  {
-   "id": "caesarstone-registra-receita-e-lucro-liquido",
-   "titulo": "Caesarstone registra receita de 96,27 milhões de dólares no último trimestre",
-   "tipo": "imagem refeita",
-   "detalhe": "foto com nota 2",
-   "acao": "Foto: Stilfehler / Wikimedia Commons"
+   "detalhe": "foto com nota 3",
+   "acao": "Foto: Petar Milošević / Wikimedia Commons"
   }
  ]
 }
