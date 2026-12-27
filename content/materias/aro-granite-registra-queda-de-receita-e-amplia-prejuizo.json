@@ -3,12 +3,12 @@
   "editoria": "mercado",
   "data": "2026-12-27",
   "img": "/assets/fotos/aro-granite-registra-queda-de-receita-e-amplia-prejuizo.jpg",
-  "img_credito": "Foto: wal_172619 / Pixabay",
-  "img_licenca": "Licença Pixabay",
-  "img_origem": "https://pixabay.com/photos/silos-warehouse-storage-8253284/",
+  "img_credito": "Foto: Shagil Muzhappilangad / Wikimedia Commons",
+  "img_licenca": "CC BY-SA 4.0",
+  "img_origem": "https://commons.wikimedia.org/wiki/File:THE_PROCESSING_OF_GRANITE_IN_PRAKASHAM_DISTRICT_OF_ANDRAPRADESH_10_33_26_253000.jpeg",
   "img_tipo": "banco",
-  "img_busca": "granite slab gangsaw processing factory",
-  "img_cena": "An industrial stone processing facility showing heavy machinery cutting large natural granite and quartz slabs. Rows of polished stone slabs in various colors stand on wooden frames. Workers wearing protective gear operate overhead cranes from a distance in a well lit factory environment.",
+  "img_busca": "granite slab warehouse",
+  "img_cena": "An industrial natural stone processing warehouse featuring stacked large granite slabs and polished quartz surfaces under fluorescent lighting, with a distant worker wearing a high-visibility safety vest inspecting the inventory.",
   "criado_em": "2026-12-27T11:20:44.972Z",
   "atualizado_em": "2026-12-27T11:20:44.972Z",
   "origem": "robo",
@@ -44,5 +44,7 @@
     "Quarter over quarter figures for September 2026 showed a 14.29% drop in revenue to ₹18.17 crore, down from ₹21.20 crore in June 2026. The quarterly loss reached ₹8.02 crore, contributing to a 40.23% drop in the company share price over the past year, which closed at ₹19.00 on December 24.",
     "Aro Granite operates across granite slab and tile manufacturing as well as engineered quartz processing. The company regularly processes raw materials from Brazil, Finland, Norway, Iran, Ukraine, India, and African nations, producing finishes such as polished, honed, flamed, brushed, and leather.",
     "With export distribution spanning key markets in the United States, Canada, Europe, Japan, and the Far East, financial stress at international processing hubs underscores softening global surface demand. For the Brazilian and North American stone trade, monitoring such processing figures provides critical context on raw block demand and finished slab consumption."
-  ]
+  ],
+  "revisao_dup": true,
+  "img_revisada": null
 }
