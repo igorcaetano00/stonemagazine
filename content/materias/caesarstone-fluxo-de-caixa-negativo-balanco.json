@@ -3,12 +3,12 @@
   "editoria": "mercado",
   "data": "2026-12-27",
   "img": "/assets/fotos/caesarstone-fluxo-de-caixa-negativo-balanco.jpg",
-  "img_credito": "Foto: icondigital / Pixabay",
-  "img_licenca": "Licença Pixabay",
-  "img_origem": "https://pixabay.com/photos/ikea-warehouse-industrial-tempe-2714998/",
+  "img_credito": "Foto: Brian Stansberry / Wikimedia Commons",
+  "img_licenca": "CC BY 4.0",
+  "img_origem": "https://commons.wikimedia.org/wiki/File:Crab-Orchard-stone-yard-tn1.jpg",
   "img_tipo": "banco",
-  "img_busca": "quartz slabs warehouse inventory",
-  "img_cena": "A wide indoor warehouse showing rows of large engineered quartz and stone slabs stored vertically on metal racks, with an industrial overhead crane visible in the background and a worker wearing safety gear seen from behind inspecting the polished surface under bright factory lighting.",
+  "img_busca": "engineered quartz slab finance",
+  "img_cena": "An overhead view of a sleek, modern engineered quartz slab resting on a polished metal workbench inside a high-tech fabrication shop, with financial spreadsheets and a calculator slightly out of focus in the foreground, representing corporate finance and stone manufacturing.",
   "criado_em": "2026-12-27T15:34:00.422Z",
   "atualizado_em": "2026-12-27T15:34:00.422Z",
   "origem": "robo",
@@ -42,5 +42,7 @@
     "For the full year 2025, the company recorded negative free cash flow of 47.06 million dollars. During the same annual period, cash flow from operating activities reached a negative balance of 38.03 million dollars.",
     "The financial records outline operating, investing, and financing activities denominated in United States dollars. These historical datasets compile quarterly and annual figures covering balance sheets and comprehensive cash flow statements.",
     "The financial stability of major engineered surface producers remains a key indicator for the global countertop and cladding industry. Cash burn among engineered quartz competitors influences commercial competition and market share dynamics in the United States, directly affecting natural stone suppliers from Brazil."
-  ]
+  ],
+  "revisao_dup": true,
+  "img_revisada": null
 }
