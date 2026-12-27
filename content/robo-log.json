@@ -1,5 +1,18 @@
 [
   {
+    "em": "2026-12-27T00:54:27.880Z",
+    "manual": false,
+    "resultado": "nada",
+    "detalhe": "Nenhuma pauta passou no filtro de tema.",
+    "tentativas": [
+      "Enterprise value to EBITDA ratio of CAESARSTONE LTD – OTC:CSTEQ - TradingView: Texto em português veio sem acentuação; matéria descartada para nova tentativa.",
+      "Caesarstone Ltd. Dividends – OTC:CSTEQ - TradingView: Fora do tema (nota 1): O texto-fonte contém apenas metadados de uma página de cotações financeiras sem informações jornalísticas ou dados sobre o setor de rochas.",
+      "CAESARSTONE LTD Statistics – OTC:CSTEQ - TradingView: Fora do tema (nota 2): O texto-fonte é apenas uma página genérica de estatísticas e dados financeiros vazios de uma plataforma de mercado financeiro para uma empresa específica de superfícies, sem trazer notícias, fatos relevantes ou análises sobre o setor de rochas naturais ou superfícies de quartzo.",
+      "Caesarstone Ltd. Market Cap – OTC:CSTEQ - TradingView: Fora do tema (nota 1): O texto-fonte contém apenas dados genéricos de mercado de ações e capitalização de mercado de uma empresa específica (Caesarstone), sem trazer fatos jornalísticos relevantes para o setor de rochas naturais, arquitetura ou construção."
+    ],
+    "fontes": 403
+  },
+  {
     "em": "2026-12-26T23:18:52.883Z",
     "manual": true,
     "resultado": "publicado",
@@ -448,13 +461,5 @@
     "manual": false,
     "resultado": "limite",
     "detalhe": "Limite diário de 5 matérias atingido."
-  },
-  {
-    "em": "2026-12-21T19:20:30.170Z",
-    "manual": true,
-    "resultado": "publicado",
-    "detalhe": "Robô SandRob para automação de polimento e acabamento em rochas",
-    "id": "robo-sandrob-automacao-pulido-pedra",
-    "fontes": 436
   }
 ]
