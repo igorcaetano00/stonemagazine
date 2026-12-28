@@ -1,5 +1,18 @@
 [
   {
+    "em": "2026-12-28T17:21:30.734Z",
+    "manual": true,
+    "resultado": "nada",
+    "detalhe": "Nenhuma pauta passou no filtro de tema.",
+    "tentativas": [
+      "Richmond International firma la transformación del futuro St. Regis London: Fora do tema (nota 3): A notícia descreve o projeto de arquitetura de interiores e renovação do hotel St. Regis London pelo estúdio Richmond International, mas não menciona o uso específico de rochas naturais, revestimentos de pedra ou indicadores de mercado do setor.",
+      "Brasil inaugura un nuevo centro tecnológico para impulsar la investigación y car: Repetida: já publicamos \"Rochas ornamentais: IFRN inaugura centro de tecnologia no RN\"",
+      "Qatar prorroga hasta 2030 los aranceles antidumping a las baldosas cerámicas de : Fora do tema (nota 3): A notícia trata da prorrogação de tarifas antidumping aplicadas pelo Catar a baldosas cerâmicas da China e da Índia. O setor de rochas naturais é citado de forma periférica apenas em títulos de outras notícias na fonte, sem impacto direto na indústria global de rochas ou no mercado dos EUA e Brasil.",
+      "Caesarstone Ltd. Research & Ratings | CSTEQ - Barron's: A página respondeu com erro 401. Ela pode bloquear leitura automática."
+    ],
+    "fontes": 379
+  },
+  {
     "em": "2026-12-28T15:19:22.397Z",
     "manual": true,
     "resultado": "publicado",
@@ -482,13 +495,5 @@
       "Caesarstone Ltd. Company & People | CSTEQ - Barron's: Não foi possível abrir o link do Google News. Cole o link original da matéria."
     ],
     "fontes": 367
-  },
-  {
-    "em": "2026-12-23T11:21:37.672Z",
-    "manual": true,
-    "resultado": "publicado",
-    "detalhe": "Tijolos de arenito da Hutton Stone recebem prêmio de inovação britânico",
-    "id": "tijolos-arenito-hutton-stone-inovacao",
-    "fontes": 408
   }
 ]
