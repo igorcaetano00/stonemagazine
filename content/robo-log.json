@@ -1,5 +1,15 @@
 [
   {
+    "em": "2026-12-28T23:18:19.534Z",
+    "manual": true,
+    "resultado": "nada",
+    "detalhe": "Nenhuma pauta passou no filtro de tema.",
+    "tentativas": [
+      "All the things fossils preserve: regurgitated bones reveal the diet of a predato: Fora do tema (nota 2): A notícia trata de uma descoberta paleontológica de fósseis na Alemanha com 290 milhões de anos. O tema não possui qualquer relação comercial com o setor de rochas naturais, arquitetura, construção civil ou comércio internacional de pedras ornamentais."
+    ],
+    "fontes": 357
+  },
+  {
     "em": "2026-12-28T21:33:31.720Z",
     "manual": false,
     "resultado": "nada",
@@ -482,13 +492,5 @@
     "detalhe": "Setor de máquinas e ferramentas aponta tendências e desafios para 2027",
     "id": "fornecedores-maquinaria-ferramentas-desafios-2027",
     "fontes": 412
-  },
-  {
-    "em": "2026-12-23T17:57:37.386Z",
-    "manual": false,
-    "resultado": "publicado",
-    "detalhe": "Francis Gistelinck deixa cargo de CEO da Novy após uma década",
-    "id": "francis-gistelinck-deixa-cargo-ceo-novy",
-    "fontes": 399
   }
 ]
