@@ -1,19 +1,19 @@
 {
- "em": "2026-12-28T21:24:45.910Z",
+ "em": "2026-12-28T21:39:46.241Z",
  "materias": 80,
  "achados": [
   {
    "id": "perfect-stones-lanca-guia-sobre-bancadas-de-quartzo",
    "titulo": "Perfect Stones lança guia online para escolha de bancadas de quartzo",
    "tipo": "foto sem relação",
-   "detalhe": "nota 2",
+   "detalhe": "nota 1",
    "acao": ""
   },
   {
    "id": "perfect-stones-lanca-guia-sobre-bancadas-de-quartzo",
    "titulo": "Perfect Stones lança guia online para escolha de bancadas de quartzo",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 2",
+   "detalhe": "foto com nota 1",
    "acao": "Foto: Shagil Muzhappilangad / Wikimedia Commons"
   },
   {
@@ -34,14 +34,14 @@
    "id": "quartzito-maturatta-piaui-mercado-internacional",
    "titulo": "Quartzito Maturatta do Piauí é lançado no mercado internacional",
    "tipo": "foto sem relação",
-   "detalhe": "nota 2",
+   "detalhe": "nota 0",
    "acao": ""
   },
   {
    "id": "quartzito-maturatta-piaui-mercado-internacional",
    "titulo": "Quartzito Maturatta do Piauí é lançado no mercado internacional",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 2",
+   "detalhe": "foto com nota 0",
    "acao": "Foto: Glenn Ashton / Wikimedia Commons"
   },
   {
@@ -61,43 +61,43 @@
   {
    "id": "serra-lidera-exportacoes-de-rochas-no-espirito-santo-com-256-mi",
    "titulo": "Exportação de rochas ornamentais na Serra atinge US$ 256 mi",
-   "tipo": "foto repetida",
-   "detalhe": "mesma foto de \"Exportações brasileiras de rochas naturais crescem 2% em 2026\"",
+   "tipo": "foto sem relação",
+   "detalhe": "nota 0",
    "acao": ""
   },
   {
    "id": "serra-lidera-exportacoes-de-rochas-no-espirito-santo-com-256-mi",
    "titulo": "Exportação de rochas ornamentais na Serra atinge US$ 256 mi",
+   "tipo": "imagem refeita",
+   "detalhe": "foto com nota 0",
+   "acao": "Foto: Petar Milošević / Wikimedia Commons"
+  },
+  {
+   "id": "aro-granite-registra-queda-de-receita-e-amplia-prejuizo",
+   "titulo": "Aro Granite registra queda de 35% na receita e amplia prejuízo",
+   "tipo": "foto repetida",
+   "detalhe": "mesma foto de \"Perfect Stones lança guia online para escolha de bancadas de quartzo\"",
+   "acao": ""
+  },
+  {
+   "id": "aro-granite-registra-queda-de-receita-e-amplia-prejuizo",
+   "titulo": "Aro Granite registra queda de 35% na receita e amplia prejuízo",
    "tipo": "imagem refeita",
    "detalhe": "foto repetida",
-   "acao": "Foto: Glenn Ashton / Wikimedia Commons"
-  },
-  {
-   "id": "serra-lidera-exportacoes-de-rochas-no-espirito-santo-com-256-mi",
-   "titulo": "Exportação de rochas ornamentais na Serra atinge US$ 256 mi",
-   "tipo": "foto sem relação",
-   "detalhe": "nota 2",
-   "acao": ""
-  },
-  {
-   "id": "serra-lidera-exportacoes-de-rochas-no-espirito-santo-com-256-mi",
-   "titulo": "Exportação de rochas ornamentais na Serra atinge US$ 256 mi",
-   "tipo": "imagem refeita",
-   "detalhe": "foto com nota 2",
-   "acao": "Foto: Raimond Spekking / Wikimedia Commons"
+   "acao": "Foto: Shagil Muzhappilangad / Wikimedia Commons"
   },
   {
    "id": "aro-granite-registra-queda-de-receita-e-amplia-prejuizo",
    "titulo": "Aro Granite registra queda de 35% na receita e amplia prejuízo",
    "tipo": "foto sem relação",
-   "detalhe": "nota 2",
+   "detalhe": "nota 3",
    "acao": ""
   },
   {
    "id": "aro-granite-registra-queda-de-receita-e-amplia-prejuizo",
    "titulo": "Aro Granite registra queda de 35% na receita e amplia prejuízo",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 2",
+   "detalhe": "foto com nota 3",
    "acao": "Foto: Shagil Muzhappilangad / Wikimedia Commons"
   }
  ]
