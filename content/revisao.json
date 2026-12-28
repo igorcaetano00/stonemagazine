@@ -1,5 +1,5 @@
 {
- "em": "2026-12-28T09:11:52.227Z",
+ "em": "2026-12-28T09:38:11.289Z",
  "materias": 77,
  "achados": [
   {
@@ -14,7 +14,7 @@
    "titulo": "Perfect Stones lança guia online para escolha de bancadas de quartzo",
    "tipo": "imagem refeita",
    "detalhe": "foto com nota 1",
-   "acao": "Foto: Shagil Muzhappilangad / Wikimedia Commons"
+   "acao": "Foto: Brian Stansberry / Wikimedia Commons"
   },
   {
    "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
@@ -28,35 +28,35 @@
    "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
    "tipo": "imagem refeita",
    "detalhe": "foto repetida",
-   "acao": "Foto: tianya1223 / Pixabay"
+   "acao": "Foto: U.S. Fish and Wildlife Service Southeast Region / Wikimedia Commons"
   },
   {
    "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
    "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
-   "tipo": "foto sem relação",
-   "detalhe": "nota 1",
-   "acao": ""
-  },
-  {
-   "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
-   "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
-   "tipo": "imagem refeita",
-   "detalhe": "foto com nota 1",
-   "acao": "Foto: tianya1223 / Pixabay"
-  },
-  {
-   "id": "quartzito-maturatta-piaui-mercado-internacional",
-   "titulo": "Quartzito Maturatta do Piauí é lançado no mercado internacional",
    "tipo": "foto sem relação",
    "detalhe": "nota 3",
    "acao": ""
   },
   {
+   "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
+   "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
+   "tipo": "imagem refeita",
+   "detalhe": "foto com nota 3",
+   "acao": "Foto: Fumikas Sagisavas / Wikimedia Commons"
+  },
+  {
+   "id": "quartzito-maturatta-piaui-mercado-internacional",
+   "titulo": "Quartzito Maturatta do Piauí é lançado no mercado internacional",
+   "tipo": "foto sem relação",
+   "detalhe": "nota 2",
+   "acao": ""
+  },
+  {
    "id": "quartzito-maturatta-piaui-mercado-internacional",
    "titulo": "Quartzito Maturatta do Piauí é lançado no mercado internacional",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 3",
-   "acao": "Foto: fotografie-thomas-nolte / Pixabay"
+   "detalhe": "foto com nota 2",
+   "acao": "Foto: Glenn Ashton / Wikimedia Commons"
   },
   {
    "id": "iupat-confirma-competicao-de-instalacao-na-tise-2027",
@@ -70,7 +70,7 @@
    "titulo": "IUPAT confirma competição de instalação de pisos na TISE 2027",
    "tipo": "imagem refeita",
    "detalhe": "foto com nota 2",
-   "acao": "Foto: Shagil Muzhappilangad / Wikimedia Commons"
+   "acao": "Foto: Flimfix / Wikimedia Commons"
   },
   {
    "id": "serra-lidera-exportacoes-de-rochas-no-espirito-santo-com-256-mi",
@@ -84,7 +84,7 @@
    "titulo": "Exportação de rochas ornamentais na Serra atinge US$ 256 mi",
    "tipo": "imagem refeita",
    "detalhe": "foto com nota 2",
-   "acao": "Foto: Phil Champion / Wikimedia Commons"
+   "acao": "Foto: Glenn Ashton / Wikimedia Commons"
   },
   {
    "id": "aro-granite-registra-queda-de-receita-e-amplia-prejuizo",
