@@ -7,8 +7,8 @@
   "img_licenca": "",
   "img_origem": "https://quixeramobimagora.com.br/2026/12/29/empresa-que-ja-extrai-rochas-em-quixeramobim-estuda-instalar-unidade-de-beneficiamento-no-municipio/",
   "img_tipo": "fonte",
-  "img_busca": "granite blocks processing yard",
-  "img_cena": "A wide industrial processing yard with large natural stone blocks, including granite and quartzite, under daylight. Industrial machinery and rough stone slabs are arranged outdoors in an extraction and processing facility.",
+  "img_busca": "granite processing plant yard",
+  "img_cena": "An industrial stone processing facility yard in a semi-arid region, featuring large raw granite and quartzite blocks stacked outdoors under bright daylight. A worker wearing a safety helmet and high-visibility vest is seen from behind, inspecting the natural stone slabs and blocks near heavy industrial cutting machinery.",
   "criado_em": "2026-12-29T15:19:07.085Z",
   "atualizado_em": "2026-12-29T15:19:07.085Z",
   "origem": "robo",
@@ -44,5 +44,7 @@
     "The proposed processing facility aims to add value to local production and supply the international market with finished stone products. The logistics strategy relies on the upcoming Transnordestina Railway and a proposed Export Processing Zone to ship materials through the Port of Pecem.",
     "According to municipal economic development officials, the group intends to gradually increase its extraction capacity to reach up to 12,000 tons per month, subject to the opening of new quarries and the acquisition of required operational licenses.",
     "This development strengthens the export infrastructure for Brazilian natural stones, streamlining operations for quarries and international buyers. Bringing processing closer to the extraction sites enhances supply chain efficiency for the global stone market."
-  ]
+  ],
+  "revisao_dup": true,
+  "img_revisada": "/assets/fotos/tempest-stones-estuda-beneficiamento-em-quixeramobim.jpg:Foto: Reprodução / Quixeramobim Agora - Quixeramobim agora"
 }
