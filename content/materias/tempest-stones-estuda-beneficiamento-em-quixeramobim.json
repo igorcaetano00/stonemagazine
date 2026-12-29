@@ -3,12 +3,12 @@
   "editoria": "exportacao",
   "data": "2026-12-29",
   "img": "/assets/fotos/tempest-stones-estuda-beneficiamento-em-quixeramobim.jpg",
-  "img_credito": "Foto: Reprodução / Quixeramobim Agora - Quixeramobim agora",
-  "img_licenca": "",
-  "img_origem": "https://quixeramobimagora.com.br/2026/12/29/empresa-que-ja-extrai-rochas-em-quixeramobim-estuda-instalar-unidade-de-beneficiamento-no-municipio/",
-  "img_tipo": "fonte",
-  "img_busca": "stone processing facility yard blocks",
-  "img_cena": "An industrial stone processing facility yard in a semi-arid region, featuring stacks of large natural granite and marble blocks and polished slabs under the bright sun. In the background, workers wearing hard hats and high-visibility vests operate heavy machinery to load raw stone onto a flatbed truck. The landscape is arid with sparse vegetation.",
+  "img_credito": "Foto: soramang / Pixabay",
+  "img_licenca": "Licença Pixabay",
+  "img_origem": "https://pixabay.com/photos/wall-damme-stonewall-pattern-1172646/",
+  "img_tipo": "banco",
+  "img_busca": "stone processing facility yard",
+  "img_cena": "A wide-angle shot of a large industrial stone processing yard in a sunny semi-arid region, featuring stacks of rough granite blocks and polished stone slabs outdoors. In the background, workers wearing hard hats and high-visibility vests operate heavy machinery near a modern metal-clad fabrication warehouse.",
   "criado_em": "2026-12-29T15:19:07.085Z",
   "atualizado_em": "2026-12-29T15:19:07.085Z",
   "origem": "robo",
@@ -46,5 +46,5 @@
     "This development strengthens the export infrastructure for Brazilian natural stones, streamlining operations for quarries and international buyers. Bringing processing closer to the extraction sites enhances supply chain efficiency for the global stone market."
   ],
   "revisao_dup": true,
-  "img_revisada": "/assets/fotos/tempest-stones-estuda-beneficiamento-em-quixeramobim.jpg:Foto: Reprodução / Quixeramobim Agora - Quixeramobim agora"
+  "img_revisada": null
 }
