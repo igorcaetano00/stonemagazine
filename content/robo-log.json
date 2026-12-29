@@ -1,5 +1,11 @@
 [
   {
+    "em": "2026-12-29T23:18:13.601Z",
+    "manual": true,
+    "resultado": "limite",
+    "detalhe": "Limite diário de 5 matérias atingido."
+  },
+  {
     "em": "2026-12-29T21:18:51.091Z",
     "manual": true,
     "resultado": "publicado",
@@ -484,13 +490,5 @@
       "Net current asset value per share of CAESARSTONE LTD – OTC:CSTEQ - TradingView: Fora do tema (nota 2): O texto-fonte consiste apenas em cabeçalhos de métricas da plataforma TradingView sobre a Caesarstone no mercado de balcão (OTC), sem dados numéricos, análises ou acontecimentos noticiosos."
     ],
     "fontes": 437
-  },
-  {
-    "em": "2026-12-24T17:19:23.512Z",
-    "manual": true,
-    "resultado": "publicado",
-    "detalhe": "Quartzito valoriza imóveis nos Estados Unidos em até 5,3%",
-    "id": "quartzito-valoriza-imoveis-eua-zillow",
-    "fontes": 433
   }
 ]
