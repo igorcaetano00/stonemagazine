@@ -1,5 +1,13 @@
 [
   {
+    "em": "2026-12-29T17:20:09.393Z",
+    "manual": true,
+    "resultado": "publicado",
+    "detalhe": "Mármore branco: Vietnã estuda proibir exportação de blocos",
+    "id": "vietna-estuda-restricoes-exportacao-marmore-branco",
+    "fontes": 343
+  },
+  {
     "em": "2026-12-29T15:19:09.531Z",
     "manual": true,
     "resultado": "publicado",
@@ -490,11 +498,5 @@
       "Schmidt Groupe afronta el 2027 con el objetivo firme de llegar a los 100 puntos : Fora do tema (nota 5): A notícia trata da expansão de uma rede francesa de lojas de móveis planejados na Espanha, sem menção direta a rochas naturais ou marmorarias, tangenciando o setor apenas pelo canal de venda de cozinhas e bancadas."
     ],
     "fontes": 439
-  },
-  {
-    "em": "2026-12-23T23:45:40.395Z",
-    "manual": false,
-    "resultado": "limite",
-    "detalhe": "Limite diário de 5 matérias atingido."
   }
 ]
