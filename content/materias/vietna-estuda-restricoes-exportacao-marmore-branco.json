@@ -3,12 +3,12 @@
   "editoria": "exportacao",
   "data": "2026-12-29",
   "img": "/assets/fotos/vietna-estuda-restricoes-exportacao-marmore-branco.jpg",
-  "img_credito": "Foto: Petar Milošević / Wikimedia Commons",
-  "img_licenca": "CC BY-SA 4.0",
-  "img_origem": "https://commons.wikimedia.org/wiki/File:MAERSK_HANOI_Container_Ship_(Port_Koper_SIKOP,_2023).jpg",
+  "img_credito": "Foto: FlorianJung / Pixabay",
+  "img_licenca": "Licença Pixabay",
+  "img_origem": "https://pixabay.com/photos/marble-quarry-carrara-marble-blocks-1287812/",
   "img_tipo": "banco",
-  "img_busca": "white marble raw lump yard",
-  "img_cena": "A high-angle photograph of an industrial stone yard containing large raw white marble lumps and crushed marble aggregate under bright natural daylight. Heavy sorting equipment operates in the background amidst organized piles of rough white stone. No visible text, logos, or identifiable people.",
+  "img_busca": "white marble quarrying blocks",
+  "img_cena": "A wide industrial shot of a large open-pit marble quarry in Southeast Asia, showing distant anonymous workers in hard hats and safety vests standing near giant piles of raw white marble blocks and boulders under an overcast sky.",
   "criado_em": "2026-12-29T17:19:53.320Z",
   "atualizado_em": "2026-12-29T17:19:53.320Z",
   "origem": "robo",
@@ -44,5 +44,7 @@
     "According to VCCI, the proposed ban negatively impacts four business groups, starting with mining companies without internal powder processing capacity that rely on raw stone exports subject to a 30% export tax. The restriction also harms operations utilizing mining waste under 10 cm to produce aggregate under 6 cm, as well as businesses fulfilling pre-existing contracts and calcium carbonate processing plants.",
     "VCCI pointed out that the drafting authority failed to provide consumption or reserve data supporting the 92% whiteness benchmark. Consequently, the chamber recommended maintaining current technical standards and extending the export window for lump white marble with 92% to under 95% whiteness until December 31, 2027, allowing time for thorough impact assessments.",
     "The potential restriction on raw white marble shipments from Vietnam reshapes global supply dynamics for high-whiteness carbonate materials used in surface coverings and industrial products. For international buyers and stone trade professionals, shifts in Vietnam's export policies could influence market pricing and open strategic opportunities for alternative natural stone suppliers."
-  ]
+  ],
+  "revisao_dup": true,
+  "img_revisada": null
 }
