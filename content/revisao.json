@@ -1,20 +1,20 @@
 {
- "em": "2026-12-29T17:28:39.300Z",
+ "em": "2026-12-29T18:18:52.031Z",
  "materias": 84,
  "achados": [
   {
    "id": "perfect-stones-lanca-guia-sobre-bancadas-de-quartzo",
    "titulo": "Perfect Stones lança guia online para escolha de bancadas de quartzo",
    "tipo": "foto sem relação",
-   "detalhe": "nota 2",
+   "detalhe": "nota 3",
    "acao": ""
   },
   {
    "id": "perfect-stones-lanca-guia-sobre-bancadas-de-quartzo",
    "titulo": "Perfect Stones lança guia online para escolha de bancadas de quartzo",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 2",
-   "acao": "Foto: Fumikas Sagisavas / Wikimedia Commons"
+   "detalhe": "foto com nota 3",
+   "acao": "Foto: Brian Stansberry / Wikimedia Commons"
   },
   {
    "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
@@ -28,7 +28,7 @@
    "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
    "tipo": "imagem refeita",
    "detalhe": "foto com nota 2",
-   "acao": "Foto: Shagil Muzhappilangad / Wikimedia Commons"
+   "acao": "Foto: Brian Stansberry / Wikimedia Commons"
   },
   {
    "id": "quartzito-maturatta-piaui-mercado-internacional",
@@ -42,7 +42,7 @@
    "titulo": "Quartzito Maturatta do Piauí é lançado no mercado internacional",
    "tipo": "imagem refeita",
    "detalhe": "foto com nota 0",
-   "acao": "Foto: Raimond Spekking / Wikimedia Commons"
+   "acao": "Foto: Glenn Ashton / Wikimedia Commons"
   },
   {
    "id": "iupat-confirma-competicao-de-instalacao-na-tise-2027",
@@ -56,7 +56,7 @@
    "titulo": "IUPAT confirma competição de instalação de pisos na TISE 2027",
    "tipo": "imagem refeita",
    "detalhe": "foto com nota 2",
-   "acao": "Foto: Brian Stansberry / Wikimedia Commons"
+   "acao": "Foto: Donovan Nimmo / Wikimedia Commons"
   },
   {
    "id": "serra-lidera-exportacoes-de-rochas-no-espirito-santo-com-256-mi",
@@ -70,13 +70,13 @@
    "titulo": "Exportação de rochas ornamentais na Serra atinge US$ 256 mi",
    "tipo": "imagem refeita",
    "detalhe": "foto com nota 2",
-   "acao": "Foto: bahonya / Pixabay"
+   "acao": "Foto: Glenn Ashton / Wikimedia Commons"
   },
   {
    "id": "aro-granite-registra-queda-de-receita-e-amplia-prejuizo",
    "titulo": "Aro Granite registra queda de 35% na receita e amplia prejuízo",
    "tipo": "foto repetida",
-   "detalhe": "mesma foto de \"Perfect Stones lança guia online para escolha de bancadas de quartzo\"",
+   "detalhe": "mesma foto de \"Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11\"",
    "acao": ""
   },
   {
@@ -84,20 +84,20 @@
    "titulo": "Aro Granite registra queda de 35% na receita e amplia prejuízo",
    "tipo": "imagem refeita",
    "detalhe": "foto repetida",
-   "acao": "Foto: Shagil Muzhappilangad / Wikimedia Commons"
+   "acao": "Foto: U.S. Fish and Wildlife Service Southeast Region / Wikimedia Commons"
   },
   {
    "id": "aro-granite-registra-queda-de-receita-e-amplia-prejuizo",
    "titulo": "Aro Granite registra queda de 35% na receita e amplia prejuízo",
    "tipo": "foto sem relação",
-   "detalhe": "nota 2",
+   "detalhe": "nota 3",
    "acao": ""
   },
   {
    "id": "aro-granite-registra-queda-de-receita-e-amplia-prejuizo",
    "titulo": "Aro Granite registra queda de 35% na receita e amplia prejuízo",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 2",
+   "detalhe": "foto com nota 3",
    "acao": "Foto: Shagil Muzhappilangad / Wikimedia Commons"
   },
   {
@@ -112,7 +112,7 @@
    "titulo": "Assimagra investe 539 mil euros em capacitação para o setor de rochas",
    "tipo": "imagem refeita",
    "detalhe": "foto com nota 2",
-   "acao": "Foto: Flimfix / Wikimedia Commons"
+   "acao": "Foto: jwvein / Pixabay"
   },
   {
    "id": "tempest-stones-estuda-beneficiamento-em-quixeramobim",
@@ -127,20 +127,6 @@
    "tipo": "imagem refeita",
    "detalhe": "foto repetida",
    "acao": "Foto: Reprodução / Quixeramobim Agora - Quixeramobim agora"
-  },
-  {
-   "id": "vietna-estuda-restricoes-exportacao-marmore-branco",
-   "titulo": "Mármore branco: Vietnã estuda proibir exportação de blocos",
-   "tipo": "foto sem relação",
-   "detalhe": "nota 2",
-   "acao": ""
-  },
-  {
-   "id": "vietna-estuda-restricoes-exportacao-marmore-branco",
-   "titulo": "Mármore branco: Vietnã estuda proibir exportação de blocos",
-   "tipo": "imagem refeita",
-   "detalhe": "foto com nota 2",
-   "acao": "Foto: FlorianJung / Pixabay"
   }
  ]
 }
