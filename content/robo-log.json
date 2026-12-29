@@ -1,5 +1,15 @@
 [
   {
+    "em": "2026-12-29T19:18:22.893Z",
+    "manual": true,
+    "resultado": "nada",
+    "detalhe": "Nenhuma pauta passou no filtro de tema.",
+    "tentativas": [
+      "Over-the-Board · Mirco Cosentino – FIDE rating, tournaments and results - World : Resposta da IA com corpo (body_pt) incompleto."
+    ],
+    "fontes": 341
+  },
+  {
     "em": "2026-12-29T18:54:51.976Z",
     "manual": false,
     "resultado": "nada",
@@ -482,18 +492,5 @@
     "detalhe": "Escultura em rocha: Instituto Jorge Schröder abre edital para 2027",
     "id": "escultura-em-rocha-instituto-jorge-schroder-edital-2027",
     "fontes": 442
-  },
-  {
-    "em": "2026-12-24T13:27:54.302Z",
-    "manual": true,
-    "resultado": "nada",
-    "detalhe": "Nenhuma pauta passou no filtro de tema.",
-    "tentativas": [
-      "Total debt of CAESARSTONE LTD – OTC:CSTEQ - TradingView: A página não tem texto suficiente para produzir uma matéria (pode exigir login ou assinatura).",
-      "Total liabilities & shareholders' equities of CAESARSTONE LTD – OTC:CSTEQ - Trad: Fora do tema (nota 1): O texto-fonte consiste apenas em elementos de navegação e cabeçalhos de página da TradingView sem dados financeiros, valores, datas ou fatos jornalísticos apurados.",
-      "‘Magicians are always at the cutting edge of tech’: Cosentino on the tricks of t: Fora do tema (nota 0): O texto aborda exclusivamente o ilusionista australiano Cosentino, sua trajetória artística no teatro e na televisão e seus espetáculos de mágica, sem qualquer relação com rochas naturais, marmorarias, arquitetura ou construção civil.",
-      "PNB inaugurates its new branch at Marble Market - Daily Excelsior: Fora do tema (nota 1): O texto aborda exclusivamente a inauguração de uma agência bancária do Punjab National Bank em uma localidade comercial chamada 'Marble Market', em Jammu (Índia), sem qualquer vínculo operacional, produtivo ou de mercado com a indústria de rochas naturais."
-    ],
-    "fontes": 429
   }
 ]
