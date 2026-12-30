@@ -1,76 +1,90 @@
 {
- "em": "2026-12-30T19:23:22.146Z",
- "materias": 86,
+ "em": "2026-12-30T21:26:32.080Z",
+ "materias": 87,
  "achados": [
   {
    "id": "perfect-stones-lanca-guia-sobre-bancadas-de-quartzo",
    "titulo": "Perfect Stones lança guia online para escolha de bancadas de quartzo",
    "tipo": "foto sem relação",
-   "detalhe": "nota 0",
+   "detalhe": "nota 2",
    "acao": ""
   },
   {
    "id": "perfect-stones-lanca-guia-sobre-bancadas-de-quartzo",
    "titulo": "Perfect Stones lança guia online para escolha de bancadas de quartzo",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 0",
-   "acao": "Foto: Brian Stansberry / Wikimedia Commons"
+   "detalhe": "foto com nota 2",
+   "acao": "Foto: Fumikas Sagisavas / Wikimedia Commons"
   },
   {
    "id": "quartzito-maturatta-piaui-mercado-internacional",
    "titulo": "Quartzito Maturatta do Piauí é lançado no mercado internacional",
+   "tipo": "foto sem relação",
+   "detalhe": "nota 2",
+   "acao": ""
+  },
+  {
+   "id": "quartzito-maturatta-piaui-mercado-internacional",
+   "titulo": "Quartzito Maturatta do Piauí é lançado no mercado internacional",
+   "tipo": "imagem refeita",
+   "detalhe": "foto com nota 2",
+   "acao": "Foto: H. Zell / Wikimedia Commons"
+  },
+  {
+   "id": "iupat-confirma-competicao-de-instalacao-na-tise-2027",
+   "titulo": "IUPAT confirma competição de instalação de pisos na TISE 2027",
    "tipo": "foto sem relação",
    "detalhe": "nota 0",
    "acao": ""
   },
   {
-   "id": "quartzito-maturatta-piaui-mercado-internacional",
-   "titulo": "Quartzito Maturatta do Piauí é lançado no mercado internacional",
+   "id": "iupat-confirma-competicao-de-instalacao-na-tise-2027",
+   "titulo": "IUPAT confirma competição de instalação de pisos na TISE 2027",
    "tipo": "imagem refeita",
    "detalhe": "foto com nota 0",
-   "acao": "Foto: Glenn Ashton / Wikimedia Commons"
+   "acao": "Foto: Emerald Pearl Kitche… / Wikimedia Commons"
   },
   {
-   "id": "iupat-confirma-competicao-de-instalacao-na-tise-2027",
-   "titulo": "IUPAT confirma competição de instalação de pisos na TISE 2027",
+   "id": "serra-lidera-exportacoes-de-rochas-no-espirito-santo-com-256-mi",
+   "titulo": "Exportação de rochas ornamentais na Serra atinge US$ 256 mi",
    "tipo": "foto sem relação",
-   "detalhe": "nota 2",
+   "detalhe": "nota 3",
    "acao": ""
   },
   {
-   "id": "iupat-confirma-competicao-de-instalacao-na-tise-2027",
-   "titulo": "IUPAT confirma competição de instalação de pisos na TISE 2027",
+   "id": "serra-lidera-exportacoes-de-rochas-no-espirito-santo-com-256-mi",
+   "titulo": "Exportação de rochas ornamentais na Serra atinge US$ 256 mi",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 2",
-   "acao": "Foto: Flimfix / Wikimedia Commons"
+   "detalhe": "foto com nota 3",
+   "acao": "Foto: Petar Milošević / Wikimedia Commons"
   },
   {
-   "id": "serra-lidera-exportacoes-de-rochas-no-espirito-santo-com-256-mi",
-   "titulo": "Exportação de rochas ornamentais na Serra atinge US$ 256 mi",
+   "id": "assimagra-investe-capacitacao-setor-rochas-portugal",
+   "titulo": "Assimagra investe 539 mil euros em capacitação para o setor de rochas",
    "tipo": "foto repetida",
-   "detalhe": "mesma foto de \"Exportações brasileiras de rochas naturais crescem 2% em 2026\"",
+   "detalhe": "mesma foto de \"IUPAT confirma competição de instalação de pisos na TISE 2027\"",
    "acao": ""
   },
   {
-   "id": "serra-lidera-exportacoes-de-rochas-no-espirito-santo-com-256-mi",
-   "titulo": "Exportação de rochas ornamentais na Serra atinge US$ 256 mi",
+   "id": "assimagra-investe-capacitacao-setor-rochas-portugal",
+   "titulo": "Assimagra investe 539 mil euros em capacitação para o setor de rochas",
    "tipo": "imagem refeita",
    "detalhe": "foto repetida",
-   "acao": "Foto: Nathan.cima / Wikimedia Commons"
+   "acao": "Foto: jarmoluk / Pixabay"
   },
   {
-   "id": "serra-lidera-exportacoes-de-rochas-no-espirito-santo-com-256-mi",
-   "titulo": "Exportação de rochas ornamentais na Serra atinge US$ 256 mi",
+   "id": "assimagra-investe-capacitacao-setor-rochas-portugal",
+   "titulo": "Assimagra investe 539 mil euros em capacitação para o setor de rochas",
    "tipo": "foto sem relação",
-   "detalhe": "nota 2",
+   "detalhe": "nota 0",
    "acao": ""
   },
   {
-   "id": "serra-lidera-exportacoes-de-rochas-no-espirito-santo-com-256-mi",
-   "titulo": "Exportação de rochas ornamentais na Serra atinge US$ 256 mi",
+   "id": "assimagra-investe-capacitacao-setor-rochas-portugal",
+   "titulo": "Assimagra investe 539 mil euros em capacitação para o setor de rochas",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 2",
-   "acao": "Foto: H. Zell / Wikimedia Commons"
+   "detalhe": "foto com nota 0",
+   "acao": "Foto: jarmoluk / Pixabay"
   },
   {
    "id": "tempest-stones-estuda-beneficiamento-em-quixeramobim",
@@ -92,6 +106,20 @@
    "tipo": "foto sem relação",
    "detalhe": "nota 2",
    "acao": ""
+  },
+  {
+   "id": "midwest-relata-tres-mortes-em-mina-de-granito-na-india",
+   "titulo": "Midwest relata três mortes e feridos em mina de granito na Índia",
+   "tipo": "foto sem relação",
+   "detalhe": "nota 2",
+   "acao": ""
+  },
+  {
+   "id": "midwest-relata-tres-mortes-em-mina-de-granito-na-india",
+   "titulo": "Midwest relata três mortes e feridos em mina de granito na Índia",
+   "tipo": "imagem refeita",
+   "detalhe": "foto com nota 2",
+   "acao": "Foto: analogicus / Pixabay"
   }
  ]
 }

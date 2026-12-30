@@ -3,12 +3,12 @@
   "editoria": "mercado",
   "data": "2026-12-30",
   "img": "/assets/fotos/midwest-relata-tres-mortes-em-mina-de-granito-na-india.jpg",
-  "img_credito": "Foto: RitaE / Pixabay",
+  "img_credito": "Foto: analogicus / Pixabay",
   "img_licenca": "Licença Pixabay",
-  "img_origem": "https://pixabay.com/photos/open-pit-mining-sand-raw-materials-2464761/",
+  "img_origem": "https://pixabay.com/photos/pit-excavator-work-rock-stones-4428560/",
   "img_tipo": "banco",
-  "img_busca": "granite quarry drilling site",
-  "img_cena": "A wide industrial granite quarry with large stone benches and blocks, showing heavy mining machinery and a preserved work area under daylight, with no identifiable people or visible text.",
+  "img_busca": "granite quarry mining machinery",
+  "img_cena": "A wide industrial shot of a granite quarry in a hilly landscape, showing heavy mining machinery and large rock benches. In the distance, workers wearing high-visibility vests and hard hats are seen from behind near a drilling rig, inspecting the stone face.",
   "criado_em": "2026-12-30T21:19:13.945Z",
   "atualizado_em": "2026-12-30T21:19:13.945Z",
   "origem": "robo",
@@ -44,5 +44,7 @@
     "Three injured workers were admitted to KIMS Hospital in Ongole, while the other three crew members were transported to RIMS Hospital and declared dead upon arrival, according to the preliminary filing submitted to Indian stock exchanges.",
     "The company stated that it notified the Directorate General of Mines Safety, district administration, and local police authorities, while cordoning off the accident site for statutory inspection.",
     "Any operational impacts and regulatory developments concerning granite production will depend on the findings of the official inspection at the preserved mining site."
-  ]
+  ],
+  "revisao_dup": true,
+  "img_revisada": null
 }
