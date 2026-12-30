@@ -1,5 +1,18 @@
 [
   {
+    "em": "2026-12-30T11:27:59.341Z",
+    "manual": true,
+    "resultado": "nada",
+    "detalhe": "Nenhuma pauta passou no filtro de tema.",
+    "tentativas": [
+      "Advanced Granite Air Bearing Solutions Provider ZHHIMG: Empowering Frictionless : A página respondeu com erro 403. Ela pode bloquear leitura automática.",
+      "Certified Granite Surface Plate Supplier ZHHIMG: Why ISO 9001, 14001, 45001, CE : A página respondeu com erro 403. Ela pode bloquear leitura automática.",
+      "Driving Ultra-Precision Damping for European CNC Industry: China Leading Granite: A página respondeu com erro 403. Ela pode bloquear leitura automática.",
+      "O'Brien Cut Stone Publishes Countertop Care Guides for Northeast Ohio Homeowners: Fora do tema (nota 1): O texto-fonte fornecido contém apenas itens de navegação e categorias do site openPR, sem qualquer conteúdo factual, anúncio ou informação substantiva a respeito da publicação ou do setor de rochas."
+    ],
+    "fontes": 297
+  },
+  {
     "em": "2026-12-30T00:47:02.656Z",
     "manual": false,
     "resultado": "limite",
@@ -475,13 +488,5 @@
       "\"Muchas veces es por ignorancia\": Denuncian desembarco ilegal de turistas en las: Fora do tema (nota 2): O texto relata o desembarco ilegal de turistas em uma área de proteção na Patagônia chilena, sem relação com a indústria de rochas ornamentais, exportação, arquitetura ou construção."
     ],
     "fontes": 432
-  },
-  {
-    "em": "2026-12-24T19:18:47.794Z",
-    "manual": true,
-    "resultado": "publicado",
-    "detalhe": "Rochas ornamentais: IFRN inaugura centro de tecnologia no RN",
-    "id": "ifrn-inaugura-centro-tecnologia-rochas-ornamentais-rn",
-    "fontes": 445
   }
 ]
