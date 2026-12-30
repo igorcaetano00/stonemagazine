@@ -1,5 +1,11 @@
 [
   {
+    "em": "2026-12-30T00:47:02.656Z",
+    "manual": false,
+    "resultado": "limite",
+    "detalhe": "Limite diário de 5 matérias atingido."
+  },
+  {
     "em": "2026-12-29T23:18:13.601Z",
     "manual": true,
     "resultado": "limite",
@@ -477,18 +483,5 @@
     "detalhe": "Rochas ornamentais: IFRN inaugura centro de tecnologia no RN",
     "id": "ifrn-inaugura-centro-tecnologia-rochas-ornamentais-rn",
     "fontes": 445
-  },
-  {
-    "em": "2026-12-24T17:51:54.166Z",
-    "manual": false,
-    "resultado": "nada",
-    "detalhe": "Nenhuma pauta passou no filtro de tema.",
-    "tentativas": [
-      "Compania Levantina de Edificacion y Obras Publicas, S.A. Market Cap – BME:CLEO -: Texto em português veio sem acentuação; matéria descartada para nova tentativa.",
-      "Debt to equity ratio of CAESARSTONE LTD – OTC:CSTEQ - TradingView: A página não tem texto suficiente para produzir uma matéria (pode exigir login ou assinatura).",
-      "Total liabilities of CAESARSTONE LTD – OTC:CSTEQ - TradingView: A página não tem texto suficiente para produzir uma matéria (pode exigir login ou assinatura).",
-      "Net current asset value per share of CAESARSTONE LTD – OTC:CSTEQ - TradingView: Fora do tema (nota 2): O texto-fonte consiste apenas em cabeçalhos de métricas da plataforma TradingView sobre a Caesarstone no mercado de balcão (OTC), sem dados numéricos, análises ou acontecimentos noticiosos."
-    ],
-    "fontes": 437
   }
 ]
