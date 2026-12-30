@@ -2,13 +2,13 @@
   "id": "alcarol-design-moveis-rocha-resina-transparente",
   "editoria": "arquitetura",
   "data": "2026-12-30",
-  "img": "",
-  "img_credito": "",
-  "img_licenca": "",
-  "img_origem": "",
-  "img_tipo": "",
-  "img_busca": "stone clear resin furniture table",
-  "img_cena": "A close-up shot of a modern luxury table featuring a rough natural stone slab encased inside a crystal clear block of transparent resin. Sharp polished edges contrast with the rugged texture of the embedded grey stone. Soft daylight illuminates the detail of the rock inside an upscale showroom setting without people or logos.",
+  "img": "/assets/fotos/alcarol-design-moveis-rocha-resina-transparente.jpg",
+  "img_credito": "Foto: senelatay / Pixabay",
+  "img_licenca": "Licença Pixabay",
+  "img_origem": "https://pixabay.com/photos/wood-nature-epoxy-desing-6751370/",
+  "img_tipo": "banco",
+  "img_busca": "stone resin furniture design",
+  "img_cena": "A close-up shot of a modern coffee table crafted in a workshop, showing a block of natural Dolomite stone encased in transparent resin, with geometric outer edges and the raw, weathered rock texture visible inside. The background softly shows a bright interior design studio with tools and stone fragments.",
   "criado_em": "2026-12-30T13:27:25.737Z",
   "atualizado_em": "2026-12-30T13:27:25.737Z",
   "origem": "robo",
@@ -44,5 +44,7 @@
     "The studio also applies cross-section cuts to the stone preserved inside the resin, offering a view into the interior structure of the raw material. The finished pieces contrast sharp geometric outer edges with the untamed natural contours of the stone inside.",
     "The manufacturing process utilizes leftovers and waste from the natural stone processing industry, as well as rock fragments retrieved directly from quarry sites in the Dolomites. The encapsulation technique preserves the original weathered surface of the rock.",
     "This design approach demonstrates how high-end furniture can add value to natural stone and processing leftovers. For stone exporters and fabricators in Brazil and the United States, combining natural rock with transparent resin highlights emerging opportunities in the luxury interior and furniture market."
-  ]
+  ],
+  "revisao_dup": true,
+  "img_revisada": null
 }
