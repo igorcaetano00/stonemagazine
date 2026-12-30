@@ -1,5 +1,13 @@
 [
   {
+    "em": "2026-12-30T21:19:26.006Z",
+    "manual": true,
+    "resultado": "publicado",
+    "detalhe": "Midwest relata três mortes e feridos em mina de granito na Índia",
+    "id": "midwest-relata-tres-mortes-em-mina-de-granito-na-india",
+    "fontes": 295
+  },
+  {
     "em": "2026-12-30T19:18:15.206Z",
     "manual": true,
     "resultado": "nada",
@@ -461,18 +469,5 @@
     "detalhe": "Quartzito ganha destaque como alternativa sustentável ao sal de calçada",
     "id": "quartzito-como-alternativa-ao-sal-de-calcada-nos-eua",
     "fontes": 411
-  },
-  {
-    "em": "2026-12-25T15:18:29.792Z",
-    "manual": true,
-    "resultado": "nada",
-    "detalhe": "Nenhuma pauta passou no filtro de tema.",
-    "tentativas": [
-      "Caesarstone Ltd (CSTEQ) Stock Forecast, Price Targets and Analysts Predictions -: A página respondeu com erro 403. Ela pode bloquear leitura automática.",
-      "Operating income of CAESARSTONE LTD – OTC:CSTEQ - TradingView: A página não tem texto suficiente para produzir uma matéria (pode exigir login ou assinatura).",
-      "Cash flow from operating activities of CAESARSTONE LTD – OTC:CSTEQ - TradingView: Fora do tema (nota 1): O texto-fonte é apenas uma página genérica de cabeçalho de dados financeiros e não contém nenhuma notícia, fato ou dado concreto sobre o setor de rochas.",
-      "Cash flow from investing activities of CAESARSTONE LTD – OTC:CSTEQ - TradingView: Fora do tema (nota 1): O texto-fonte contém apenas dados genéricos de interface de página financeira da empresa Caesarstone, sem trazer nenhuma notícia, dado concreto de mercado, lançamento ou fato relevante para o setor de rochas naturais."
-    ],
-    "fontes": 415
   }
 ]
