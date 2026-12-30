@@ -1,5 +1,5 @@
 {
- "em": "2026-12-30T21:26:32.080Z",
+ "em": "2026-12-30T23:33:49.453Z",
  "materias": 87,
  "achados": [
   {
@@ -14,77 +14,91 @@
    "titulo": "Perfect Stones lança guia online para escolha de bancadas de quartzo",
    "tipo": "imagem refeita",
    "detalhe": "foto com nota 2",
+   "acao": "Foto: Shagil Muzhappilangad / Wikimedia Commons"
+  },
+  {
+   "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
+   "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
+   "tipo": "foto repetida",
+   "detalhe": "mesma foto de \"Perfect Stones lança guia online para escolha de bancadas de quartzo\"",
+   "acao": ""
+  },
+  {
+   "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
+   "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
+   "tipo": "imagem refeita",
+   "detalhe": "foto repetida",
+   "acao": "Foto: Shagil Muzhappilangad / Wikimedia Commons"
+  },
+  {
+   "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
+   "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
+   "tipo": "foto sem relação",
+   "detalhe": "nota 3",
+   "acao": ""
+  },
+  {
+   "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
+   "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
+   "tipo": "imagem refeita",
+   "detalhe": "foto com nota 3",
    "acao": "Foto: Fumikas Sagisavas / Wikimedia Commons"
   },
   {
    "id": "quartzito-maturatta-piaui-mercado-internacional",
    "titulo": "Quartzito Maturatta do Piauí é lançado no mercado internacional",
    "tipo": "foto sem relação",
-   "detalhe": "nota 2",
+   "detalhe": "nota 0",
    "acao": ""
   },
   {
    "id": "quartzito-maturatta-piaui-mercado-internacional",
    "titulo": "Quartzito Maturatta do Piauí é lançado no mercado internacional",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 2",
-   "acao": "Foto: H. Zell / Wikimedia Commons"
-  },
-  {
-   "id": "iupat-confirma-competicao-de-instalacao-na-tise-2027",
-   "titulo": "IUPAT confirma competição de instalação de pisos na TISE 2027",
-   "tipo": "foto sem relação",
-   "detalhe": "nota 0",
-   "acao": ""
-  },
-  {
-   "id": "iupat-confirma-competicao-de-instalacao-na-tise-2027",
-   "titulo": "IUPAT confirma competição de instalação de pisos na TISE 2027",
-   "tipo": "imagem refeita",
    "detalhe": "foto com nota 0",
-   "acao": "Foto: Emerald Pearl Kitche… / Wikimedia Commons"
+   "acao": "Foto: Glenn Ashton / Wikimedia Commons"
+  },
+  {
+   "id": "iupat-confirma-competicao-de-instalacao-na-tise-2027",
+   "titulo": "IUPAT confirma competição de instalação de pisos na TISE 2027",
+   "tipo": "foto sem relação",
+   "detalhe": "nota 2",
+   "acao": ""
+  },
+  {
+   "id": "iupat-confirma-competicao-de-instalacao-na-tise-2027",
+   "titulo": "IUPAT confirma competição de instalação de pisos na TISE 2027",
+   "tipo": "imagem refeita",
+   "detalhe": "foto com nota 2",
+   "acao": "Foto: Donovan Nimmo / Wikimedia Commons"
   },
   {
    "id": "serra-lidera-exportacoes-de-rochas-no-espirito-santo-com-256-mi",
    "titulo": "Exportação de rochas ornamentais na Serra atinge US$ 256 mi",
    "tipo": "foto sem relação",
-   "detalhe": "nota 3",
+   "detalhe": "nota 2",
    "acao": ""
   },
   {
    "id": "serra-lidera-exportacoes-de-rochas-no-espirito-santo-com-256-mi",
    "titulo": "Exportação de rochas ornamentais na Serra atinge US$ 256 mi",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 3",
+   "detalhe": "foto com nota 2",
    "acao": "Foto: Petar Milošević / Wikimedia Commons"
   },
   {
    "id": "assimagra-investe-capacitacao-setor-rochas-portugal",
    "titulo": "Assimagra investe 539 mil euros em capacitação para o setor de rochas",
-   "tipo": "foto repetida",
-   "detalhe": "mesma foto de \"IUPAT confirma competição de instalação de pisos na TISE 2027\"",
-   "acao": ""
-  },
-  {
-   "id": "assimagra-investe-capacitacao-setor-rochas-portugal",
-   "titulo": "Assimagra investe 539 mil euros em capacitação para o setor de rochas",
-   "tipo": "imagem refeita",
-   "detalhe": "foto repetida",
-   "acao": "Foto: jarmoluk / Pixabay"
-  },
-  {
-   "id": "assimagra-investe-capacitacao-setor-rochas-portugal",
-   "titulo": "Assimagra investe 539 mil euros em capacitação para o setor de rochas",
    "tipo": "foto sem relação",
-   "detalhe": "nota 0",
+   "detalhe": "nota 2",
    "acao": ""
   },
   {
    "id": "assimagra-investe-capacitacao-setor-rochas-portugal",
    "titulo": "Assimagra investe 539 mil euros em capacitação para o setor de rochas",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 0",
-   "acao": "Foto: jarmoluk / Pixabay"
+   "detalhe": "foto com nota 2",
+   "acao": "Foto: blickpixel / Pixabay"
   },
   {
    "id": "tempest-stones-estuda-beneficiamento-em-quixeramobim",
@@ -119,7 +133,7 @@
    "titulo": "Midwest relata três mortes e feridos em mina de granito na Índia",
    "tipo": "imagem refeita",
    "detalhe": "foto com nota 2",
-   "acao": "Foto: analogicus / Pixabay"
+   "acao": "Foto: LiMa74 / Pixabay"
   }
  ]
 }
