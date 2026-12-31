@@ -1,5 +1,13 @@
 [
   {
+    "em": "2026-12-31T23:18:10.425Z",
+    "manual": true,
+    "resultado": "nada",
+    "detalhe": "Nenhuma notícia nova do setor nas fontes.",
+    "tentativas": [],
+    "fontes": 290
+  },
+  {
     "em": "2026-12-31T21:18:15.123Z",
     "manual": true,
     "resultado": "nada",
@@ -455,13 +463,5 @@
       "Total operating expenses of Caesarstone Ltd. – OTC:CSTEQ - TradingView: A página não tem texto suficiente para produzir uma matéria (pode exigir login ou assinatura)."
     ],
     "fontes": 389
-  },
-  {
-    "em": "2026-12-26T17:01:20.064Z",
-    "manual": false,
-    "resultado": "publicado",
-    "detalhe": "Caesarstone registra receita de 96,27 milhões de dólares no último trimestre",
-    "id": "caesarstone-registra-receita-e-lucro-liquido",
-    "fontes": 372
   }
 ]
