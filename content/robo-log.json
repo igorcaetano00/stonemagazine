@@ -1,5 +1,13 @@
 [
   {
+    "em": "2026-12-31T17:20:31.828Z",
+    "manual": true,
+    "resultado": "publicado",
+    "detalhe": "NITCO fecha contrato de mármore de 140,73 crores com Prestige Group",
+    "id": "nitco-fecha-contrato-de-marmore",
+    "fontes": 290
+  },
+  {
     "em": "2026-12-31T15:19:00.020Z",
     "manual": true,
     "resultado": "nada",
@@ -458,13 +466,5 @@
     "detalhe": "Mármore verde ganha espaço em bancadas e desponta no design",
     "id": "marmore-verde-ganha-espaco-em-bancadas-de-cozinha",
     "fontes": 386
-  },
-  {
-    "em": "2026-12-25T23:28:32.068Z",
-    "manual": false,
-    "resultado": "publicado",
-    "detalhe": "Caesarstone opera no mercado global de bancadas com quartzo e rochas",
-    "id": "caesarstone-desempenho-financeiro-e-mercado-de-superficies",
-    "fontes": 405
   }
 ]
