@@ -1,5 +1,13 @@
 [
   {
+    "em": "2026-12-31T19:18:11.530Z",
+    "manual": true,
+    "resultado": "nada",
+    "detalhe": "Nenhuma notícia nova do setor nas fontes.",
+    "tentativas": [],
+    "fontes": 291
+  },
+  {
     "em": "2026-12-31T18:52:39.766Z",
     "manual": false,
     "resultado": "nada",
@@ -460,13 +468,5 @@
       "CSTEQ: Caesarstone - Insider Transations - Zacks Investment Research: Fora do tema (nota 0): O texto-fonte é uma página de bloqueio anti-bot (captchas/proteção de acesso) e não contém nenhuma notícia ou dado sobre o setor de rochas naturais, arquitetura ou construção."
     ],
     "fontes": 402
-  },
-  {
-    "em": "2026-12-26T13:23:16.429Z",
-    "manual": true,
-    "resultado": "publicado",
-    "detalhe": "Exportação de rochas ornamentais na Serra atinge US$ 256 mi",
-    "id": "serra-lidera-exportacoes-de-rochas-no-espirito-santo-com-256-mi",
-    "fontes": 399
   }
 ]
