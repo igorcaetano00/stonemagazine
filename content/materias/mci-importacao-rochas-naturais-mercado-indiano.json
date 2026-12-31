@@ -3,12 +3,12 @@
   "editoria": "mercado",
   "data": "2026-12-31",
   "img": "/assets/fotos/mci-importacao-rochas-naturais-mercado-indiano.jpg",
-  "img_credito": "Foto: wal_172619 / Pixabay",
+  "img_credito": "Foto: Frankfeng / Pixabay",
   "img_licenca": "Licença Pixabay",
-  "img_origem": "https://pixabay.com/photos/marble-stone-texture-background-7095607/",
+  "img_origem": "https://pixabay.com/photos/indoor-sample-room-kitchen-2398940/",
   "img_tipo": "banco",
-  "img_busca": "luxury marble slab showroom",
-  "img_cena": "Spacious luxury stone showroom interior displaying large polished marble and quartzite slabs vertically on racks under balanced gallery lighting, showing intricate natural veining patterns and high-gloss finishes, with polished concrete flooring and no visible people or text.",
+  "img_busca": "luxury marble showroom slab",
+  "img_cena": "An interior shot of a luxury natural stone showroom with large polished marble slabs on display, featuring dramatic natural veining. Architects in business casual attire are seen from behind, examining the exotic stone surfaces under warm professional track lighting.",
   "criado_em": "2026-12-31T11:22:08.907Z",
   "atualizado_em": "2026-12-31T11:22:08.907Z",
   "origem": "robo",
@@ -42,5 +42,7 @@
     "The firm's business model relies on careful slab selection, focusing exclusively on materials that are fully processed and custom-finished at international manufacturing facilities before arriving in the Indian market. The offering encompasses more than 100 distinct designer finishes and textures tailored for upscale interior and architectural use.",
     "To connect specifiers directly with high-end stone, the company operates the MCI Experience Centre. The dedicated facility aims to transform slab procurement into an immersive design journey, allowing professionals to examine natural veining, tonal variations, and practical applications prior to final installation.",
     "Guided by a multi-generational leadership team, MCI treats natural stone as a bespoke luxury solution requiring deep technical understanding. The development of such high-end distribution hubs highlights expanding international opportunities for processors and exporters of exotic, premium dimensional stones."
-  ]
+  ],
+  "revisao_dup": true,
+  "img_revisada": null
 }
