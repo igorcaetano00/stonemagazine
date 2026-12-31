@@ -1,5 +1,15 @@
 [
   {
+    "em": "2026-12-31T18:52:39.766Z",
+    "manual": false,
+    "resultado": "nada",
+    "detalhe": "Nenhuma pauta passou no filtro de tema.",
+    "tentativas": [
+      "Adeus, mármore branco: a nova tendência para 2027 leva o mármore verde para dent: Repetida: já publicamos \"Mármore verde ganha espaço em bancadas e desponta no design\""
+    ],
+    "fontes": 292
+  },
+  {
     "em": "2026-12-31T17:20:31.828Z",
     "manual": true,
     "resultado": "publicado",
@@ -458,13 +468,5 @@
     "detalhe": "Exportação de rochas ornamentais na Serra atinge US$ 256 mi",
     "id": "serra-lidera-exportacoes-de-rochas-no-espirito-santo-com-256-mi",
     "fontes": 399
-  },
-  {
-    "em": "2026-12-26T11:26:55.423Z",
-    "manual": true,
-    "resultado": "publicado",
-    "detalhe": "Mármore verde ganha espaço em bancadas e desponta no design",
-    "id": "marmore-verde-ganha-espaco-em-bancadas-de-cozinha",
-    "fontes": 386
   }
 ]
