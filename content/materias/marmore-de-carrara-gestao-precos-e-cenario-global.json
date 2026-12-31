@@ -1,0 +1,46 @@
+{
+  "id": "marmore-de-carrara-gestao-precos-e-cenario-global",
+  "editoria": "mercado",
+  "data": "2026-12-31",
+  "img": "/assets/fotos/marmore-de-carrara-gestao-precos-e-cenario-global.jpg",
+  "img_credito": "Foto: Reprodução / La Nazione",
+  "img_licenca": "",
+  "img_origem": "https://www.lanazione.it/massa-carrara/cronaca/marmo-tra-risultati-e-sfide-d9920fbe",
+  "img_tipo": "fonte",
+  "img_busca": "carrara marble quarry blocks",
+  "img_cena": "Massive blocks of white Carrara marble with subtle grey veining stacked in an open-air industrial quarry yard. Heavy machinery rests in the background under bright daylight, with marble cutting equipment visible in a working stone basin surrounded by steep quarry walls.",
+  "criado_em": "2026-12-31T13:32:18.967Z",
+  "atualizado_em": "2026-12-31T13:32:18.967Z",
+  "origem": "robo",
+  "tipo": "curadoria",
+  "ia": true,
+  "fonte": {
+    "nome": "La Nazione",
+    "url": "https://www.lanazione.it/massa-carrara/cronaca/marmo-tra-risultati-e-sfide-d9920fbe",
+    "titulo": "Marmo, tra risultati e sfide. Il bilancio di Marchetti",
+    "publicado": "2026-12-31T04:44:32+00:00"
+  },
+  "palavras_chave": [
+    "mármore de carrara",
+    "observatório de preços",
+    "pedreiras de mármore",
+    "mercado de rochas",
+    "exportação de mármore"
+  ],
+  "title_pt": "Mármore de Carrara: gestão local e preços enfrentam mercado global",
+  "title_en": "Carrara Marble: Local Oversight and Pricing Face Global Challenges",
+  "excerpt_pt": "Carrara avalia os impactos da regulação extrativa, da criação do observatório de preços e das tarifas internacionais sobre o mercado do mármore italiano.",
+  "excerpt_en": "Carrara reviews the impact of quarrying rules, a new price observatory, and international trade tariffs on the global market for Italian marble.",
+  "body_pt": [
+    "Em Carrara, na Itália, a administração municipal apresentou um balanço das políticas para o setor de rochas ornamentais desenvolvidas desde 2022 sob a gestão da prefeita Serena Arrighi. O presidente da Comissão do Mármore da cidade, Nicola Marchetti, destacou a criação de um observatório de preços e a aplicação de novas regras de rastreabilidade e sustentabilidade extrativa.",
+    "O plano operacional impediu a abertura de novas pedreiras no polo italiano e estabeleceu limites sustentáveis de volume por meio dos planos de bacia extrativa. Além disso, a administração implementou a redefinição perimétrica das jazidas e vinculou incentivos municipais a investimentos produtivos e geração de empregos locais.",
+    "Um dos principais marcos recentes foi o funcionamento do observatório de preços da pedra, que promoveu reajustes nos valores sem gerar contestações jurídicas por parte das empresas extratoras. O município também direcionou atenção à segurança nas pedreiras e serrarias em parceria com autoridades sanitárias, além de planejar o uso de receitas públicas do mármore para amortecer tarifas locais de água em 2025.",
+    "No cenário externo, a administração italiana apontou que tensões geopolíticas, tarifas alfandegárias e a disputa de mercado com outros centros produtores globais pressionam as empresas locais. Para o setor no Brasil e nos Estados Unidos, a estabilização de custos e as restrições de oferta do mármore de Carrara influenciam diretamente a cotação internacional de chapas brancas e abrem espaço competitivo para materiais alternativos, como quartzitos e granitos claros."
+  ],
+  "body_en": [
+    "In Carrara, Italy, local municipal authorities presented an overview of stone sector policies implemented since 2022 under Mayor Serena Arrighi. Nicola Marchetti, head of the city's Marble Commission, highlighted the launch of an official price observatory along with stricter traceability and sustainable quarrying standards.",
+    "The current framework prohibited the opening of new quarries across the Italian basin and enforced sustainable volume caps through regional extraction plans. In addition, the administration redesigned extraction boundaries and tied municipal benefits directly to capital investments and local job retention.",
+    "A key development was the pricing observatory for stone, which introduced upward value adjustments without triggering legal appeals from quarrying companies. Local officials also prioritized job site safety in quarries and processing facilities with health authorities, while earmarking public marble revenue to offset municipal water tariffs starting in 2025.",
+    "On the global stage, municipal leaders noted that international conflicts, trade tariffs, and competition from alternative stone-producing hubs continue to impact Italian producers. For stone operators in Brazil and North America, regulatory supply constraints and rising costs for Carrara marble directly shape global pricing benchmarks for white stone surfaces, influencing demand for competing light-toned granites and quartzites."
+  ]
+}
