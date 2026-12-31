@@ -1,5 +1,16 @@
 [
   {
+    "em": "2026-12-31T15:19:00.020Z",
+    "manual": true,
+    "resultado": "nada",
+    "detalhe": "Nenhuma pauta passou no filtro de tema.",
+    "tentativas": [
+      "Priscila Cosentino, Founder & Financial Advisor at Fern Prosperity, Discussing H: Não foi possível abrir o link do Google News. Cole o link original da matéria.",
+      "Love, prosperity, happiness, and, above all, peace for 2027: Fora do tema (nota 1): O texto-fonte consiste exclusivamente em uma mensagem institucional de boas festas e aviso de recesso editorial, sem trazer dados de mercado, lançamentos, projetos de arquitetura ou fatos econômicos sobre o setor de rochas naturais."
+    ],
+    "fontes": 292
+  },
+  {
     "em": "2026-12-31T13:33:15.442Z",
     "manual": true,
     "resultado": "publicado",
@@ -455,13 +466,5 @@
     "detalhe": "Caesarstone opera no mercado global de bancadas com quartzo e rochas",
     "id": "caesarstone-desempenho-financeiro-e-mercado-de-superficies",
     "fontes": 405
-  },
-  {
-    "em": "2026-12-25T23:18:35.419Z",
-    "manual": true,
-    "resultado": "publicado",
-    "detalhe": "Granite Construction registra alta e projeta forte expansão até 2029",
-    "id": "granite-construction-crescimento-mercado-eua",
-    "fontes": 393
   }
 ]
