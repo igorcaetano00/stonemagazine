@@ -1,5 +1,13 @@
 [
   {
+    "em": "2027-01-01T15:18:19.989Z",
+    "manual": true,
+    "resultado": "nada",
+    "detalhe": "Nenhuma notícia nova do setor nas fontes.",
+    "tentativas": [],
+    "fontes": 264
+  },
+  {
     "em": "2027-01-01T13:24:30.496Z",
     "manual": true,
     "resultado": "publicado",
@@ -439,18 +447,5 @@
     "detalhe": "SUNSTONE: Novo arenito espanhol destaca-se na arquitetura e restauração",
     "id": "sunstone-novo-arenito-espanhol-restauracao",
     "fontes": 401
-  },
-  {
-    "em": "2026-12-26T21:20:55.288Z",
-    "manual": true,
-    "resultado": "nada",
-    "detalhe": "Nenhuma pauta passou no filtro de tema.",
-    "tentativas": [
-      "EBITDA of CAESARSTONE LTD – OTC:CSTEQ - TradingView: A página não tem texto suficiente para produzir uma matéria (pode exigir login ou assinatura).",
-      "EBITDA margin % of CAESARSTONE LTD – OTC:CSTEQ - TradingView: A página não tem texto suficiente para produzir uma matéria (pode exigir login ou assinatura).",
-      "CAESARSTONE LTD Earnings and Revenue – OTC:CSTEQ - TradingView: Repetida: já publicamos \"Caesarstone registra receita de 96,27 milhões de dólares no último trimestre\"",
-      "Gross profit of CAESARSTONE LTD – OTC:CSTEQ - TradingView: A página não tem texto suficiente para produzir uma matéria (pode exigir login ou assinatura)."
-    ],
-    "fontes": 408
   }
 ]
