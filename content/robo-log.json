@@ -1,5 +1,15 @@
 [
   {
+    "em": "2027-01-01T17:18:14.285Z",
+    "manual": true,
+    "resultado": "nada",
+    "detalhe": "Nenhuma pauta passou no filtro de tema.",
+    "tentativas": [
+      "In India's marble belt, a village plants 111 trees for every girl born | Gulf Ti: A página respondeu com erro 403. Ela pode bloquear leitura automática."
+    ],
+    "fontes": 292
+  },
+  {
     "em": "2027-01-01T15:18:19.989Z",
     "manual": true,
     "resultado": "nada",
@@ -439,13 +449,5 @@
       "Caesarstone Ltd. Market Cap – OTC:CSTEQ - TradingView: Fora do tema (nota 1): O texto-fonte contém apenas dados genéricos de mercado de ações e capitalização de mercado de uma empresa específica (Caesarstone), sem trazer fatos jornalísticos relevantes para o setor de rochas naturais, arquitetura ou construção."
     ],
     "fontes": 403
-  },
-  {
-    "em": "2026-12-26T23:18:52.883Z",
-    "manual": true,
-    "resultado": "publicado",
-    "detalhe": "SUNSTONE: Novo arenito espanhol destaca-se na arquitetura e restauração",
-    "id": "sunstone-novo-arenito-espanhol-restauracao",
-    "fontes": 401
   }
 ]
