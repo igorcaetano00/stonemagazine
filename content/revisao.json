@@ -1,19 +1,33 @@
 {
- "em": "2027-01-01T09:16:07.854Z",
+ "em": "2027-01-01T11:26:42.336Z",
  "materias": 90,
  "achados": [
   {
    "id": "perfect-stones-lanca-guia-sobre-bancadas-de-quartzo",
    "titulo": "Perfect Stones lança guia online para escolha de bancadas de quartzo",
    "tipo": "foto sem relação",
-   "detalhe": "nota 2",
+   "detalhe": "nota 1",
    "acao": ""
   },
   {
    "id": "perfect-stones-lanca-guia-sobre-bancadas-de-quartzo",
    "titulo": "Perfect Stones lança guia online para escolha de bancadas de quartzo",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 2",
+   "detalhe": "foto com nota 1",
+   "acao": "Foto: Brian Stansberry / Wikimedia Commons"
+  },
+  {
+   "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
+   "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
+   "tipo": "foto repetida",
+   "detalhe": "mesma foto de \"Perfect Stones lança guia online para escolha de bancadas de quartzo\"",
+   "acao": ""
+  },
+  {
+   "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
+   "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
+   "tipo": "imagem refeita",
+   "detalhe": "foto repetida",
    "acao": "Foto: Shagil Muzhappilangad / Wikimedia Commons"
   },
   {
@@ -33,15 +47,29 @@
   {
    "id": "quartzito-maturatta-piaui-mercado-internacional",
    "titulo": "Quartzito Maturatta do Piauí é lançado no mercado internacional",
-   "tipo": "foto sem relação",
-   "detalhe": "nota 2",
+   "tipo": "foto repetida",
+   "detalhe": "mesma foto de \"Exportações brasileiras de rochas naturais crescem 2% em 2026\"",
    "acao": ""
   },
   {
    "id": "quartzito-maturatta-piaui-mercado-internacional",
    "titulo": "Quartzito Maturatta do Piauí é lançado no mercado internacional",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 2",
+   "detalhe": "foto repetida",
+   "acao": "Foto: Phil Champion / Wikimedia Commons"
+  },
+  {
+   "id": "quartzito-maturatta-piaui-mercado-internacional",
+   "titulo": "Quartzito Maturatta do Piauí é lançado no mercado internacional",
+   "tipo": "foto sem relação",
+   "detalhe": "nota 0",
+   "acao": ""
+  },
+  {
+   "id": "quartzito-maturatta-piaui-mercado-internacional",
+   "titulo": "Quartzito Maturatta do Piauí é lançado no mercado internacional",
+   "tipo": "imagem refeita",
+   "detalhe": "foto com nota 0",
    "acao": "Foto: Glenn Ashton / Wikimedia Commons"
   },
   {
@@ -56,49 +84,63 @@
    "titulo": "IUPAT confirma competição de instalação de pisos na TISE 2027",
    "tipo": "imagem refeita",
    "detalhe": "foto com nota 2",
-   "acao": "Foto: Shagil Muzhappilangad / Wikimedia Commons"
+   "acao": "Foto: Flimfix / Wikimedia Commons"
   },
   {
    "id": "serra-lidera-exportacoes-de-rochas-no-espirito-santo-com-256-mi",
    "titulo": "Exportação de rochas ornamentais na Serra atinge US$ 256 mi",
-   "tipo": "foto repetida",
-   "detalhe": "mesma foto de \"Quartzito Maturatta do Piauí é lançado no mercado internacional\"",
+   "tipo": "foto sem relação",
+   "detalhe": "nota 2",
    "acao": ""
   },
   {
    "id": "serra-lidera-exportacoes-de-rochas-no-espirito-santo-com-256-mi",
    "titulo": "Exportação de rochas ornamentais na Serra atinge US$ 256 mi",
+   "tipo": "imagem refeita",
+   "detalhe": "foto com nota 2",
+   "acao": "Foto: Raimond Spekking / Wikimedia Commons"
+  },
+  {
+   "id": "aro-granite-registra-queda-de-receita-e-amplia-prejuizo",
+   "titulo": "Aro Granite registra queda de 35% na receita e amplia prejuízo",
+   "tipo": "foto repetida",
+   "detalhe": "mesma foto de \"Perfect Stones lança guia online para escolha de bancadas de quartzo\"",
+   "acao": ""
+  },
+  {
+   "id": "aro-granite-registra-queda-de-receita-e-amplia-prejuizo",
+   "titulo": "Aro Granite registra queda de 35% na receita e amplia prejuízo",
    "tipo": "imagem refeita",
    "detalhe": "foto repetida",
-   "acao": "Foto: Petar Milošević / Wikimedia Commons"
+   "acao": "Foto: Shagil Muzhappilangad / Wikimedia Commons"
   },
   {
-   "id": "serra-lidera-exportacoes-de-rochas-no-espirito-santo-com-256-mi",
-   "titulo": "Exportação de rochas ornamentais na Serra atinge US$ 256 mi",
+   "id": "aro-granite-registra-queda-de-receita-e-amplia-prejuizo",
+   "titulo": "Aro Granite registra queda de 35% na receita e amplia prejuízo",
    "tipo": "foto sem relação",
    "detalhe": "nota 2",
    "acao": ""
   },
   {
-   "id": "serra-lidera-exportacoes-de-rochas-no-espirito-santo-com-256-mi",
-   "titulo": "Exportação de rochas ornamentais na Serra atinge US$ 256 mi",
-   "tipo": "imagem refeita",
-   "detalhe": "foto com nota 2",
-   "acao": "Foto: Gordon Hatton / Wikimedia Commons"
-  },
-  {
-   "id": "assimagra-investe-capacitacao-setor-rochas-portugal",
-   "titulo": "Assimagra investe 539 mil euros em capacitação para o setor de rochas",
-   "tipo": "foto sem relação",
-   "detalhe": "nota 2",
-   "acao": ""
-  },
-  {
-   "id": "assimagra-investe-capacitacao-setor-rochas-portugal",
-   "titulo": "Assimagra investe 539 mil euros em capacitação para o setor de rochas",
+   "id": "aro-granite-registra-queda-de-receita-e-amplia-prejuizo",
+   "titulo": "Aro Granite registra queda de 35% na receita e amplia prejuízo",
    "tipo": "imagem refeita",
    "detalhe": "foto com nota 2",
    "acao": "Foto: Shagil Muzhappilangad / Wikimedia Commons"
+  },
+  {
+   "id": "assimagra-investe-capacitacao-setor-rochas-portugal",
+   "titulo": "Assimagra investe 539 mil euros em capacitação para o setor de rochas",
+   "tipo": "foto sem relação",
+   "detalhe": "nota 2",
+   "acao": ""
+  },
+  {
+   "id": "assimagra-investe-capacitacao-setor-rochas-portugal",
+   "titulo": "Assimagra investe 539 mil euros em capacitação para o setor de rochas",
+   "tipo": "imagem refeita",
+   "detalhe": "foto com nota 2",
+   "acao": "Foto: Flimfix / Wikimedia Commons"
   },
   {
    "id": "alcarol-design-moveis-rocha-resina-transparente",
@@ -108,18 +150,25 @@
    "acao": ""
   },
   {
+   "id": "alcarol-design-moveis-rocha-resina-transparente",
+   "titulo": "Rocha em resina: estúdio italiano transforma pedra em móveis de design",
+   "tipo": "imagem refeita",
+   "detalhe": "foto com nota 2",
+   "acao": "Foto: stux / Pixabay"
+  },
+  {
    "id": "mci-importacao-rochas-naturais-mercado-indiano",
    "titulo": "Mercado indiano amplia demanda por rochas naturais de luxo",
    "tipo": "foto sem relação",
-   "detalhe": "nota 1",
+   "detalhe": "nota 2",
    "acao": ""
   },
   {
    "id": "mci-importacao-rochas-naturais-mercado-indiano",
    "titulo": "Mercado indiano amplia demanda por rochas naturais de luxo",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 1",
-   "acao": "Foto: Saydung / Pixabay"
+   "detalhe": "foto com nota 2",
+   "acao": "Foto: tao21cn / Pixabay"
   }
  ]
 }
