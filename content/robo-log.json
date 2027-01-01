@@ -1,5 +1,13 @@
 [
   {
+    "em": "2027-01-01T19:18:15.515Z",
+    "manual": true,
+    "resultado": "nada",
+    "detalhe": "Nenhuma notícia nova do setor nas fontes.",
+    "tentativas": [],
+    "fontes": 282
+  },
+  {
     "em": "2027-01-01T18:54:04.297Z",
     "manual": false,
     "resultado": "nada",
@@ -436,13 +444,5 @@
       "Number of employees of Caesarstone Ltd. – OTC:CSTEQ - TradingView: Não foi possível abrir o link do Google News. Cole o link original da matéria."
     ],
     "fontes": 397
-  },
-  {
-    "em": "2026-12-27T11:20:57.720Z",
-    "manual": true,
-    "resultado": "publicado",
-    "detalhe": "Aro Granite registra queda de 35% na receita e amplia prejuízo",
-    "id": "aro-granite-registra-queda-de-receita-e-amplia-prejuizo",
-    "fontes": 398
   }
 ]
