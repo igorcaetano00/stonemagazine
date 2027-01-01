@@ -1,5 +1,13 @@
 [
   {
+    "em": "2027-01-01T21:18:09.718Z",
+    "manual": true,
+    "resultado": "nada",
+    "detalhe": "Nenhuma notícia nova do setor nas fontes.",
+    "tentativas": [],
+    "fontes": 281
+  },
+  {
     "em": "2027-01-01T19:18:15.515Z",
     "manual": true,
     "resultado": "nada",
@@ -431,18 +439,5 @@
     "detalhe": "Caesarstone registra fluxo de caixa negativo em balanço financeiro",
     "id": "caesarstone-fluxo-de-caixa-negativo-balanco",
     "fontes": 394
-  },
-  {
-    "em": "2026-12-27T13:19:20.723Z",
-    "manual": true,
-    "resultado": "nada",
-    "detalhe": "Nenhuma pauta passou no filtro de tema.",
-    "tentativas": [
-      "Technical Analysis of Caesarstone Ltd. (OTC:CSTEQ) - TradingView: Fora do tema (nota 2): O texto trata exclusivamente de análise técnica acionária e dados de negociação de balcão da empresa Caesarstone no TradingView, sem relação direta com o mercado físico de rochas naturais ou construção.",
-      "Net income before discontinued operations of Caesarstone Ltd. – OTC:CSTEQ - Trad: Não foi possível abrir o link do Google News. Cole o link original da matéria.",
-      "Total revenue of Caesarstone Ltd. – OTC:CSTEQ - TradingView: Não foi possível abrir o link do Google News. Cole o link original da matéria.",
-      "Number of employees of Caesarstone Ltd. – OTC:CSTEQ - TradingView: Não foi possível abrir o link do Google News. Cole o link original da matéria."
-    ],
-    "fontes": 397
   }
 ]
