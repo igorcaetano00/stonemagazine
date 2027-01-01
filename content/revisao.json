@@ -1,47 +1,47 @@
 {
- "em": "2027-01-01T13:39:32.678Z",
+ "em": "2027-01-01T15:32:14.539Z",
  "materias": 91,
  "achados": [
   {
    "id": "perfect-stones-lanca-guia-sobre-bancadas-de-quartzo",
    "titulo": "Perfect Stones lança guia online para escolha de bancadas de quartzo",
    "tipo": "foto sem relação",
-   "detalhe": "nota 0",
+   "detalhe": "nota 3",
    "acao": ""
   },
   {
    "id": "perfect-stones-lanca-guia-sobre-bancadas-de-quartzo",
    "titulo": "Perfect Stones lança guia online para escolha de bancadas de quartzo",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 0",
-   "acao": "Foto: Brian Stansberry / Wikimedia Commons"
-  },
-  {
-   "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
-   "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
-   "tipo": "foto sem relação",
-   "detalhe": "nota 2",
-   "acao": ""
-  },
-  {
-   "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
-   "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
-   "tipo": "imagem refeita",
-   "detalhe": "foto com nota 2",
+   "detalhe": "foto com nota 3",
    "acao": "Foto: Fumikas Sagisavas / Wikimedia Commons"
   },
   {
+   "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
+   "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
+   "tipo": "foto sem relação",
+   "detalhe": "nota 3",
+   "acao": ""
+  },
+  {
+   "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
+   "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
+   "tipo": "imagem refeita",
+   "detalhe": "foto com nota 3",
+   "acao": "Foto: U.S. Fish and Wildlife Service Southeast Region / Wikimedia Commons"
+  },
+  {
    "id": "quartzito-maturatta-piaui-mercado-internacional",
    "titulo": "Quartzito Maturatta do Piauí é lançado no mercado internacional",
    "tipo": "foto sem relação",
-   "detalhe": "nota 2",
+   "detalhe": "nota 3",
    "acao": ""
   },
   {
    "id": "quartzito-maturatta-piaui-mercado-internacional",
    "titulo": "Quartzito Maturatta do Piauí é lançado no mercado internacional",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 2",
+   "detalhe": "foto com nota 3",
    "acao": "Foto: Glenn Ashton / Wikimedia Commons"
   },
   {
@@ -56,63 +56,35 @@
    "titulo": "IUPAT confirma competição de instalação de pisos na TISE 2027",
    "tipo": "imagem refeita",
    "detalhe": "foto com nota 2",
-   "acao": "Foto: jarmoluk / Pixabay"
-  },
-  {
-   "id": "serra-lidera-exportacoes-de-rochas-no-espirito-santo-com-256-mi",
-   "titulo": "Exportação de rochas ornamentais na Serra atinge US$ 256 mi",
-   "tipo": "foto sem relação",
-   "detalhe": "nota 2",
-   "acao": ""
-  },
-  {
-   "id": "serra-lidera-exportacoes-de-rochas-no-espirito-santo-com-256-mi",
-   "titulo": "Exportação de rochas ornamentais na Serra atinge US$ 256 mi",
-   "tipo": "imagem refeita",
-   "detalhe": "foto com nota 2",
-   "acao": "Foto: Petar Milošević / Wikimedia Commons"
-  },
-  {
-   "id": "aro-granite-registra-queda-de-receita-e-amplia-prejuizo",
-   "titulo": "Aro Granite registra queda de 35% na receita e amplia prejuízo",
-   "tipo": "foto repetida",
-   "detalhe": "mesma foto de \"Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11\"",
-   "acao": ""
-  },
-  {
-   "id": "aro-granite-registra-queda-de-receita-e-amplia-prejuizo",
-   "titulo": "Aro Granite registra queda de 35% na receita e amplia prejuízo",
-   "tipo": "imagem refeita",
-   "detalhe": "foto repetida",
-   "acao": "Foto: SatyaPrem / Pixabay"
-  },
-  {
-   "id": "aro-granite-registra-queda-de-receita-e-amplia-prejuizo",
-   "titulo": "Aro Granite registra queda de 35% na receita e amplia prejuízo",
-   "tipo": "foto sem relação",
-   "detalhe": "nota 2",
-   "acao": ""
-  },
-  {
-   "id": "aro-granite-registra-queda-de-receita-e-amplia-prejuizo",
-   "titulo": "Aro Granite registra queda de 35% na receita e amplia prejuízo",
-   "tipo": "imagem refeita",
-   "detalhe": "foto com nota 2",
-   "acao": "Foto: SatyaPrem / Pixabay"
-  },
-  {
-   "id": "assimagra-investe-capacitacao-setor-rochas-portugal",
-   "titulo": "Assimagra investe 539 mil euros em capacitação para o setor de rochas",
-   "tipo": "foto repetida",
-   "detalhe": "mesma foto de \"IUPAT confirma competição de instalação de pisos na TISE 2027\"",
-   "acao": ""
-  },
-  {
-   "id": "assimagra-investe-capacitacao-setor-rochas-portugal",
-   "titulo": "Assimagra investe 539 mil euros em capacitação para o setor de rochas",
-   "tipo": "imagem refeita",
-   "detalhe": "foto repetida",
    "acao": "Foto: Flimfix / Wikimedia Commons"
+  },
+  {
+   "id": "serra-lidera-exportacoes-de-rochas-no-espirito-santo-com-256-mi",
+   "titulo": "Exportação de rochas ornamentais na Serra atinge US$ 256 mi",
+   "tipo": "foto sem relação",
+   "detalhe": "nota 2",
+   "acao": ""
+  },
+  {
+   "id": "serra-lidera-exportacoes-de-rochas-no-espirito-santo-com-256-mi",
+   "titulo": "Exportação de rochas ornamentais na Serra atinge US$ 256 mi",
+   "tipo": "imagem refeita",
+   "detalhe": "foto com nota 2",
+   "acao": "Foto: Glenn Ashton / Wikimedia Commons"
+  },
+  {
+   "id": "aro-granite-registra-queda-de-receita-e-amplia-prejuizo",
+   "titulo": "Aro Granite registra queda de 35% na receita e amplia prejuízo",
+   "tipo": "foto sem relação",
+   "detalhe": "nota 2",
+   "acao": ""
+  },
+  {
+   "id": "aro-granite-registra-queda-de-receita-e-amplia-prejuizo",
+   "titulo": "Aro Granite registra queda de 35% na receita e amplia prejuízo",
+   "tipo": "imagem refeita",
+   "detalhe": "foto com nota 2",
+   "acao": "Foto: wal_172619 / Pixabay"
   },
   {
    "id": "assimagra-investe-capacitacao-setor-rochas-portugal",
@@ -147,7 +119,7 @@
    "titulo": "Mercado indiano amplia demanda por rochas naturais de luxo",
    "tipo": "imagem refeita",
    "detalhe": "foto com nota 2",
-   "acao": "Foto: Shagil Muzhappilangad / Wikimedia Commons"
+   "acao": "Foto: Saydung / Pixabay"
   }
  ]
 }
