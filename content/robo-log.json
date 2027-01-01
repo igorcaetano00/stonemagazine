@@ -1,5 +1,13 @@
 [
   {
+    "em": "2027-01-01T18:54:04.297Z",
+    "manual": false,
+    "resultado": "nada",
+    "detalhe": "Nenhuma notícia nova do setor nas fontes.",
+    "tentativas": [],
+    "fontes": 282
+  },
+  {
     "em": "2027-01-01T17:18:14.285Z",
     "manual": true,
     "resultado": "nada",
@@ -436,18 +444,5 @@
     "detalhe": "Aro Granite registra queda de 35% na receita e amplia prejuízo",
     "id": "aro-granite-registra-queda-de-receita-e-amplia-prejuizo",
     "fontes": 398
-  },
-  {
-    "em": "2026-12-27T00:54:27.880Z",
-    "manual": false,
-    "resultado": "nada",
-    "detalhe": "Nenhuma pauta passou no filtro de tema.",
-    "tentativas": [
-      "Enterprise value to EBITDA ratio of CAESARSTONE LTD – OTC:CSTEQ - TradingView: Texto em português veio sem acentuação; matéria descartada para nova tentativa.",
-      "Caesarstone Ltd. Dividends – OTC:CSTEQ - TradingView: Fora do tema (nota 1): O texto-fonte contém apenas metadados de uma página de cotações financeiras sem informações jornalísticas ou dados sobre o setor de rochas.",
-      "CAESARSTONE LTD Statistics – OTC:CSTEQ - TradingView: Fora do tema (nota 2): O texto-fonte é apenas uma página genérica de estatísticas e dados financeiros vazios de uma plataforma de mercado financeiro para uma empresa específica de superfícies, sem trazer notícias, fatos relevantes ou análises sobre o setor de rochas naturais ou superfícies de quartzo.",
-      "Caesarstone Ltd. Market Cap – OTC:CSTEQ - TradingView: Fora do tema (nota 1): O texto-fonte contém apenas dados genéricos de mercado de ações e capitalização de mercado de uma empresa específica (Caesarstone), sem trazer fatos jornalísticos relevantes para o setor de rochas naturais, arquitetura ou construção."
-    ],
-    "fontes": 403
   }
 ]
