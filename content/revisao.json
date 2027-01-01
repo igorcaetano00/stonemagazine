@@ -1,5 +1,5 @@
 {
- "em": "2027-01-01T21:23:01.332Z",
+ "em": "2027-01-01T23:23:27.284Z",
  "materias": 91,
  "achados": [
   {
@@ -14,35 +14,35 @@
    "titulo": "Perfect Stones lança guia online para escolha de bancadas de quartzo",
    "tipo": "imagem refeita",
    "detalhe": "foto com nota 1",
-   "acao": "Foto: Brian Stansberry / Wikimedia Commons"
-  },
-  {
-   "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
-   "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
-   "tipo": "foto sem relação",
-   "detalhe": "nota 3",
-   "acao": ""
-  },
-  {
-   "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
-   "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
-   "tipo": "imagem refeita",
-   "detalhe": "foto com nota 3",
    "acao": "Foto: U.S. Fish and Wildlife Service Southeast Region / Wikimedia Commons"
   },
   {
-   "id": "quartzito-maturatta-piaui-mercado-internacional",
-   "titulo": "Quartzito Maturatta do Piauí é lançado no mercado internacional",
+   "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
+   "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
    "tipo": "foto sem relação",
    "detalhe": "nota 2",
    "acao": ""
   },
   {
+   "id": "caesarstone-obtem-financiamento-de-15-milhoes-em-recuperacao-judicial",
+   "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
+   "tipo": "imagem refeita",
+   "detalhe": "foto com nota 2",
+   "acao": "Foto: Brian Stansberry / Wikimedia Commons"
+  },
+  {
+   "id": "quartzito-maturatta-piaui-mercado-internacional",
+   "titulo": "Quartzito Maturatta do Piauí é lançado no mercado internacional",
+   "tipo": "foto sem relação",
+   "detalhe": "nota 0",
+   "acao": ""
+  },
+  {
    "id": "quartzito-maturatta-piaui-mercado-internacional",
    "titulo": "Quartzito Maturatta do Piauí é lançado no mercado internacional",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 2",
-   "acao": "Foto: Glenn Ashton / Wikimedia Commons"
+   "detalhe": "foto com nota 0",
+   "acao": "Foto: Nathan.cima / Wikimedia Commons"
   },
   {
    "id": "iupat-confirma-competicao-de-instalacao-na-tise-2027",
@@ -62,42 +62,28 @@
    "id": "serra-lidera-exportacoes-de-rochas-no-espirito-santo-com-256-mi",
    "titulo": "Exportação de rochas ornamentais na Serra atinge US$ 256 mi",
    "tipo": "foto sem relação",
-   "detalhe": "nota 2",
+   "detalhe": "nota 3",
    "acao": ""
   },
   {
    "id": "serra-lidera-exportacoes-de-rochas-no-espirito-santo-com-256-mi",
    "titulo": "Exportação de rochas ornamentais na Serra atinge US$ 256 mi",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 2",
-   "acao": "Foto: Gordon Hatton / Wikimedia Commons"
-  },
-  {
-   "id": "aro-granite-registra-queda-de-receita-e-amplia-prejuizo",
-   "titulo": "Aro Granite registra queda de 35% na receita e amplia prejuízo",
-   "tipo": "foto repetida",
-   "detalhe": "mesma foto de \"Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11\"",
-   "acao": ""
-  },
-  {
-   "id": "aro-granite-registra-queda-de-receita-e-amplia-prejuizo",
-   "titulo": "Aro Granite registra queda de 35% na receita e amplia prejuízo",
-   "tipo": "imagem refeita",
-   "detalhe": "foto repetida",
-   "acao": "Foto: Shagil Muzhappilangad / Wikimedia Commons"
+   "detalhe": "foto com nota 3",
+   "acao": "Foto: Downtowngal / Wikimedia Commons"
   },
   {
    "id": "aro-granite-registra-queda-de-receita-e-amplia-prejuizo",
    "titulo": "Aro Granite registra queda de 35% na receita e amplia prejuízo",
    "tipo": "foto sem relação",
-   "detalhe": "nota 4",
+   "detalhe": "nota 2",
    "acao": ""
   },
   {
    "id": "aro-granite-registra-queda-de-receita-e-amplia-prejuizo",
    "titulo": "Aro Granite registra queda de 35% na receita e amplia prejuízo",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 4",
+   "detalhe": "foto com nota 2",
    "acao": "Foto: Shagil Muzhappilangad / Wikimedia Commons"
   },
   {
@@ -119,7 +105,7 @@
    "titulo": "Mercado indiano amplia demanda por rochas naturais de luxo",
    "tipo": "imagem refeita",
    "detalhe": "foto com nota 2",
-   "acao": "Foto: Shagil Muzhappilangad / Wikimedia Commons"
+   "acao": "Foto: kjhmicro / Pixabay"
   }
  ]
 }
