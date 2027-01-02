@@ -1,5 +1,18 @@
 [
   {
+    "em": "2027-01-02T11:18:13.051Z",
+    "manual": true,
+    "resultado": "nada",
+    "detalhe": "Nenhuma pauta passou no filtro de tema.",
+    "tentativas": [
+      "Quartzito cearense domina arquitetura de alto padrão e supera granito em vendas: A página não tem texto suficiente para produzir uma matéria (pode exigir login ou assinatura).",
+      "Limestone bricks and timber enclose garden potting shed and sauna in London: A página respondeu com erro 403. Ela pode bloquear leitura automática.",
+      "Produção de quartzito no Ceará lidera mercado de luxo e exportações - Gazeta do : A página não tem texto suficiente para produzir uma matéria (pode exigir login ou assinatura).",
+      "Granite Ridge Resources (NYSE:GRNT) - Stock Analysis - Simply Wall St: A página respondeu com erro 403. Ela pode bloquear leitura automática."
+    ],
+    "fontes": 283
+  },
+  {
     "em": "2027-01-02T00:48:18.740Z",
     "manual": false,
     "resultado": "nada",
@@ -432,13 +445,5 @@
     "detalhe": "Granito da Galiza lança nova marca após forte queda nas exportações",
     "id": "granito-gallego-lanza-su-propia-marca-ante-la-caida-de-exportaciones",
     "fontes": 368
-  },
-  {
-    "em": "2026-12-27T17:25:16.464Z",
-    "manual": false,
-    "resultado": "nada",
-    "detalhe": "Nenhuma notícia nova do setor nas fontes.",
-    "tentativas": [],
-    "fontes": 373
   }
 ]
