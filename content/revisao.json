@@ -1,5 +1,5 @@
 {
- "em": "2027-01-02T00:54:07.721Z",
+ "em": "2027-01-02T09:24:43.357Z",
  "materias": 91,
  "achados": [
   {
@@ -28,63 +28,105 @@
    "titulo": "Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11",
    "tipo": "imagem refeita",
    "detalhe": "foto com nota 2",
-   "acao": "Foto: Shagil Muzhappilangad / Wikimedia Commons"
+   "acao": "Foto: Tama66 / Pixabay"
   },
   {
    "id": "quartzito-maturatta-piaui-mercado-internacional",
    "titulo": "Quartzito Maturatta do Piauí é lançado no mercado internacional",
+   "tipo": "foto sem relação",
+   "detalhe": "nota 3",
+   "acao": ""
+  },
+  {
+   "id": "quartzito-maturatta-piaui-mercado-internacional",
+   "titulo": "Quartzito Maturatta do Piauí é lançado no mercado internacional",
+   "tipo": "imagem refeita",
+   "detalhe": "foto com nota 3",
+   "acao": "Foto: Glenn Ashton / Wikimedia Commons"
+  },
+  {
+   "id": "iupat-confirma-competicao-de-instalacao-na-tise-2027",
+   "titulo": "IUPAT confirma competição de instalação de pisos na TISE 2027",
+   "tipo": "foto sem relação",
+   "detalhe": "nota 3",
+   "acao": ""
+  },
+  {
+   "id": "iupat-confirma-competicao-de-instalacao-na-tise-2027",
+   "titulo": "IUPAT confirma competição de instalação de pisos na TISE 2027",
+   "tipo": "imagem refeita",
+   "detalhe": "foto com nota 3",
+   "acao": "Foto: 652234 / Pixabay"
+  },
+  {
+   "id": "serra-lidera-exportacoes-de-rochas-no-espirito-santo-com-256-mi",
+   "titulo": "Exportação de rochas ornamentais na Serra atinge US$ 256 mi",
+   "tipo": "foto sem relação",
+   "detalhe": "nota 2",
+   "acao": ""
+  },
+  {
+   "id": "serra-lidera-exportacoes-de-rochas-no-espirito-santo-com-256-mi",
+   "titulo": "Exportação de rochas ornamentais na Serra atinge US$ 256 mi",
+   "tipo": "imagem refeita",
+   "detalhe": "foto com nota 2",
+   "acao": "Foto: Raimond Spekking / Wikimedia Commons"
+  },
+  {
+   "id": "aro-granite-registra-queda-de-receita-e-amplia-prejuizo",
+   "titulo": "Aro Granite registra queda de 35% na receita e amplia prejuízo",
+   "tipo": "foto repetida",
+   "detalhe": "mesma foto de \"Caesarstone obtém US$ 15 milhões em financiamento no Chapter 11\"",
+   "acao": ""
+  },
+  {
+   "id": "aro-granite-registra-queda-de-receita-e-amplia-prejuizo",
+   "titulo": "Aro Granite registra queda de 35% na receita e amplia prejuízo",
+   "tipo": "imagem refeita",
+   "detalhe": "foto repetida",
+   "acao": "Foto: Shagil Muzhappilangad / Wikimedia Commons"
+  },
+  {
+   "id": "aro-granite-registra-queda-de-receita-e-amplia-prejuizo",
+   "titulo": "Aro Granite registra queda de 35% na receita e amplia prejuízo",
    "tipo": "foto sem relação",
    "detalhe": "nota 0",
    "acao": ""
   },
   {
-   "id": "quartzito-maturatta-piaui-mercado-internacional",
-   "titulo": "Quartzito Maturatta do Piauí é lançado no mercado internacional",
+   "id": "aro-granite-registra-queda-de-receita-e-amplia-prejuizo",
+   "titulo": "Aro Granite registra queda de 35% na receita e amplia prejuízo",
    "tipo": "imagem refeita",
    "detalhe": "foto com nota 0",
-   "acao": "Foto: Petar Milošević / Wikimedia Commons"
-  },
-  {
-   "id": "iupat-confirma-competicao-de-instalacao-na-tise-2027",
-   "titulo": "IUPAT confirma competição de instalação de pisos na TISE 2027",
-   "tipo": "foto sem relação",
-   "detalhe": "nota 2",
-   "acao": ""
-  },
-  {
-   "id": "iupat-confirma-competicao-de-instalacao-na-tise-2027",
-   "titulo": "IUPAT confirma competição de instalação de pisos na TISE 2027",
-   "tipo": "imagem refeita",
-   "detalhe": "foto com nota 2",
-   "acao": "Foto: Flimfix / Wikimedia Commons"
-  },
-  {
-   "id": "serra-lidera-exportacoes-de-rochas-no-espirito-santo-com-256-mi",
-   "titulo": "Exportação de rochas ornamentais na Serra atinge US$ 256 mi",
-   "tipo": "foto sem relação",
-   "detalhe": "nota 2",
-   "acao": ""
-  },
-  {
-   "id": "serra-lidera-exportacoes-de-rochas-no-espirito-santo-com-256-mi",
-   "titulo": "Exportação de rochas ornamentais na Serra atinge US$ 256 mi",
-   "tipo": "imagem refeita",
-   "detalhe": "foto com nota 2",
-   "acao": "Foto: Petar Milošević / Wikimedia Commons"
-  },
-  {
-   "id": "aro-granite-registra-queda-de-receita-e-amplia-prejuizo",
-   "titulo": "Aro Granite registra queda de 35% na receita e amplia prejuízo",
-   "tipo": "foto sem relação",
-   "detalhe": "nota 2",
-   "acao": ""
-  },
-  {
-   "id": "aro-granite-registra-queda-de-receita-e-amplia-prejuizo",
-   "titulo": "Aro Granite registra queda de 35% na receita e amplia prejuízo",
-   "tipo": "imagem refeita",
-   "detalhe": "foto com nota 2",
    "acao": "Foto: Shagil Muzhappilangad / Wikimedia Commons"
+  },
+  {
+   "id": "assimagra-investe-capacitacao-setor-rochas-portugal",
+   "titulo": "Assimagra investe 539 mil euros em capacitação para o setor de rochas",
+   "tipo": "foto repetida",
+   "detalhe": "mesma foto de \"IUPAT confirma competição de instalação de pisos na TISE 2027\"",
+   "acao": ""
+  },
+  {
+   "id": "assimagra-investe-capacitacao-setor-rochas-portugal",
+   "titulo": "Assimagra investe 539 mil euros em capacitação para o setor de rochas",
+   "tipo": "imagem refeita",
+   "detalhe": "foto repetida",
+   "acao": "Foto: This_is_Engineering / Pixabay"
+  },
+  {
+   "id": "assimagra-investe-capacitacao-setor-rochas-portugal",
+   "titulo": "Assimagra investe 539 mil euros em capacitação para o setor de rochas",
+   "tipo": "foto sem relação",
+   "detalhe": "nota 2",
+   "acao": ""
+  },
+  {
+   "id": "assimagra-investe-capacitacao-setor-rochas-portugal",
+   "titulo": "Assimagra investe 539 mil euros em capacitação para o setor de rochas",
+   "tipo": "imagem refeita",
+   "detalhe": "foto com nota 2",
+   "acao": "Foto: This_is_Engineering / Pixabay"
   },
   {
    "id": "alcarol-design-moveis-rocha-resina-transparente",
@@ -97,15 +139,15 @@
    "id": "mci-importacao-rochas-naturais-mercado-indiano",
    "titulo": "Mercado indiano amplia demanda por rochas naturais de luxo",
    "tipo": "foto sem relação",
-   "detalhe": "nota 1",
+   "detalhe": "nota 2",
    "acao": ""
   },
   {
    "id": "mci-importacao-rochas-naturais-mercado-indiano",
    "titulo": "Mercado indiano amplia demanda por rochas naturais de luxo",
    "tipo": "imagem refeita",
-   "detalhe": "foto com nota 1",
-   "acao": "Foto: Shagil Muzhappilangad / Wikimedia Commons"
+   "detalhe": "foto com nota 2",
+   "acao": "Foto: Eurico Zimbres / Wikimedia Commons"
   }
  ]
 }
